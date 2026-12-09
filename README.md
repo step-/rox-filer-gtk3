@@ -1,5 +1,5 @@
-rox-filer-gtk3
-==============
+Rox-filer-gtk3 | 2026 – Present
+===============================
 
 Homepage: <https://github.com/step-/rox-filer-gtk3>
 
@@ -8,9 +8,9 @@ featuring the traditional pinboard-based X11 desktop.
 Forked from the feature-enhanced [jun7 fork] of the original ROX-Filer.
 Further enhanced for [Fatdog64 Linux].
 
-Project focus: Correctness and compatibility.
+Project focus: Correctness and compatibility. A controlled set of new features.
 
-The [NEWS] file details rox-filer-gtk3.
+The [NEWS] file lists changes, additions and fixes in rox-filer-gtk3.
 
 Report bugs to: <https://github.com/step-/rox-filer-gtk3/issues>.
 
@@ -18,28 +18,28 @@ Report bugs to: <https://github.com/step-/rox-filer-gtk3/issues>.
 [Fatdog64 Linux]: https://distro.ibiblio.org/fatdog/web
 [NEWS]: NEWS.md
 
-ROX-Filer jun7
-==============
-Changes
-- **Short cut keys around Copy and Paste are changed**
+Project Lineage
+---------------
+
+### ROX-Filer jun7 | 2015 – 2023
+
+Selected new features:
+
+- Right drag on the toolbar: resize the window
+- Shift enter while `reg select` is active: switch to the `temp filter`
+- Scroll over the toolbar or the size button: open a linked window, or zoom to huge icons
+- Double [right] click on the toolbar while the linked window is open: enter and up
+- Additional functions of some toolbar buttons: see their tooltips
 
 - https://github.com/jun7/rox-filer/wiki/Changes
 - https://github.com/jun7/rox-filer/wiki/Screenshots
 
-Suggested new operations
-- right drag on toolbar: temporary resize of items
-- shift enter while reg select: switch to temp filter
-- scroll on toolbar and size button: linked window and huge icons
-- double [right] click on toolbar while linked window: enter and up
-- new assigns of buttons of toolbar: see tooltip texts
 
-
-ROX-Filer original
-==================
+### ROX-Filer original | 1999 – 2014
 A RISC OS-like filer for X
 by Thomas Leonard
 
-
+- https://github.com/rox-desktop/rox-filer
 
 Quick start
 -----------
@@ -50,15 +50,6 @@ shell prompt):
 
 This will compile the filer (if necessary) and then run it.
 
-However, it is more common to use Zero Install or a distribution package. To
-get the filer using Zero Install, do:
-
-$ 0alias rox http://rox.sourceforge.net/2005/interfaces/ROX-Filer
-$ rox
-
-
-ROX-Filer
----------
 Documentation for ROX-Filer can be found in the directory ROX-Filer/Help.
 
 
@@ -71,12 +62,10 @@ the Free Software Foundation; either version 2 of the License, or
 
 This program is distributed in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
 GNU General Public License for more details.
 
 You should have received a copy of the GNU General Public License
-along with this program; if not, write to the Free Software
-Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
+along with this program. If not, write to the Free Software
+Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
 
-
-Please report any bugs to the [rox-devel mailing list](http://rox.sourceforge.net/desktop/lists).

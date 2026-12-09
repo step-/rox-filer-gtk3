@@ -2616,8 +2616,6 @@ static void filer_add_widgets(FilerWindow *filer_window, const gchar *wm_class)
 	gtk_widget_show(filer_window->scrollbar);
 	gtk_widget_realize(filer_window->window);
 
-	toolbar_update_min_buttons(filer_window);
-
 	gdk_window_set_role(gtk_widget_get_window(filer_window->window),
 			    filer_window->sym_path);
 }
@@ -2944,6 +2942,34 @@ gboolean filer_exists(FilerWindow *filer_window)
 FilerWindow *filer_get_by_id(const char *id)
 {
 	return g_hash_table_lookup(window_with_id, id);
+}
+
+FilerWindow *filer_get_active_window(void)
+{
+	Display *display;
+	Window focus;
+	int revert;
+	GList *next;
+
+	display = GDK_DISPLAY_XDISPLAY(gdk_display_get_default());
+	XGetInputFocus(display, &focus, &revert);
+
+	if (focus != None && focus != PointerRoot)
+	{
+		for (next = all_filer_windows; next; next = next->next)
+		{
+			FilerWindow *fwin = (FilerWindow *) next->data;
+			GdkWindow *window;
+
+			if (!fwin->window)
+				continue;
+			window = gtk_widget_get_window(fwin->window);
+			if (window && GDK_WINDOW_XID(window) == focus)
+				return fwin;
+		}
+	}
+
+	return window_with_focus;
 }
 
 void filer_set_id(FilerWindow *filer_window, const char *id)

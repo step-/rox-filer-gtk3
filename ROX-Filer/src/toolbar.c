@@ -59,13 +59,12 @@ struct _Tool {
 
 Option o_toolbar, o_toolbar_info, o_toolbar_disable;
 Option o_toolbar_min_buttons;
-int toolbar_usable_width = 0;
 
-/* Tie-breaker added to the measured floor: at the exact threshold a
- * sub-pixel rounding loss would push the Nth button into overflow,
- * whose ~26 px arrow then drags one more button down with it. Small
- * enough that it can never pull the (N+1)th button back in. */
-#define TOOLBAR_FLOOR_EPSILON 32
+/* Allowance added to the measured floor: the overflow arrow is about
+ * 26 px, and the window frame and row packing take the rest. Without
+ * it, sub-pixel rounding and the arrow push the Nth button into
+ * overflow. Small enough that it cannot pull the (N+1)th button back. */
+#define TOOLBAR_FLOOR_EPSILON 48
 
 /* TRUE if the button presses (or released) should open a new window,
  * rather than reusing the existing one.
@@ -101,8 +100,9 @@ static void toolbar_sort_clicked(GtkWidget *widget,
 				   FilerWindow *filer_window);
 static GtkWidget *add_button(GtkWidget *bar, Tool *tool,
 				FilerWindow *filer_window);
-static int toolbar_measure_usable(GtkWidget *bar);
-static void create_toolbar(GtkWidget *bar, FilerWindow *filer_window);
+static int toolbar_measure_usable(GtkWidget *bar, GtkWidget *info_box);
+static void create_toolbar(GtkWidget *bar, GtkWidget *row,
+			   FilerWindow *filer_window);
 static gboolean drag_motion(GtkWidget		*widget,
                             GdkDragContext	*context,
                             gint		x,
@@ -316,54 +316,59 @@ void toolbar_update_toolbar(FilerWindow *filer_window)
 {
 	g_return_if_fail(filer_window != NULL);
 
-	if (filer_window->toolbar)
+	if (filer_window->toolbar_info_box)
+	{
+		gtk_widget_destroy(filer_window->toolbar_info_box);
+		filer_window->toolbar_info_box = NULL;
+	}
+	else if (filer_window->toolbar)
 	{
 		gtk_widget_destroy(filer_window->toolbar);
-		filer_window->toolbar = NULL;
-		filer_window->toolbar_text = NULL;
-		filer_window->toolbar_size_text = NULL;
-		filer_window->toolbar_settings_text = NULL;
 	}
+	filer_window->toolbar = NULL;
+	filer_window->toolbar_text = NULL;
+	filer_window->toolbar_size_text = NULL;
+	filer_window->toolbar_settings_text = NULL;
 
 	if (o_toolbar.int_value != TOOLBAR_NONE)
 	{
+		filer_window->toolbar_info_box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 0);
+		gtk_widget_set_name(filer_window->toolbar_info_box, "rox-toolbar-info-box");
+		gtk_box_pack_start(filer_window->toplevel_vbox,
+				filer_window->toolbar_info_box, FALSE, TRUE, 0);
+		gtk_box_reorder_child(filer_window->toplevel_vbox,
+				filer_window->toolbar_info_box, 0);
+
 		filer_window->toolbar = gtk_toolbar_new();
 		gtk_widget_set_name(filer_window->toolbar, "rox-toolbar");
+		gtk_box_pack_start(GTK_BOX(filer_window->toolbar_info_box),
+				filer_window->toolbar, TRUE, TRUE, 0);
 
-		gtk_box_pack_start(filer_window->toplevel_vbox,
-				filer_window->toolbar, FALSE, TRUE, 0);
-		gtk_box_reorder_child(filer_window->toplevel_vbox,
-				filer_window->toolbar, 0);
+		create_toolbar(filer_window->toolbar,
+				filer_window->toolbar_info_box, filer_window);
 
-		create_toolbar(filer_window->toolbar, filer_window);
-
-		gtk_widget_show_all(filer_window->toolbar);
-
-		if (gtk_widget_get_realized(filer_window->window))
-			toolbar_update_min_buttons(filer_window);
+		gtk_widget_show_all(filer_window->toolbar_info_box);
+		if (!o_toolbar_info.int_value)
+			gtk_widget_hide(gtk_widget_get_parent(filer_window->toolbar_text));
 	}
 
 	filer_target_mode(filer_window, NULL, NULL, NULL);
 	toolbar_update_info(filer_window);
 }
 
-/* Re-measure the auto-resize usable floor. In GTK3 a pre-realize
- * measurement returns zero (icons cannot be resolved yet), so this must
- * be called once the window is realized.
+/* Measure the auto-resize usable floor for this window. The count area
+ * is part of the row, so its width is reserved too. In GTK3 a
+ * pre-realize measurement returns zero (icons cannot be resolved yet),
+ * so call this when the window is realized.
  */
-void toolbar_update_min_buttons(FilerWindow *filer_window)
+int toolbar_get_usable_width(FilerWindow *filer_window)
 {
-	int m;
+	if (!filer_window || !filer_window->toolbar ||
+	    !filer_window->toolbar_info_box)
+		return 0;
 
-	if (!filer_window->toolbar)
-		return;
-
-	m = toolbar_measure_usable(filer_window->toolbar);
-
-	/* An unrealized bar measures all-zero; keep the previous value
-	 * rather than recording garbage. */
-	if (m > 0 || toolbar_usable_width == 0)
-		toolbar_usable_width = m;
+	return toolbar_measure_usable(filer_window->toolbar,
+				      filer_window->toolbar_info_box);
 }
 
 /****************************************************************
@@ -883,6 +888,9 @@ static gint bar_scrolled(
 		GtkWidget *tool_item = l->data;
 		GtkAllocation alloc;
 
+		if (!gtk_widget_get_mapped(tool_item))
+			continue;
+
 		gtk_widget_get_allocation(tool_item, &alloc);
 		if (event->x >= alloc.x && event->x < alloc.x + alloc.width &&
 		    event->y >= alloc.y && event->y < alloc.y + alloc.height)
@@ -927,13 +935,11 @@ static void toolbar_new_clicked(GtkWidget *widget, FilerWindow *filer_window)
 
 /* Exact width at which the first `toolbar_min_buttons' toolbar children
  * are visible and the rest live in the overflow pulldown: hide the
- * surplus children, take the bar's natural width (which then includes
- * the real gaps, margins and chrome for exactly those children), and
- * show them again. Every child counts — buttons as well as the trailing
- * item-totals label, which is simply the last one. Returns 0 when the
- * option is off or the bar has no children.
+ * surplus children, take the whole row's natural width (which then
+ * includes the real gaps, margins, chrome and info area), and show
+ * them again. Returns 0 when the option is off.
  */
-static int toolbar_measure_usable(GtkWidget *bar)
+static int toolbar_measure_usable(GtkWidget *bar, GtkWidget *info_box)
 {
 	GList	*kids, *l;
 	int	i = 0, want;
@@ -941,7 +947,7 @@ static int toolbar_measure_usable(GtkWidget *bar)
 
 	want = o_toolbar_min_buttons.int_value;
 
-	if (want <= 0)
+	if (want <= 0 || !info_box)
 		return 0;
 
 	kids = gtk_container_get_children(GTK_CONTAINER(bar));
@@ -952,7 +958,7 @@ static int toolbar_measure_usable(GtkWidget *bar)
 		i++;
 	}
 
-	gtk_widget_get_preferred_size(bar, NULL, &req);
+	gtk_widget_get_preferred_size(info_box, NULL, &req);
 
 	for (l = kids; l; l = l->next)
 	{
@@ -989,7 +995,8 @@ static void hook_toolbar_arrow(GtkWidget *widget, gpointer data)
 }
 
 /* If filer_window is NULL, the toolbar is for the options window */
-static void create_toolbar(GtkWidget *bar, FilerWindow *filer_window)
+static void create_toolbar(GtkWidget *bar, GtkWidget *row,
+			   FilerWindow *filer_window)
 {
 	GtkWidget	*b;
 	int i;
@@ -1018,19 +1025,47 @@ static void create_toolbar(GtkWidget *bar, FilerWindow *filer_window)
 
 	if (filer_window)
 	{
-		/* The item-totals label is appended after the buttons; its
-		 * width is covered by the usable floor when N reaches it. */
-
 		filer_window->toolbar_text = gtk_label_new(
 				o_toolbar_info.int_value ? _("_N_Items_") : "");
+		gtk_label_set_ellipsize(GTK_LABEL(filer_window->toolbar_text),
+				PANGO_ELLIPSIZE_END);
 		gtk_widget_set_halign(filer_window->toolbar_text, GTK_ALIGN_START);
 		gtk_widget_set_valign(filer_window->toolbar_text, GTK_ALIGN_CENTER);
-		GtkToolItem *item = gtk_tool_item_new();
-		gtk_container_add(GTK_CONTAINER(item), filer_window->toolbar_text);
-		gtk_toolbar_insert(GTK_TOOLBAR(bar), item, -1);
 
-		if (filer_window)
-			toolbar_usable_width = toolbar_measure_usable(bar);
+		GtkWidget *event_box = gtk_event_box_new();
+		gtk_widget_set_name(event_box, "rox-toolbar-count");
+		gtk_event_box_set_visible_window(GTK_EVENT_BOX(event_box), FALSE);
+		gtk_widget_set_valign(event_box, GTK_ALIGN_CENTER);
+		gtk_widget_set_margin_start(event_box, 6);
+		gtk_widget_set_margin_end(event_box, 6);
+		gtk_container_add(GTK_CONTAINER(event_box), filer_window->toolbar_text);
+		gtk_box_pack_end(GTK_BOX(row), event_box, FALSE, FALSE, 0);
+		gtk_widget_set_tooltip_text(event_box,
+			_("File count and selection\n"
+			  "  Left: Open directory under cursor\n"
+			  "  Right: Go to parent directory\n"
+			  "  Middle: Unlink windows and reset view\n"
+			  "  Left drag: Move window\n"
+			  "  Right drag: Resize window\n"
+			  "Scroll on empty toolbar space:\n"
+			  "  Scroll: Move cursor to next or previous directory and open linked view window\n"
+			  "  Ctrl+Scroll: Scroll this view\n"
+			  "  Shift+Scroll: Scroll linked view"));
+
+		gtk_widget_add_events(event_box,
+				GDK_BUTTON_PRESS_MASK | GDK_BUTTON_RELEASE_MASK |
+				GDK_POINTER_MOTION_MASK);
+		g_signal_connect(event_box, "button_press_event",
+				G_CALLBACK(bar_pressed), filer_window);
+		g_signal_connect(event_box, "button_release_event",
+				G_CALLBACK(bar_released), filer_window);
+		g_signal_connect(event_box, "motion_notify_event",
+				G_CALLBACK(bar_motion), filer_window);
+		g_signal_connect_swapped(event_box, "enter_notify_event",
+				G_CALLBACK(bar_enter), filer_window);
+
+		if (!o_toolbar_info.int_value)
+			gtk_widget_set_no_show_all(event_box, TRUE);
 
 		gtk_widget_set_size_request(bar, 100, -1);
 
@@ -1404,15 +1439,6 @@ static void option_notify(void)
 		filer_resize_all(TRUE);
 	} else if (o_toolbar_min_buttons.has_changed)
 	{
-		GList	*next;
-
-		/* Re-measure with the new N before resizing; the toolbar
-		 * itself is unchanged, so nothing else refreshes the
-		 * cached floor. */
-		for (next = all_filer_windows; next; next = next->next)
-			toolbar_update_min_buttons(
-					(FilerWindow *) next->data);
-
 		filer_resize_all(TRUE);
 	}
 }
@@ -1486,7 +1512,7 @@ static GList *build_tool_options(Option *option, xmlNode *node, gchar *label)
 	g_return_val_if_fail(option != NULL, NULL);
 
 	option->widget = gtk_toolbar_new();
-	create_toolbar(option->widget, NULL);
+	create_toolbar(option->widget, NULL, NULL);
 
 	option->update_widget = update_tools;
 	option->read_widget = read_tools;

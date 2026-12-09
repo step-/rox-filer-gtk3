@@ -94,6 +94,7 @@ struct _FilerWindow
 	gpointer	target_data;
 
 	GtkWidget	*toolbar;
+	GtkWidget	*toolbar_info_box;
 	GtkWidget	*toolbar_text;
 	GtkWidget	*scrollbar;
 	GtkLabel	*toolbar_size_text;
@@ -189,6 +190,7 @@ void filer_change_to(FilerWindow *filer_window,
 			const char *path, const char *from);
 gboolean filer_exists(FilerWindow *filer_window);
 FilerWindow *filer_get_by_id(const char *id);
+FilerWindow *filer_get_active_window(void);
 void filer_set_id(FilerWindow *, const char *id);
 void filer_open_parent(FilerWindow *filer_window);
 void filer_go_back(FilerWindow *filer_window);

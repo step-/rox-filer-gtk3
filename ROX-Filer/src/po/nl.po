@@ -24,7 +24,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ROX-Filer 2.2.0\n"
 "Report-Msgid-Bugs-To: <https://github.com/step-/rox-filer-gtk3/issues>\n"
-"POT-Creation-Date: 2026-11-24 13:21+0100\n"
+"POT-Creation-Date: 2026-12-09 09:41+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Jan Wagemakers <janw@easynet.be>\n"
 "Language-Team: ROX Mailing List <rox-devel@sourceforge.net>\n"
@@ -37,7 +37,7 @@ msgstr ""
 msgid "<src>"
 msgstr ""
 
-#: abox.c:212 bulk_rename.c:81 filer.c:5065 gtksavebox.c:300 gui_support.c:196
+#: abox.c:212 bulk_rename.c:81 filer.c:5091 gtksavebox.c:300 gui_support.c:196
 #: icon.c:923
 #, fuzzy
 msgid "_Cancel"
@@ -367,11 +367,11 @@ msgstr ""
 msgid "ERROR"
 msgstr "FOUT"
 
-#: action.c:825 main.c:1052 main.c:1066
+#: action.c:825 main.c:1208 main.c:1222
 msgid "Yes"
 msgstr "Ja"
 
-#: action.c:828 main.c:1054 main.c:1066
+#: action.c:828 main.c:1210 main.c:1222
 msgid "No"
 msgstr "Nee"
 
@@ -684,7 +684,7 @@ msgstr "Aankoppelen / Afkoppelen"
 msgid "ROX-Filer does not yet support mount points on your system. Sorry."
 msgstr "ROX-Filer ondersteunt nog geen aankoppelpunten op uw systeem. Sorry."
 
-#: action.c:2493 menu.c:1005 tips:254
+#: action.c:2493 menu.c:1005 tips:256
 msgid "Delete"
 msgstr "Verwijderen"
 
@@ -697,7 +697,7 @@ msgid "Don't confirm deletion of non-writeable items"
 msgstr "Geen bevestiging vragen voor verwijderen van niet-schrijfbare items"
 
 #: action.c:2510 action.c:2572 action.c:2638 action.c:2729 action.c:2787
-#: tips:261
+#: tips:263
 msgid "Brief"
 msgstr "Beknopt"
 
@@ -737,7 +737,7 @@ msgstr "Toegangsrechten"
 msgid "Don't list processed files"
 msgstr "Toon geen verwerkte bestanden"
 
-#: action.c:2575 action.c:2641 tips:263
+#: action.c:2575 action.c:2641 tips:265
 msgid "Recurse"
 msgstr "Doorlopen"
 
@@ -765,7 +765,7 @@ msgstr "Verander de inhoud van sub-mappen"
 msgid "Type:"
 msgstr "Type:"
 
-#: action.c:2696 dnd.c:1201 menu.c:991 tips:248
+#: action.c:2696 dnd.c:1201 menu.c:991 tips:250
 msgid "Copy"
 msgstr "Kopiëren"
 
@@ -774,29 +774,29 @@ msgstr "Kopiëren"
 msgid "Don't confirm over-write."
 msgstr "Niet alle bewerkingen bevestigen"
 
-#: action.c:2717 action.c:2775 tips:269
+#: action.c:2717 action.c:2775 tips:271
 msgid "Ignore Older"
 msgstr ""
 
-#: action.c:2718 action.c:2776 tips:270
+#: action.c:2718 action.c:2776 tips:272
 #, fuzzy
 msgid "Silently ignore if source is older than destination."
 msgstr "Alleen overschrijven als het bronbestand nieuwer is dan de bestemming."
 
-#: action.c:2721 action.c:2779 tips:267
+#: action.c:2721 action.c:2779 tips:269
 msgid "Newer"
 msgstr "Nieuwer"
 
-#: action.c:2722 action.c:2780 tips:268
+#: action.c:2722 action.c:2780 tips:270
 #, fuzzy
 msgid "Always over-write if source is newer than destination."
 msgstr "Alleen overschrijven als het bronbestand nieuwer is dan de bestemming."
 
-#: action.c:2725 action.c:2783 tips:265
+#: action.c:2725 action.c:2783 tips:267
 msgid "Merge"
 msgstr ""
 
-#: action.c:2726 action.c:2784 tips:266
+#: action.c:2726 action.c:2784 tips:268
 #, fuzzy
 msgid "Always merge directories."
 msgstr "mappen"
@@ -805,7 +805,7 @@ msgstr "mappen"
 msgid "Only log directories as they are copied"
 msgstr "Enkel mappen tonen als deze gekopieerd worden"
 
-#: action.c:2754 dnd.c:1202 tips:250
+#: action.c:2754 dnd.c:1202 tips:252
 msgid "Move"
 msgstr "Verplaatsen"
 
@@ -813,7 +813,7 @@ msgstr "Verplaatsen"
 msgid "Don't log each file as it is moved"
 msgstr "Niet elk bestand tonen terwijl het verplaatst wordt"
 
-#: action.c:2811 tips:252
+#: action.c:2811 tips:254
 msgid "Link"
 msgstr "Symlink"
 
@@ -879,7 +879,7 @@ msgstr "Titel"
 msgid "Path"
 msgstr "Pad"
 
-#: bookmarks.c:373 filer.c:5070 gui_support.c:198 usericons.c:359
+#: bookmarks.c:373 filer.c:5096 gui_support.c:198 usericons.c:359
 #, fuzzy
 msgid "_Delete"
 msgstr "Verwijderen"
@@ -1379,149 +1379,149 @@ msgstr ""
 "selecteren.\n"
 "Zorg ervoor dat Numlock aanstaat bij gebruik van het nummerieke klavier"
 
-#: filer.c:2994
+#: filer.c:3020
 msgid "A"
 msgstr ""
 
-#: filer.c:2995 filer.c:3007
+#: filer.c:3021 filer.c:3033
 msgid "!"
 msgstr ""
 
-#: filer.c:2998 find.c:924
+#: filer.c:3024 find.c:924
 msgid "G"
 msgstr ""
 
-#: filer.c:3003
+#: filer.c:3029
 msgid "S"
 msgstr "S"
 
-#: filer.c:3008
+#: filer.c:3034
 msgid "T"
 msgstr "M"
 
-#: filer.c:3009
+#: filer.c:3035
 msgid "D"
 msgstr ""
 
-#: filer.c:3010
+#: filer.c:3036
 msgid "F"
 msgstr ""
 
-#: filer.c:3020
+#: filer.c:3046
 msgid "ALL, "
 msgstr ""
 
-#: filer.c:3020
+#: filer.c:3046
 msgid "Not ALL, "
 msgstr ""
 
-#: filer.c:3025
+#: filer.c:3051
 #, c-format
 msgid "Glob (%s), "
 msgstr ""
 
-#: filer.c:3033
+#: filer.c:3059
 msgid "Scanning, "
 msgstr "Scannen, "
 
-#: filer.c:3036
+#: filer.c:3062
 msgid "Thumbs, "
 msgstr "Miniaturen, "
 
-#: filer.c:3036
+#: filer.c:3062
 #, fuzzy
 msgid "Not Thumbs, "
 msgstr "Miniaturen, "
 
-#: filer.c:3037
+#: filer.c:3063
 msgid "Dirs only, "
 msgstr ""
 
-#: filer.c:3038
+#: filer.c:3064
 msgid "Files only, "
 msgstr ""
 
-#: filer.c:3508
+#: filer.c:3534
 msgid "Symbolic link to "
 msgstr "Symbolische link naar "
 
-#: filer.c:3561
+#: filer.c:3587
 msgid "This filename is not valid UTF-8. You should rename it.\n"
 msgstr ""
 "Dit bestand heeft geen geldige UTF-8 naam.  U zou het moeten hernoemen.\n"
 
-#: filer.c:3992 menu.c:4209
+#: filer.c:4018 menu.c:4209
 msgid "Item no longer exists!"
 msgstr "Item bestaat niet meer!"
 
-#: filer.c:4824
+#: filer.c:4850
 msgid "▼"
 msgstr ""
 
-#: filer.c:4824
+#: filer.c:4850
 msgid "▽"
 msgstr ""
 
-#: filer.c:4835
+#: filer.c:4861
 msgid "▷"
 msgstr ""
 
-#: filer.c:4835
+#: filer.c:4861
 msgid "▶"
 msgstr ""
 
-#: filer.c:5074 icon.c:925 options.c:975
+#: filer.c:5100 icon.c:925 options.c:975
 msgid "_OK"
 msgstr ""
 
-#: filer.c:5083
+#: filer.c:5109
 msgid "Select display properties to save"
 msgstr "Selecteer weergave eigenschappen om te bewaren"
 
-#: filer.c:5088
+#: filer.c:5114
 msgid "<b>Save display settings for parent directory/*</b>"
 msgstr ""
 
-#: filer.c:5089
+#: filer.c:5115
 msgid "<b>Save display settings for directory</b>"
 msgstr ""
 
-#: filer.c:5096
+#: filer.c:5122
 #, fuzzy
 msgid "Select settings to save"
 msgstr "Selecteer weergave eigenschappen om te bewaren"
 
-#: filer.c:5103
+#: filer.c:5129
 msgid "Position"
 msgstr "Positie"
 
-#: filer.c:5108
+#: filer.c:5134
 #, fuzzy
 msgid "Window size"
 msgstr "Venster"
 
-#: filer.c:5113
+#: filer.c:5139
 msgid "Show hidden"
 msgstr "Toon verborgen"
 
-#: filer.c:5119
+#: filer.c:5145
 #, fuzzy
 msgid "Display style (Icon size)"
 msgstr "Weergave stijl"
 
-#: filer.c:5125
+#: filer.c:5151
 msgid "Sort type and order"
 msgstr "Sorteer op type en volgorde"
 
-#: filer.c:5130
+#: filer.c:5156
 msgid "Details"
 msgstr "Details"
 
-#: filer.c:5135 tips:157 tips:158
+#: filer.c:5161 tips:159 tips:160
 msgid "Thumbnails"
 msgstr "Miniaturen"
 
-#: filer.c:5141
+#: filer.c:5167
 msgid "Filter"
 msgstr "Filter"
 
@@ -2032,7 +2032,7 @@ msgstr ""
 "%s\n"
 "(nota: oude link is gewist)"
 
-#: infobox.c:620 tips:330
+#: infobox.c:620 tips:332
 msgid "Error:"
 msgstr "Fout:"
 
@@ -2298,9 +2298,14 @@ msgid ""
 "      --dump-css\tprint internal CSS to stdout and exit\n"
 "      --exit\t\tclose all windows of this configuration\n"
 "      --exit-force\tquit without prompting; quits a blocked --exit\n"
+"      --list-windows\tlist filer window IDs and paths\n"
+"      --mb-sh-set=TEXT\tset the shell command minibuffer\n"
+"      --mb-sh-submit\tsubmit the shell command minibuffer\n"
+"      --mb-sh-run=TEXT\tset and submit the shell command minibuffer\n"
 "      --options\t\topen the Options dialog\n"
 "      --property=FILE\tprint FILE's properties and exit\n"
 "      --property0=FILE\tsame, NUL-separated records\n"
+"      --window=ID\ttarget a filer window or open a directory with ID\n"
 "\n"
 "Report bugs to %s.\n"
 "Home page (including updated versions): http://rox.sourceforge.net/\n"
@@ -2331,11 +2336,11 @@ msgstr ""
 "\n"
 "Rapporteer bugs aan "
 
-#: main.c:276
+#: main.c:292
 msgid "Trying to continue..."
 msgstr ""
 
-#: main.c:282
+#: main.c:298
 msgid ""
 "We got a BadWindow error from the X server. This might be due to this GTK "
 "bug (during drag-and-drop?):\n"
@@ -2347,14 +2352,19 @@ msgstr ""
 "http://bugzilla.gnome.org/show_bug.cgi?id=152151\n"
 "Poging om verder te gaan..."
 
-#: main.c:442
+#: main.c:480
 #, c-format
 msgid ""
 "/* Save this file as %s/style.css */\n"
 "\n"
 msgstr ""
 
-#: main.c:482
+#: main.c:529
+#, c-format
+msgid "Ignoring option %s because --mb-sh-set is used\n"
+msgstr ""
+
+#: main.c:541
 msgid ""
 "The -o argument is no longer used. You can turn on override redirect from "
 "the Options box instead."
@@ -2362,90 +2372,125 @@ msgstr ""
 "Het -o argument wordt niet meer gebruikt. Aanzetten kan nu d.m.v. 'controle "
 "overnemen' vanuit het Opties-venster."
 
-#: main.c:711
+#: main.c:751 main.c:761 main.c:771
+#, c-format
+msgid "Conflicting minibuffer options\n"
+msgstr ""
+
+#: main.c:782
+#, c-format
+msgid "--window specified twice\n"
+msgstr ""
+
+#: main.c:813
 #, c-format
 msgid "Invalid --view-type %s (1=Icon,2=List)\n"
 msgstr ""
 
-#: main.c:764
+#: main.c:866
 #, c-format
 msgid "Running as user '%s'"
 msgstr "Lopend als gebruiker '%s'"
 
-#: main.c:875
+#: main.c:873
+#, c-format
+msgid "Ignoring argument %s because --mb-sh-set is used\n"
+msgstr ""
+
+#: main.c:888
+#, c-format
+msgid "--window cannot be used with -R\n"
+msgstr ""
+
+#: main.c:893
+#, c-format
+msgid "--window cannot be combined with other actions\n"
+msgstr ""
+
+#: main.c:898
+#, c-format
+msgid "--window accepts at most one directory\n"
+msgstr ""
+
+#: main.c:906
+#, fuzzy, c-format
+msgid "--window requires a directory: %s\n"
+msgstr "Kan map status niet verkrijgen: %s"
+
+#: main.c:1030
 msgid ""
 "--view-type 1=Icon,2=List is supported only with a single directory window.\n"
 "Use -d DIR, -s FILE, or a single directory path.\n"
 msgstr ""
 
-#: main.c:1044
+#: main.c:1200
 #, c-format
 msgid "Compiled with GTK version %s\n"
 msgstr "Gecompileerd met GTK versie %s\n"
 
-#: main.c:1045
+#: main.c:1201
 #, c-format
 msgid "Running with GTK version %d.%d.%d\n"
 msgstr "Lopende onder GTK versie %d.%d.%d\n"
 
-#: main.c:1049
+#: main.c:1205
 msgid "features set at compile time"
 msgstr "mogelijkheden ingesteld tijdens het compileren"
 
-#: main.c:1050
+#: main.c:1206
 msgid "Large File Support"
 msgstr "Ondersteuning voor grote bestanden"
 
-#: main.c:1057
+#: main.c:1213
 msgid "Binary compatibility"
 msgstr "Binaire uitwisselbaarheid"
 
-#: main.c:1059
+#: main.c:1215
 msgid "Yes (can run with older glibc versions)"
 msgstr "Ja (kan werken met oudere glibc versies)"
 
-#: main.c:1061
+#: main.c:1217
 msgid "No (apsymbols.h not found)"
 msgstr "Nee (apsymbols.h niet gevonden)"
 
-#: main.c:1065
+#: main.c:1221
 #, fuzzy
 msgid "Extended attribute support"
 msgstr "Uitgebreide attributen"
 
-#: main.c:1219
+#: main.c:1413
 #, fuzzy, c-format
 msgid "Unable to read '%s': %s"
 msgstr "Mislukt om bestand te openen '%s': %s"
 
-#: main.c:1258
+#: main.c:1452
 #, c-format
 msgid ""
 "Left-click to run %s.\n"
 "Right-click for a list of versions."
 msgstr ""
 
-#: main.c:1303 menu.c:2341 menu.c:2461 menu.c:2467
+#: main.c:1497 menu.c:2341 menu.c:2461 menu.c:2467
 #, c-format
 msgid "Error creating '%s': %s"
 msgstr "Fout tijdens maken bestand '%s': %s"
 
-#: main.c:1335 main.c:1339 toolbar.c:199
+#: main.c:1529 main.c:1533 toolbar.c:199
 #, fuzzy
 msgid "Save"
 msgstr "Bewaren Als:"
 
-#: main.c:1344
+#: main.c:1538
 msgid "Start script"
 msgstr ""
 
-#: main.c:1372
+#: main.c:1566
 msgid ""
 "Click to save a script to run ROX-Filer.\n"
 "If you are using Zero Install you should use 0alias instead."
 msgstr ""
 
-#: main.c:1400
+#: main.c:1594
 msgid ""
 "Re-read style.css from your ROX-Filer\n"
 "configuration folder.\n"
@@ -2559,7 +2604,7 @@ msgstr "Sorteer op datum"
 msgid "Sort by Size"
 msgstr "Sorteer op grootte"
 
-#: menu.c:1081 toolbar.c:571
+#: menu.c:1081 toolbar.c:576
 #, fuzzy
 msgid "Sort by permissions"
 msgstr "Toegangsrechten"
@@ -3125,36 +3170,36 @@ msgstr "Hernoemen"
 msgid "Set keyboard shortcuts"
 msgstr "Toetsenbord sneltoetsen instellen"
 
-#: minibuffer.c:145
+#: minibuffer.c:147
 msgid "Goto:"
 msgstr "Ga naar:"
 
-#: minibuffer.c:146
+#: minibuffer.c:148
 msgid "Shell:"
 msgstr "Shell:"
 
-#: minibuffer.c:147
+#: minibuffer.c:149
 msgid "Select If:"
 msgstr "Selecteren Als:"
 
-#: minibuffer.c:148
+#: minibuffer.c:150
 msgid "Select Named:"
 msgstr "Selecteer Genoemde:"
 
-#: minibuffer.c:149
+#: minibuffer.c:151
 #, fuzzy
 msgid "Reg Select (i):"
 msgstr "Selecteren Als:"
 
-#: minibuffer.c:150
+#: minibuffer.c:152
 msgid "Pattern:"
 msgstr "Patroon:"
 
-#: minibuffer.c:151
+#: minibuffer.c:153
 msgid "Temp Filter (reg-i):"
 msgstr ""
 
-#: minibuffer.c:335
+#: minibuffer.c:350
 msgid ""
 "Enter the name of a file and I'll display it for you. Press Tab to fill in "
 "the longest match. Escape to close the minibuffer."
@@ -3162,14 +3207,14 @@ msgstr ""
 "Geef een bestandsnaam en ik zal het tonen. Druk op Tab om het d.m.v. de "
 "langste overeenkomst aan te vullen. Esc om de minibuffer te sluiten."
 
-#: minibuffer.c:341
+#: minibuffer.c:356
 msgid ""
 "Enter a shell command to execute. Click on a file to add it to the buffer."
 msgstr ""
 "Geef een uit te voeren shell opdracht. Klik op een bestand om het aan de "
 "buffer toe te voegen."
 
-#: minibuffer.c:346
+#: minibuffer.c:361
 #, fuzzy
 msgid ""
 "Enter a file name pattern to select all matching files:\n"
@@ -3189,7 +3234,7 @@ msgstr ""
 "[a-z] betekend elk karakter van a tot z (kleine letters)\n"
 "*.png betekend elke bestandsnaam eindigen op '.png'"
 
-#: minibuffer.c:355
+#: minibuffer.c:370
 msgid ""
 "Enter a file name pattern to select all matching files:\n"
 "\n"
@@ -3207,7 +3252,7 @@ msgstr ""
 "[a-z] betekend elk karakter van a tot z (kleine letters)\n"
 "*.png betekend elke bestandsnaam eindigen op '.png'"
 
-#: minibuffer.c:367
+#: minibuffer.c:382
 msgid ""
 "Enter a pattern to match for files to be shown.  An empty filter turns the "
 "filter off."
@@ -3215,7 +3260,7 @@ msgstr ""
 "Geef een patroon om overeenstemmende bestanden te tonen. Een lege filter "
 "schakelt de filter uit."
 
-#: minibuffer.c:373
+#: minibuffer.c:388
 #, fuzzy
 msgid ""
 "Enter a pattern to match for files to be shown and press Enter Key.\n"
@@ -3224,7 +3269,7 @@ msgstr ""
 "Geef een patroon om overeenstemmende bestanden te tonen. Een lege filter "
 "schakelt de filter uit."
 
-#: minibuffer.c:1060
+#: minibuffer.c:1094
 msgid "Invalid Find condition"
 msgstr "Ongeldige zoekconditie"
 
@@ -3280,7 +3325,7 @@ msgstr "(opslaan is uitgezet door de CHOICESPATH variabele)"
 msgid "Error saving %s: %s"
 msgstr "Fout tijdens bewaren bestand %s: %s"
 
-#: options.c:1836
+#: options.c:1840
 msgid "Missing '='"
 msgstr "Ontbrekende '='"
 
@@ -3527,22 +3572,50 @@ msgstr "Toon voorbeeldplaatjes"
 msgid "rox-thumb-manager not found — install fatdog thumbnailers package"
 msgstr ""
 
-#: remote.c:852
+#: remote.c:865
+#, fuzzy
+msgid "Unknown minibuffer type"
+msgstr "Onbekend type:"
+
+#: remote.c:872
+msgid "Shell submission is disabled"
+msgstr ""
+
+#: remote.c:879
+msgid "Text is required"
+msgstr ""
+
+#: remote.c:891
+#, fuzzy
+msgid "Unknown window ID"
+msgstr "Onbekend"
+
+#: remote.c:892
+#, fuzzy
+msgid "No active filer window"
+msgstr "Bestandsvenster sluiten"
+
+#: remote.c:905
+#, fuzzy
+msgid "Empty shell command"
+msgstr "Geef een shell opdracht:"
+
+#: remote.c:999
 #, c-format
 msgid "Unknown style '%s'"
 msgstr "Onbekende stijl '%s'"
 
-#: remote.c:874
+#: remote.c:1021
 #, c-format
 msgid "Unknown details type '%s'"
 msgstr "Onbekend detail type '%s'"
 
-#: remote.c:903
+#: remote.c:1050
 #, c-format
 msgid "Unknown sorting type '%s'"
 msgstr "Onbekend sorteer type '%s'"
 
-#: remote.c:1460
+#: remote.c:1607
 #, c-format
 msgid ""
 "ROX-Filer is about to exit.\n"
@@ -3555,16 +3628,16 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: remote.c:1468
+#: remote.c:1615
 #, fuzzy
 msgid "Force close"
 msgstr "Forceren"
 
-#: remote.c:1469
+#: remote.c:1616
 msgid "Keep running"
 msgstr ""
 
-#: remote.c:1670
+#: remote.c:1860
 #, c-format
 msgid "Attempt to invoke unknown SOAP method '%s'"
 msgstr "Poging onbekende SOAP methode '%s' aan te roepen"
@@ -3883,40 +3956,55 @@ msgstr "Geen items %s"
 msgid "%u selected (%s)"
 msgstr "%u geselecteerd (%s)"
 
-#: toolbar.c:570
+#: toolbar.c:575
 msgid "Sort by name"
 msgstr "Sorteer op naam"
 
-#: toolbar.c:570
+#: toolbar.c:575
 msgid "Sort by type"
 msgstr "Sorteer op type"
 
-#: toolbar.c:570
+#: toolbar.c:575
 msgid "Sort by date"
 msgstr "Sorteer op datum"
 
-#: toolbar.c:570
+#: toolbar.c:575
 msgid "Sort by size"
 msgstr "Sorteer op grootte"
 
-#: toolbar.c:571
+#: toolbar.c:576
 msgid "Sort by owner"
 msgstr "Sorteer op eigenaar"
 
-#: toolbar.c:571
+#: toolbar.c:576
 msgid "Sort by group"
 msgstr "Sorteer op groep"
 
-#: toolbar.c:611
+#: toolbar.c:616
 msgid "ascending"
 msgstr "stijgend"
 
-#: toolbar.c:611
+#: toolbar.c:616
 msgid "descending"
 msgstr "dalend"
 
-#: toolbar.c:1025
+#: toolbar.c:1029
 msgid "_N_Items_"
+msgstr ""
+
+#: toolbar.c:1044
+msgid ""
+"File count and selection\n"
+"  Left: Open directory under cursor\n"
+"  Right: Go to parent directory\n"
+"  Middle: Unlink windows and reset view\n"
+"  Left drag: Move window\n"
+"  Right drag: Resize window\n"
+"Scroll on empty toolbar space:\n"
+"  Scroll: Move cursor to next or previous directory and open linked view "
+"window\n"
+"  Ctrl+Scroll: Scroll this view\n"
+"  Shift+Scroll: Scroll linked view"
 msgstr ""
 
 #: type.c:226
@@ -4070,12 +4158,12 @@ msgstr ""
 "Mislukt om een link ongedaan te maken '%s':\n"
 "%s"
 
-#: type.c:2050
+#: type.c:2060
 #, fuzzy
 msgid "Reset to defaults"
 msgstr "(gebruik standaard)"
 
-#: type.c:2138
+#: type.c:2148
 #, fuzzy
 msgid "System Default"
 msgstr "Standaard grootte:"
@@ -4334,7 +4422,7 @@ msgstr ""
 msgid "Largest window size:"
 msgstr "Maximale venstergrootte:"
 
-#: tips:10 tips:13 tips:191 tips:343 ../Templates.ui.h:17
+#: tips:10 tips:13 tips:193 tips:345 ../Templates.ui.h:17
 #, no-c-format
 msgid "%"
 msgstr "%"
@@ -4430,7 +4518,7 @@ msgstr ""
 msgid "Single-click navigation"
 msgstr "Enkel klik navigatie"
 
-#: tips:27 tips:199
+#: tips:27 tips:201
 msgid ""
 "Clicking on an item opens it with this on. Hold down Control to select the "
 "item instead. If off, clicking once selects an item; double click to open "
@@ -4503,7 +4591,7 @@ msgstr "Mappen altijd eerst (voor sorteren op naam)"
 msgid "If on, the Sort by Dates are reversed."
 msgstr ""
 
-#: tips:39 tips:366
+#: tips:39 tips:368
 msgid "Tweaks"
 msgstr ""
 
@@ -4627,7 +4715,7 @@ msgstr ""
 msgid "Huge Icons size:"
 msgstr "Reusachtige iconen"
 
-#: tips:67 tips:86 tips:89 tips:94 tips:113 tips:376 tips:379
+#: tips:67 tips:86 tips:89 tips:94 tips:113 tips:378 tips:381
 msgid "pixels"
 msgstr "pixels"
 
@@ -4639,15 +4727,15 @@ msgstr ""
 msgid "Default size:"
 msgstr "Standaard grootte:"
 
-#: tips:72 tips:306
+#: tips:72 tips:308
 msgid "Huge Icons"
 msgstr "Reusachtige iconen"
 
-#: tips:73 tips:305
+#: tips:73 tips:307
 msgid "Large Icons"
 msgstr "Grote iconen"
 
-#: tips:74 tips:304
+#: tips:74 tips:306
 msgid "Small Icons"
 msgstr "Kleine iconen"
 
@@ -4961,26 +5049,36 @@ msgstr ""
 "meer items overeenkomen zelfs als er wel letters toegevoegd worden."
 
 #: tips:153
-#, fuzzy
-msgid "Stdout handler"
-msgstr "Download afhandeling"
+msgid "Allow RPC shell submission"
+msgstr ""
 
 #: tips:154
 msgid ""
-"This will be run when Mini Shell puts out string to stdout. $1 is the string."
+"Allow the Minibuffer SOAP method, --mb-sh-submit and --mb-sh-run to submit "
+"shell commands. Disabled by default."
 msgstr ""
 
 #: tips:155
 #, fuzzy
+msgid "Stdout handler"
+msgstr "Download afhandeling"
+
+#: tips:156
+msgid ""
+"This will be run when Mini Shell puts out string to stdout. $1 is the string."
+msgstr ""
+
+#: tips:157
+#, fuzzy
 msgid "Errout handler"
 msgstr "Fout in afhandeling %s: %s"
 
-#: tips:156
+#: tips:158
 msgid ""
 "This will be run when Mini Shell puts out string to errout. $1 is the string."
 msgstr ""
 
-#: tips:159
+#: tips:161
 msgid ""
 "When thumbnails are turned on, each image file in a directory is loaded and "
 "a small thumbnail of it is shown."
@@ -4988,11 +5086,11 @@ msgstr ""
 "Wanneer miniaturen aanstaan zal elke afbeelding in een map geladen worden en "
 "een miniatuur ervan zal getoond worden."
 
-#: tips:160
+#: tips:162
 msgid "Show image thumbnails"
 msgstr "Toon voorbeeldplaatjes"
 
-#: tips:161
+#: tips:163
 msgid ""
 "This is the default setting for new windows. Use the Display menu to turn "
 "thumbnails on and off for individual windows."
@@ -5000,34 +5098,34 @@ msgstr ""
 "Dit is de standaard instelling voor nieuwe vensters. Gebruik het Weergave "
 "menu om miniaturen aan of uit te schakelen voor individuele vensters."
 
-#: tips:162
+#: tips:164
 #, fuzzy
 msgid "Show image thumbnail for directory."
 msgstr "Toon voorbeeldplaatjes"
 
-#: tips:163
+#: tips:165
 msgid ""
 "When no items in a sub-directory have a thumbnail, this process tries to "
 "create a thumbnail. If you don't like the choice, visit the sub-directory "
 "and middle-click the scan button in the toolbar to choose the first item."
 msgstr ""
 
-#: tips:164
+#: tips:166
 #, fuzzy
 msgid "Thumbnailers"
 msgstr "Miniaturen"
 
-#: tips:165
+#: tips:167
 msgid ""
 "Thumbnailers for additional file types can be added to the ROX-Filer system "
 "and user 'MIME-thumb' configuration directories."
 msgstr ""
 
-#: tips:166
+#: tips:168
 msgid "Thumbnails cache"
 msgstr "Miniaturen cache"
 
-#: tips:167
+#: tips:169
 #, fuzzy
 msgid ""
 "To speed things up, the generated thumbnails are stored in the hidden ~/."
@@ -5038,68 +5136,68 @@ msgstr ""
 "een verborgen ~/.thumnails (miniatuur) map. Klik hier om all opgeslagen "
 "miniaturen te verwijderen. Ze zullen indien nodig terug aangemaakt worden."
 
-#: tips:168
+#: tips:170
 msgid "being left over "
 msgstr ""
 
-#: tips:169
+#: tips:171
 msgid "days"
 msgstr ""
 
-#: tips:170
+#: tips:172
 msgid "0 is all."
 msgstr ""
 
-#: tips:171
+#: tips:173
 #, fuzzy
 msgid "Thumb file size:"
 msgstr "Miniaturen"
 
-#: tips:172
+#: tips:174
 msgid "Small (64px)"
 msgstr ""
 
-#: tips:173
+#: tips:175
 msgid "Normal (128px)"
 msgstr ""
 
-#: tips:174
+#: tips:176
 msgid "Large (256px)"
 msgstr ""
 
-#: tips:175
+#: tips:177
 msgid "Huge (512px)"
 msgstr ""
 
-#: tips:176
+#: tips:178
 #, fuzzy
 msgid "Use JPEG for thumbnails"
 msgstr "Video miniaturen"
 
-#: tips:177
+#: tips:179
 msgid ""
 "Small file size and about 4-6 times faster, but without alpha channel "
 "transparency."
 msgstr ""
 
-#: tips:178
+#: tips:180
 msgid "Purge Time for Memory Cache:"
 msgstr ""
 
-#: tips:179
+#: tips:181
 #, fuzzy
 msgid "sec"
 msgstr "Sec"
 
-#: tips:180
+#: tips:182
 msgid "Purge Time for Memory cache. If you have an SSD, 0 is recommended"
 msgstr ""
 
-#: tips:181 tips:241
+#: tips:183 tips:243
 msgid "Pinboard"
 msgstr "Prikbord"
 
-#: tips:182
+#: tips:184
 msgid ""
 "When using a pinboard, you can drag files and applications onto the desktop "
 "background to create shortcuts to them."
@@ -5107,56 +5205,56 @@ msgstr ""
 "Als u een prikbord gebruikt kunt u bestanden en programma's naar het "
 "bureaublad slepen om daar snelkoppelingen aan te maken."
 
-#: tips:183 tips:301
+#: tips:185 tips:303
 msgid "Appearance"
 msgstr "Uiterlijk"
 
-#: tips:184
+#: tips:186
 msgid "Foreground:"
 msgstr "Voorgrond:"
 
-#: tips:185
+#: tips:187
 msgid "Text shadow:"
 msgstr "Tekst schaduw:"
 
-#: tips:186
+#: tips:188
 msgid "No shadow"
 msgstr "Geen schaduw"
 
-#: tips:187
+#: tips:189
 msgid "Thin"
 msgstr "Dun"
 
-#: tips:188
+#: tips:190
 msgid "Thick"
 msgstr "Dik"
 
-#: tips:189
+#: tips:191
 #, fuzzy
 msgid "Text background:"
 msgstr "Achtergrond:"
 
-#: tips:190
+#: tips:192
 msgid "Transparency:"
 msgstr ""
 
-#: tips:192
+#: tips:194
 msgid "Background:"
 msgstr "Achtergrond:"
 
-#: tips:193
+#: tips:195
 msgid "Use custom font:"
 msgstr "Gebruik aangepast lettertype:"
 
-#: tips:194
+#: tips:196
 msgid "The font used for the text displayed under the icons"
 msgstr "Het lettertype waarmee de tekst onder de iconen getoond wordt"
 
-#: tips:195
+#: tips:197
 msgid "Fast scaling of images"
 msgstr "Snel schalen van afbeeldingen"
 
-#: tips:196
+#: tips:198
 msgid ""
 "Choose between the fast or slow method of scaling backdrop images.  The slow "
 "method can give better results."
@@ -5164,19 +5262,19 @@ msgstr ""
 "Kies tussen een snelle of trage methode om achtergrond afbeeldingen te "
 "schalen. De trage methode geeft soms betere resultaten."
 
-#: tips:197
+#: tips:199
 msgid "Pinboard behaviour"
 msgstr "Prikbord gedrag"
 
-#: tips:198
+#: tips:200
 msgid "Single-click to open"
 msgstr "Enkel klikken om te openen"
 
-#: tips:200
+#: tips:202
 msgid "Keep icons within screen limits"
 msgstr "Hou iconen binnen het scherm"
 
-#: tips:201
+#: tips:203
 msgid ""
 "If this is set, pinboard icons are always kept completely within screen "
 "limits, including the label."
@@ -5184,39 +5282,39 @@ msgstr ""
 "Als dit ingesteld is zullen prikbord-iconen, inclusief label, altijd "
 "volledig binnen het scherm gehouden worden."
 
-#: tips:202
+#: tips:204
 msgid "Icon grid step:"
 msgstr "Icoon uitlijn-raster:"
 
-#: tips:203
+#: tips:205
 msgid "Fine"
 msgstr "Fijn"
 
-#: tips:204
+#: tips:206
 msgid "Use a 2-pixel grid for positioning icons on the desktop."
 msgstr "Gebruik een 2-pixel raster om iconen op de desktop te plaatsen."
 
-#: tips:205
+#: tips:207
 msgid "Medium"
 msgstr "Midden"
 
-#: tips:206
+#: tips:208
 msgid "Use a 16-pixel grid for positioning icons on the desktop."
 msgstr "Gebruik een 16-pixel raster om iconen op de desktop te plaatsen."
 
-#: tips:207
+#: tips:209
 msgid "Coarse"
 msgstr "Grof"
 
-#: tips:208
+#: tips:210
 msgid "Use a 32-pixel grid for positioning icons on the desktop."
 msgstr "Gebruik een 32-pixel raster om iconen op de desktop te plaatsen."
 
-#: tips:209 tips:211
+#: tips:211 tips:213
 msgid "Iconified windows"
 msgstr "Geminimaliseerde vensters"
 
-#: tips:210
+#: tips:212
 msgid ""
 "Most window managers provide a way to iconify (or 'minimise') windows, and "
 "various programs, including ROX-Filer, can be used to display the iconified "
@@ -5226,11 +5324,11 @@ msgstr ""
 "verschillende programma's, inclusief ROX-Filer, kunnen worden gebruikt om de "
 "geminimaliseerde vensters te tonen."
 
-#: tips:212
+#: tips:214
 msgid "Show iconified windows"
 msgstr "Toon geminimaliseerde vensters"
 
-#: tips:213
+#: tips:215
 msgid ""
 "If this option is on, the filer will show each iconified window as a small "
 "button on the pinboard. Requires a compatible window manager, and the "
@@ -5240,11 +5338,11 @@ msgstr ""
 "kleine knop op het prikbord. Dit vereist een compatibele window manager, en "
 "het prikbord moet in gebruik zijn."
 
-#: tips:214
+#: tips:216
 msgid "Show per workspace"
 msgstr "Toon per werkplek"
 
-#: tips:215
+#: tips:217
 msgid ""
 "If this option is on, the filer will only show iconified windows associated "
 "with the current workspace."
@@ -5252,39 +5350,39 @@ msgstr ""
 "Als deze optie aan staat zal ROX enkel geminimaliseerde vensters tonen die "
 "behoren to het huidige werkplek."
 
-#: tips:216
+#: tips:218
 msgid "Iconify to the"
 msgstr "Minimaliseer naar"
 
-#: tips:217
+#: tips:219
 msgid "top-left"
 msgstr "linksboven"
 
-#: tips:218
+#: tips:220
 msgid "top-right"
 msgstr "rechtsboven"
 
-#: tips:219
+#: tips:221
 msgid "bottom-left"
 msgstr "linksonder"
 
-#: tips:220
+#: tips:222
 msgid "bottom-right"
 msgstr "rechtsonder"
 
-#: tips:221
+#: tips:223
 msgid ", going"
 msgstr ", in"
 
-#: tips:222
+#: tips:224
 msgid "horizontally"
 msgstr "horizontale richting"
 
-#: tips:223
+#: tips:225
 msgid "vertically"
 msgstr "vertikale richting"
 
-#: tips:224
+#: tips:226
 msgid ""
 "Sometimes the filer doesn't know about your desktop furniture and puts "
 "iconified windows under (for example) the Gnome panel. You can define a top "
@@ -5296,47 +5394,47 @@ msgstr ""
 "geplaatst worden. Dit kan vermeden worden door een boven en onder grens in "
 "te stellen. ROX-Filer is reeds bewust van zijn eigen paneel."
 
-#: tips:225
+#: tips:227
 msgid "Top margin"
 msgstr "Bovengrens"
 
-#: tips:226
+#: tips:228
 msgid "Height of no-go area at top of screen."
 msgstr "Afmeting van het niet-gebruiken gebied vanaf bovenkant scherm"
 
-#: tips:227
+#: tips:229
 msgid "Bottom margin"
 msgstr "Ondergrens"
 
-#: tips:228
+#: tips:230
 msgid "Height of no-go area at bottom of screen."
 msgstr "Afmeting van het niet-gebruiken gebied vanaf onderkant scherm"
 
-#: tips:229
+#: tips:231
 #, fuzzy
 msgid "Left margin"
 msgstr "Bovengrens"
 
-#: tips:230
+#: tips:232
 #, fuzzy
 msgid "Width of no-go area at left of screen."
 msgstr "Afmeting van het niet-gebruiken gebied vanaf bovenkant scherm"
 
-#: tips:231
+#: tips:233
 #, fuzzy
 msgid "Right margin"
 msgstr "Ondergrens"
 
-#: tips:232
+#: tips:234
 #, fuzzy
 msgid "Width of no-go area at right of screen."
 msgstr "Afmeting van het niet-gebruiken gebied vanaf bovenkant scherm"
 
-#: tips:233
+#: tips:235
 msgid "Desktop"
 msgstr "Desktop"
 
-#: tips:234
+#: tips:236
 msgid ""
 "When run by a session manager program (such as ROX-Session) the filer can "
 "open up a panel and/or the pinboard.  Here you configure which."
@@ -5344,39 +5442,39 @@ msgstr ""
 "Wanneer een sessie-beheer programma (zoals ROX-Session) gebruikt wordt, kan "
 "ROX-Filer een paneel en/of prikbord tonen. Dit kan je hier instellen."
 
-#: tips:235
+#: tips:237
 msgid "Panel only"
 msgstr "Enkel een paneel"
 
-#: tips:236
+#: tips:238
 msgid "Only a panel is shown."
 msgstr "Alleen het paneel wordt getoond."
 
-#: tips:237
+#: tips:239
 msgid "Pinboard only"
 msgstr "Enkel een prikbord"
 
-#: tips:238
+#: tips:240
 msgid "Only the pinboard is shown."
 msgstr "Alleen het prikbord wordt getoond."
 
-#: tips:239
+#: tips:241
 msgid "Panel and pinboard"
 msgstr "Paneel en Prikbord"
 
-#: tips:240
+#: tips:242
 msgid "Both a panel and a pinboard are shown."
 msgstr "Zowel paneel als prikbord worden getoond."
 
-#: tips:242
+#: tips:244
 msgid "Enter the name of the pinboard to show here."
 msgstr "Geef de naam van het te tonen prikbord."
 
-#: tips:243
+#: tips:245
 msgid "Changes here take effect the next time the filer is run."
 msgstr "Aanpassing zijn van toepassing vanaf ROX-filer opnieuw gestart wordt."
 
-#: tips:244
+#: tips:246
 #, fuzzy
 msgid ""
 "The session manager activates these options by\n"
@@ -5385,11 +5483,11 @@ msgstr ""
 "De sessie-manager activeert deze opties d.m.v. het -S of --rox-session "
 "argument van ROX."
 
-#: tips:245
+#: tips:247
 msgid "Action windows"
 msgstr "Actie-venster"
 
-#: tips:246
+#: tips:248
 msgid ""
 "Action windows appear when you start a background\n"
 "operation, such as copying or deleting some files."
@@ -5397,114 +5495,114 @@ msgstr ""
 "Actie-vensters verschijnen bij achtergrond-bewerkingen\n"
 "zoals kopiëren en verwijderen."
 
-#: tips:247
+#: tips:249
 msgid "Auto-start (Quiet) these actions"
 msgstr "Auto-start deze acties (Stil)"
 
-#: tips:249
+#: tips:251
 msgid "Copy files without confirming first."
 msgstr "Bestanden kopiëren zonder bevestiging."
 
-#: tips:251
+#: tips:253
 msgid "Move files without confirming first."
 msgstr "Bestanden verplaatsen zonder bevestiging."
 
-#: tips:253
+#: tips:255
 msgid "Create links to files without confirming first."
 msgstr "Symbolische links maken zonder bevestiging."
 
-#: tips:255
+#: tips:257
 msgid "Delete files without confirming first."
 msgstr "Bestanden verwijderen zonder bevestiging."
 
-#: tips:256
+#: tips:258
 msgid "Mount"
 msgstr "Aankoppelen"
 
-#: tips:257
+#: tips:259
 msgid "Mount and unmount filesystems without confirming first."
 msgstr "Aan- en afkoppelen bestandssystemen zonder bevestiging."
 
-#: tips:258
+#: tips:260
 msgid "Default settings"
 msgstr "Standaardinstellingen"
 
-#: tips:259
+#: tips:261
 #, fuzzy
 msgid "Force Del"
 msgstr "Forceren"
 
-#: tips:260
+#: tips:262
 msgid "Don't confirm deletion of non-writeable items."
 msgstr "Geen bevestiging vragen voor verwijderen van niet-schrijfbare items."
 
-#: tips:262
+#: tips:264
 msgid "Don't display so much information in the message area."
 msgstr "Minder informatie weergeven."
 
-#: tips:264
+#: tips:266
 msgid "Also change contents of subdirectories."
 msgstr "Ook de inhoud van sub-mappen veranderen."
 
-#: tips:271
+#: tips:273
 #, fuzzy
 msgid "Mount commands"
 msgstr "Aankoppelpunt"
 
-#: tips:272
+#: tips:274
 #, fuzzy
 msgid "Mount command"
 msgstr "Aankoppelpunt"
 
-#: tips:273
+#: tips:275
 msgid "The command used to mount a filesystem. If unsure, use \"mount\"."
 msgstr ""
 
-#: tips:274
+#: tips:276
 #, fuzzy
 msgid "Unmount command"
 msgstr "Afkoppelen"
 
-#: tips:275
+#: tips:277
 msgid ""
 "The command used to unmount a filesystem. If unsure, use \"umount\" (yes, "
 "without the first \"n\")."
 msgstr ""
 
-#: tips:276
+#: tips:278
 #, fuzzy
 msgid "Eject command"
 msgstr "_Gebruik Opdracht"
 
-#: tips:277
+#: tips:279
 msgid "The command used to eject removable media. If unsure, use \"eject\"."
 msgstr ""
 
-#: tips:278
+#: tips:280
 msgid "Wink"
 msgstr ""
 
-#: tips:279
+#: tips:281
 msgid "Wink last move/copy/linked item"
 msgstr ""
 
-#: tips:280
+#: tips:282
 msgid "Briefly flash the target item."
 msgstr ""
 
-#: tips:281
+#: tips:283
 msgid "Drag and Drop"
 msgstr "Sleep en Drop"
 
-#: tips:282
+#: tips:284
 msgid "Dragging to icons"
 msgstr "Slepen naar iconen"
 
-#: tips:283
+#: tips:285
 msgid "Allow dragging to icons in filer windows"
 msgstr "Laat het slepen naar iconen in het bestandsvenster toe"
 
-#: tips:284
+#: tips:286
 msgid ""
 "When this is on you can drag a file over a sub-directory or program in a "
 "filer window. The item will highlight when you do this and dropping the file "
@@ -5515,11 +5613,11 @@ msgstr ""
 "en het droppen van het bestand zal het in die map plaatsen, of laden in het "
 "programma"
 
-#: tips:285
+#: tips:287
 msgid "Directories spring open"
 msgstr "Mappen springen open"
 
-#: tips:286
+#: tips:288
 msgid ""
 "This option, which requires the above option to be turned on too, causes the "
 "highlighted directory to 'spring open' after the file is held over it for a "
@@ -5529,15 +5627,15 @@ msgstr ""
 "de opgelichte map 'open springt' nadat het bestand er voor een korte periode "
 "over werd gehouden."
 
-#: tips:287
+#: tips:289
 msgid "Spring delay:"
 msgstr "Openspring vertraging:"
 
-#: tips:288
+#: tips:290
 msgid "ms"
 msgstr "ms"
 
-#: tips:289
+#: tips:291
 msgid ""
 "This option sets how long, in ms, you must hold a file over a directory "
 "before it will spring open. The above option must be turned on for this to "
@@ -5547,19 +5645,19 @@ msgstr ""
 "alvorens deze open springt. Bovenstaande optie moet aanstaan voordat dit "
 "hier enig effect kan hebben."
 
-#: tips:290
+#: tips:292
 msgid "When dragging files with the left mouse button"
 msgstr "Wanneer bestanden gesleept worden met de linker muisknop"
 
-#: tips:291 tips:295
+#: tips:293 tips:297
 msgid "Show a menu of possible actions"
 msgstr "Toon een menu met mogelijke acties"
 
-#: tips:292
+#: tips:294
 msgid "Copy the files"
 msgstr "Kopieer de bestanden"
 
-#: tips:293
+#: tips:295
 msgid ""
 "Note that you can still get the menu to appear, by dragging with Alt held "
 "down."
@@ -5567,15 +5665,15 @@ msgstr ""
 "Het menu kan ook worden opgeroepen door te slepen terwijl de Alt toets wordt "
 "ingedrukt"
 
-#: tips:294
+#: tips:296
 msgid "When dragging files with the middle mouse button"
 msgstr "Wanneer bestanden gesleept worden met de middelste muisknop"
 
-#: tips:296
+#: tips:298
 msgid "Move the files"
 msgstr "Verplaatst de bestanden"
 
-#: tips:297
+#: tips:299
 msgid ""
 "Note that you can still get the menu to appear, by dragging with the left "
 "button and holding down the Alt key."
@@ -5583,11 +5681,11 @@ msgstr ""
 "Het menu kan nog steeds worden opgeroepen door te slepen met de linker knop "
 "terwijl de Alt toets wordt ingedrukt"
 
-#: tips:298
+#: tips:300
 msgid "Download handler"
 msgstr "Download afhandeling"
 
-#: tips:299
+#: tips:301
 msgid ""
 "When you drag a file from a web browser or other remote source, this program "
 "will be run to download it. $1 is the URI dragged to the filer, and the "
@@ -5599,27 +5697,27 @@ msgstr ""
 "gesleept naar ROX-Filer, en de huidige map is het doel. Bv.:\n"
 "xterm -e wget $1"
 
-#: tips:300
+#: tips:302
 msgid "Menus"
 msgstr "Menus"
 
-#: tips:302
+#: tips:304
 msgid "Size of icons in menus:"
 msgstr "Grootte van iconen in menus:"
 
-#: tips:303
+#: tips:305
 msgid "No Icons"
 msgstr "Geen iconen"
 
-#: tips:307
+#: tips:309
 msgid "Behaviour"
 msgstr "Gedrag"
 
-#: tips:308
+#: tips:310
 msgid "File menu on right-click"
 msgstr "Bestands menu op rechter-klik"
 
-#: tips:309
+#: tips:311
 msgid ""
 "Show the File menu instead of the main menu when right-clicking with files "
 "selected (the main menu can be accessed by holding down Control)."
@@ -5628,29 +5726,29 @@ msgstr ""
 "met geselecteerde bestanden (het hoofdmenu is beschikbaar via de Control-"
 "toets)."
 
-#: tips:310
+#: tips:312
 #, fuzzy
 msgid "Terminal emulator program"
 msgstr "`Xterm hier' programma"
 
-#: tips:311
+#: tips:313
 #, fuzzy
 msgid "The program to launch when you choose `Terminal Here' from the menu."
 msgstr "Het programma dat moet starten als je `Xterm hier' kiest van het menu."
 
-#: tips:312
+#: tips:314
 msgid "Keyboard shortcuts"
 msgstr "Toetsenbord sneltoetsen"
 
-#: tips:313
+#: tips:315
 msgid "Types"
 msgstr "Types"
 
-#: tips:314
+#: tips:316
 msgid "MIME types"
 msgstr "MIME types"
 
-#: tips:315
+#: tips:317
 msgid ""
 "The filer uses a set of rules to work out the correct MIME type for each "
 "regular file, and then chooses a suitable icon for that type."
@@ -5658,27 +5756,27 @@ msgstr ""
 "ROX gebruikt een set van regels om het juiste MIME-type te bepalen voor elk "
 "gewoon bestand, en kiest dan een passend icoon."
 
-#: tips:316
+#: tips:318
 msgid "Edit MIME rules"
 msgstr "Pas MIME-regels aan"
 
-#: tips:317
+#: tips:319
 msgid "Themes"
 msgstr "Thema's"
 
-#: tips:318
+#: tips:320
 msgid "Icon theme"
 msgstr "Iconen thema"
 
-#: tips:319
+#: tips:321
 msgid "Only themes that provide icons for MIME types are listed."
 msgstr ""
 
-#: tips:320
+#: tips:322
 msgid "Themes should be placed inside the ~/.icons directory."
 msgstr "Thema's kunnen in de ~/.icons map geplaatst worden."
 
-#: tips:321
+#: tips:323
 msgid ""
 "Use the 'Set Icon...' dialog box to set the icon for each MIME type. Note "
 "that icons set this way override those from the selected theme."
@@ -5687,40 +5785,40 @@ msgstr ""
 "MIME type. Merk op dat iconen die op deze manier zijn ingesteld voorang "
 "hebben op het geselecteerde thema"
 
-#: tips:322
+#: tips:324
 msgid "Colours"
 msgstr "Kleuren"
 
-#: tips:323
+#: tips:325
 msgid "File type colours"
 msgstr "Kleuren bestandstypen"
 
-#: tips:324
+#: tips:326
 msgid "Colour files based on their types"
 msgstr "Kleur bestanden op basis van hun type"
 
-#: tips:325
+#: tips:327
 msgid "Filenames (and details) are coloured according to the file's type."
 msgstr ""
 "Bestandsnamen (en details) worden gekleurd naargelang hun bestandstype."
 
-#: tips:326
+#: tips:328
 msgid "Directory:"
 msgstr "Map:"
 
-#: tips:327
+#: tips:329
 msgid "Regular file:"
 msgstr "Normaal bestand:"
 
-#: tips:328
+#: tips:330
 msgid "Pipe:"
 msgstr "Pipe:"
 
-#: tips:329
+#: tips:331
 msgid "Socket:"
 msgstr "Socket:"
 
-#: tips:331
+#: tips:333
 msgid ""
 "Error, such as a symlink which points to a non-existant file, or a file "
 "which the filer does not have permission to examine."
@@ -5728,19 +5826,19 @@ msgstr ""
 "Fout, zoals wanneer een symlink wijst naar een niet bestaand bestand, of "
 "naar een bestand waar geen toegang toe te krijgen is."
 
-#: tips:332
+#: tips:334
 msgid "Character device:"
 msgstr "Karakter device:"
 
-#: tips:333
+#: tips:335
 msgid "Block device:"
 msgstr "Blok device:"
 
-#: tips:334
+#: tips:336
 msgid "Door:"
 msgstr "Door:"
 
-#: tips:335
+#: tips:337
 msgid ""
 "Door files are a bit like sockets or pipes, and have only been seen on "
 "Solaris."
@@ -5748,74 +5846,74 @@ msgstr ""
 "Door bestanden zijn een beetje zoals sockets or pipes, en komen enkel voor "
 "onder Solaris."
 
-#: tips:336
+#: tips:338
 msgid "Executable file:"
 msgstr "Uitvoerbaar bestand:"
 
-#: tips:337
+#: tips:339
 msgid "Application directory:"
 msgstr "Applicatie map:"
 
-#: tips:338
+#: tips:340
 msgid "Unknown type:"
 msgstr "Onbekend type:"
 
-#: tips:339
+#: tips:341
 #, fuzzy
 msgid "Background colour"
 msgstr "Achtergrond:"
 
-#: tips:340
+#: tips:342
 #, fuzzy
 msgid "Use custom background colour:"
 msgstr "Gebruik aangepast lettertype:"
 
-#: tips:341 ../Templates.ui.h:14
+#: tips:343 ../Templates.ui.h:14
 #, fuzzy
 msgid "Transparency"
 msgstr "Vertaling"
 
-#: tips:342
+#: tips:344
 #, fuzzy
 msgid "Icon View:"
 msgstr "Iconen Weergave"
 
-#: tips:344
+#: tips:346
 msgid ""
 "This depends on your environment. Basically if your windows have shadows, "
 "then they can also be transparent."
 msgstr ""
 
-#: tips:345
+#: tips:347
 msgid "Stylesheet"
 msgstr ""
 
-#: tips:346
+#: tips:348
 msgid "Reload stylesheet"
 msgstr ""
 
-#: tips:347
+#: tips:349
 msgid "Compatibility"
 msgstr "Uitwisselbaarheid"
 
-#: tips:348
+#: tips:350
 msgid "Command line program"
 msgstr ""
 
-#: tips:349
+#: tips:351
 msgid "Make script"
 msgstr ""
 
-#: tips:350
+#: tips:352
 msgid "Window manager problems"
 msgstr "Window manager (Venster Beheerder) problemen"
 
-#: tips:351
+#: tips:353
 msgid "Override window manager control of the pinboard and panels"
 msgstr ""
 "Neem de controle van de window manager over voor het prikbord en de panelen"
 
-#: tips:352
+#: tips:354
 msgid ""
 "Some window managers don't support the new Extended Window Manager Hints "
 "system, and so treat the pinboard and panels like normal windows. Turn this "
@@ -5829,11 +5927,11 @@ msgstr ""
 "komt wanneer je er op klikt, of titelbalken of andere decoraties die rond "
 "vensters verschijnen, of wanneer ze getoond worden in de venster-lijst."
 
-#: tips:353
+#: tips:355
 msgid "Pass all backdrop mouse clicks to window manager"
 msgstr "Geef all achtergrond muis klikken door aan de window manager"
 
-#: tips:354
+#: tips:356
 msgid ""
 "Normally, right clicking on the desktop background will open the pinboard "
 "menu and left clicking will clear the selection. Turn this on to forward the "
@@ -5844,11 +5942,11 @@ msgstr ""
 "in om de muisklik naar de window manager door te sturen. Klikken op iconen "
 "zullen niet worden doorgestuurd."
 
-#: tips:355
+#: tips:357
 msgid "Blackbox root menus hack"
 msgstr ""
 
-#: tips:356
+#: tips:358
 msgid ""
 "Blackbox, Fluxbox and similar window managers do not yet work well with the "
 "ROX-Filer pinboard. This option enables some workarounds. These window "
@@ -5860,11 +5958,11 @@ msgstr ""
 "gewerkt.Er van uit gaande dat deze window managers hun gedrag in een "
 "nieuwere versie zullen aanpassen kan het zijn dat dit niet meer nodig is."
 
-#: tips:357
+#: tips:359
 msgid "Panel is a 'dock'"
 msgstr "Paneel is een 'dock'"
 
-#: tips:358
+#: tips:360
 #, fuzzy
 msgid ""
 "Makes sure panels stay against screen edges. Disable this option if the "
@@ -5874,37 +5972,37 @@ msgstr ""
 "Schakel deze optie uit als het paneel ongewenst boven andere vensters staat. "
 "Herstarten is nodig om effect te hebben."
 
-#: tips:359
+#: tips:361
 #, fuzzy
 msgid "Panel stays on top"
 msgstr "Paneel stijl"
 
-#: tips:360
+#: tips:362
 msgid ""
 "Keeps the panel above other windows. Enable this option to make sure the "
 "dock option works correctly in some versions of compiz. May require a "
 "restart to take effect."
 msgstr ""
 
-#: tips:361
+#: tips:363
 msgid "Panel confined to work area"
 msgstr ""
 
-#: tips:362
+#: tips:364
 msgid ""
 "Keeps the panel confined to the work area specified by the Extended Window "
 "Manager Specification. Applies to new panels."
 msgstr ""
 
-#: tips:363
+#: tips:365
 msgid "Drag and drop"
 msgstr "Sleep en Drop"
 
-#: tips:364
+#: tips:366
 msgid "Don't use hostnames"
 msgstr "Gebruik geen 'host'-namen"
 
-#: tips:365
+#: tips:367
 msgid ""
 "Some older applications don't support XDND fully and may need to have this "
 "option turned on. Use this if dragging files to an application shows a + "
@@ -5915,11 +6013,11 @@ msgstr ""
 "van een applicatie een + teken toont op de aanwijzer maar het droppen niet "
 "werkt."
 
-#: tips:367
+#: tips:369
 msgid "Don't use extended attributes"
 msgstr "Gebruik geen 'extended attributes'"
 
-#: tips:368
+#: tips:370
 msgid ""
 "This disables the use of extended attributes available in newer operating "
 "systems and file systems.  With this option set the 'Set Type' menu entry is "
@@ -5932,53 +6030,53 @@ msgstr ""
 "van de bestandsnaam en zal het eigenschappen venster geen 'extended "
 "attributes' tonen."
 
-#: tips:369
+#: tips:371
 #, fuzzy
 msgid "Fast string width"
 msgstr "Maximale venstergrootte:"
 
-#: tips:370
+#: tips:372
 msgid "Enable this to compute label sizes faster in small-icon mode."
 msgstr ""
 
-#: tips:371
+#: tips:373
 msgid "Purge Dir Cache"
 msgstr ""
 
-#: tips:372
+#: tips:374
 msgid "Don't check this if you haven't problems with RAM."
 msgstr ""
 
-#: tips:373
+#: tips:375
 msgid "Take control of window move on auto-resize"
 msgstr ""
 
-#: tips:374
+#: tips:376
 msgid ""
 "When this is on, rox rather than the window manager, handles window move. "
 "When this is off, pointer warp on auto-move is disabled."
 msgstr ""
 
-#: tips:375
+#: tips:377
 #, fuzzy
 msgid "Bottom gap:"
 msgstr "Onder"
 
-#: tips:377 tips:380
+#: tips:379 tips:382
 msgid ""
 "For the overridden auto-move in the auto-resize and the display settings."
 msgstr ""
 
-#: tips:378
+#: tips:380
 #, fuzzy
 msgid "Right gap:"
 msgstr "Rechts"
 
-#: tips:381
+#: tips:383
 msgid "Disable pointer warp"
 msgstr ""
 
-#: tips:382
+#: tips:384
 msgid ""
 "Check this if you don't want your mouse pointer to be moved on window shrink/"
 "auto-move."

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rox-filer-2.9 spanish\n"
 "Report-Msgid-Bugs-To: <https://github.com/step-/rox-filer-gtk3/issues>\n"
-"POT-Creation-Date: 2026-11-24 13:21+0100\n"
+"POT-Creation-Date: 2026-12-09 09:41+0100\n"
 "PO-Revision-Date: 2009-10-18 18:45+0100\n"
 "Last-Translator: Miguel Anxo Bouzada <mbouzada@gmail.com>\n"
 "Language-Team: GALPon MiniNo <mbouzada@gmail.com>\n"
@@ -17,7 +17,7 @@ msgstr ""
 msgid "<src>"
 msgstr ""
 
-#: abox.c:212 bulk_rename.c:81 filer.c:5065 gtksavebox.c:300 gui_support.c:196
+#: abox.c:212 bulk_rename.c:81 filer.c:5091 gtksavebox.c:300 gui_support.c:196
 #: icon.c:923
 #, fuzzy
 msgid "_Cancel"
@@ -344,11 +344,11 @@ msgstr ""
 msgid "ERROR"
 msgstr "ERROR"
 
-#: action.c:825 main.c:1052 main.c:1066
+#: action.c:825 main.c:1208 main.c:1222
 msgid "Yes"
 msgstr "Sí"
 
-#: action.c:828 main.c:1054 main.c:1066
+#: action.c:828 main.c:1210 main.c:1222
 msgid "No"
 msgstr "No"
 
@@ -663,7 +663,7 @@ msgid "ROX-Filer does not yet support mount points on your system. Sorry."
 msgstr ""
 "«ROX-Filer» todavía no soporta puntos de montaje en su sistema. Disculpe."
 
-#: action.c:2493 menu.c:1005 tips:254
+#: action.c:2493 menu.c:1005 tips:256
 msgid "Delete"
 msgstr "Borrar"
 
@@ -676,7 +676,7 @@ msgid "Don't confirm deletion of non-writeable items"
 msgstr "No confirmar el borrado de elementos sin permisos de escritura"
 
 #: action.c:2510 action.c:2572 action.c:2638 action.c:2729 action.c:2787
-#: tips:261
+#: tips:263
 msgid "Brief"
 msgstr "Registro"
 
@@ -716,7 +716,7 @@ msgstr "Permisos"
 msgid "Don't list processed files"
 msgstr "No listar los archivos procesados"
 
-#: action.c:2575 action.c:2641 tips:263
+#: action.c:2575 action.c:2641 tips:265
 msgid "Recurse"
 msgstr "Recursivo"
 
@@ -744,7 +744,7 @@ msgstr "Cambiar el contenido de los subdirectorios"
 msgid "Type:"
 msgstr "Tipo:"
 
-#: action.c:2696 dnd.c:1201 menu.c:991 tips:248
+#: action.c:2696 dnd.c:1201 menu.c:991 tips:250
 msgid "Copy"
 msgstr "Copiar"
 
@@ -753,29 +753,29 @@ msgstr "Copiar"
 msgid "Don't confirm over-write."
 msgstr "No confirme cada operación"
 
-#: action.c:2717 action.c:2775 tips:269
+#: action.c:2717 action.c:2775 tips:271
 msgid "Ignore Older"
 msgstr ""
 
-#: action.c:2718 action.c:2776 tips:270
+#: action.c:2718 action.c:2776 tips:272
 #, fuzzy
 msgid "Silently ignore if source is older than destination."
 msgstr "Sobreescribir sólo si el origen es más nuevo que el destino"
 
-#: action.c:2721 action.c:2779 tips:267
+#: action.c:2721 action.c:2779 tips:269
 msgid "Newer"
 msgstr "Más nuevo"
 
-#: action.c:2722 action.c:2780 tips:268
+#: action.c:2722 action.c:2780 tips:270
 #, fuzzy
 msgid "Always over-write if source is newer than destination."
 msgstr "Sobreescribir sólo si el origen es más nuevo que el destino"
 
-#: action.c:2725 action.c:2783 tips:265
+#: action.c:2725 action.c:2783 tips:267
 msgid "Merge"
 msgstr ""
 
-#: action.c:2726 action.c:2784 tips:266
+#: action.c:2726 action.c:2784 tips:268
 #, fuzzy
 msgid "Always merge directories."
 msgstr "directorios"
@@ -784,7 +784,7 @@ msgstr "directorios"
 msgid "Only log directories as they are copied"
 msgstr "Crear registro de directorios sólo al ser movidos"
 
-#: action.c:2754 dnd.c:1202 tips:250
+#: action.c:2754 dnd.c:1202 tips:252
 msgid "Move"
 msgstr "Mover"
 
@@ -792,7 +792,7 @@ msgstr "Mover"
 msgid "Don't log each file as it is moved"
 msgstr "No crear registro de cada archivo al ser movido"
 
-#: action.c:2811 tips:252
+#: action.c:2811 tips:254
 msgid "Link"
 msgstr "Crear enlace"
 
@@ -860,7 +860,7 @@ msgstr "Título"
 msgid "Path"
 msgstr "Ruta"
 
-#: bookmarks.c:373 filer.c:5070 gui_support.c:198 usericons.c:359
+#: bookmarks.c:373 filer.c:5096 gui_support.c:198 usericons.c:359
 #, fuzzy
 msgid "_Delete"
 msgstr "Borrar"
@@ -1366,148 +1366,148 @@ msgstr ""
 "archivos más tarde.\n"
 "Asegúrese de que «BloqNum» está activado al usar el teclado numérico."
 
-#: filer.c:2994
+#: filer.c:3020
 msgid "A"
 msgstr "A"
 
-#: filer.c:2995 filer.c:3007
+#: filer.c:3021 filer.c:3033
 msgid "!"
 msgstr ""
 
-#: filer.c:2998 find.c:924
+#: filer.c:3024 find.c:924
 msgid "G"
 msgstr "G"
 
-#: filer.c:3003
+#: filer.c:3029
 msgid "S"
 msgstr "S"
 
-#: filer.c:3008
+#: filer.c:3034
 msgid "T"
 msgstr "T"
 
-#: filer.c:3009
+#: filer.c:3035
 msgid "D"
 msgstr ""
 
-#: filer.c:3010
+#: filer.c:3036
 msgid "F"
 msgstr ""
 
-#: filer.c:3020
+#: filer.c:3046
 msgid "ALL, "
 msgstr ""
 
-#: filer.c:3020
+#: filer.c:3046
 msgid "Not ALL, "
 msgstr ""
 
-#: filer.c:3025
+#: filer.c:3051
 #, c-format
 msgid "Glob (%s), "
 msgstr "Glob (%s),"
 
-#: filer.c:3033
+#: filer.c:3059
 msgid "Scanning, "
 msgstr "Explorando."
 
-#: filer.c:3036
+#: filer.c:3062
 msgid "Thumbs, "
 msgstr "Miniaturas, "
 
-#: filer.c:3036
+#: filer.c:3062
 #, fuzzy
 msgid "Not Thumbs, "
 msgstr "Miniaturas, "
 
-#: filer.c:3037
+#: filer.c:3063
 msgid "Dirs only, "
 msgstr ""
 
-#: filer.c:3038
+#: filer.c:3064
 msgid "Files only, "
 msgstr ""
 
-#: filer.c:3508
+#: filer.c:3534
 msgid "Symbolic link to "
 msgstr "Enlace simbólico a "
 
-#: filer.c:3561
+#: filer.c:3587
 msgid "This filename is not valid UTF-8. You should rename it.\n"
 msgstr "El nombre del archivo no es un UTF-8 válido. Debe renombrarlo.\n"
 
-#: filer.c:3992 menu.c:4209
+#: filer.c:4018 menu.c:4209
 msgid "Item no longer exists!"
 msgstr "¡El elemento ya no existe!"
 
-#: filer.c:4824
+#: filer.c:4850
 msgid "▼"
 msgstr ""
 
-#: filer.c:4824
+#: filer.c:4850
 msgid "▽"
 msgstr ""
 
-#: filer.c:4835
+#: filer.c:4861
 msgid "▷"
 msgstr ""
 
-#: filer.c:4835
+#: filer.c:4861
 msgid "▶"
 msgstr ""
 
-#: filer.c:5074 icon.c:925 options.c:975
+#: filer.c:5100 icon.c:925 options.c:975
 msgid "_OK"
 msgstr ""
 
-#: filer.c:5083
+#: filer.c:5109
 msgid "Select display properties to save"
 msgstr "Seleccione las propiedades de visualización para guardar"
 
-#: filer.c:5088
+#: filer.c:5114
 #, fuzzy
 msgid "<b>Save display settings for parent directory/*</b>"
 msgstr "<b>Guardar ajustes de visualización para el directorio</b>"
 
-#: filer.c:5089
+#: filer.c:5115
 msgid "<b>Save display settings for directory</b>"
 msgstr "<b>Guardar ajustes de visualización para el directorio</b>"
 
-#: filer.c:5096
+#: filer.c:5122
 msgid "Select settings to save"
 msgstr "Seleccione los ajustes para guardar"
 
-#: filer.c:5103
+#: filer.c:5129
 msgid "Position"
 msgstr "Posición"
 
-#: filer.c:5108
+#: filer.c:5134
 #, fuzzy
 msgid "Window size"
 msgstr "Ventana"
 
-#: filer.c:5113
+#: filer.c:5139
 msgid "Show hidden"
 msgstr "Mostrar ocultos"
 
-#: filer.c:5119
+#: filer.c:5145
 #, fuzzy
 msgid "Display style (Icon size)"
 msgstr "Estilo de visualización"
 
-#: filer.c:5125
+#: filer.c:5151
 msgid "Sort type and order"
 msgstr "Ordenar por tipo y propietario"
 
-#: filer.c:5130
+#: filer.c:5156
 msgid "Details"
 msgstr "Detalles"
 
-#: filer.c:5135 tips:157 tips:158
+#: filer.c:5161 tips:159 tips:160
 msgid "Thumbnails"
 msgstr "Miniaturas"
 
-#: filer.c:5141
+#: filer.c:5167
 msgid "Filter"
 msgstr "Filtro"
 
@@ -2019,7 +2019,7 @@ msgstr ""
 "%s\n"
 "(nota: el enlace antiguo fue eliminado)"
 
-#: infobox.c:620 tips:330
+#: infobox.c:620 tips:332
 msgid "Error:"
 msgstr "Error:"
 
@@ -2279,9 +2279,14 @@ msgid ""
 "      --dump-css\tprint internal CSS to stdout and exit\n"
 "      --exit\t\tclose all windows of this configuration\n"
 "      --exit-force\tquit without prompting; quits a blocked --exit\n"
+"      --list-windows\tlist filer window IDs and paths\n"
+"      --mb-sh-set=TEXT\tset the shell command minibuffer\n"
+"      --mb-sh-submit\tsubmit the shell command minibuffer\n"
+"      --mb-sh-run=TEXT\tset and submit the shell command minibuffer\n"
 "      --options\t\topen the Options dialog\n"
 "      --property=FILE\tprint FILE's properties and exit\n"
 "      --property0=FILE\tsame, NUL-separated records\n"
+"      --window=ID\ttarget a filer window or open a directory with ID\n"
 "\n"
 "Report bugs to %s.\n"
 "Home page (including updated versions): http://rox.sourceforge.net/\n"
@@ -2317,11 +2322,11 @@ msgstr ""
 "Reportar bugs a %s.\n"
 "Home page (incluyendo versiones actualizadas): http://rox.sourceforge.net/\n"
 
-#: main.c:276
+#: main.c:292
 msgid "Trying to continue..."
 msgstr ""
 
-#: main.c:282
+#: main.c:298
 msgid ""
 "We got a BadWindow error from the X server. This might be due to this GTK "
 "bug (during drag-and-drop?):\n"
@@ -2333,14 +2338,19 @@ msgstr ""
 "http://bugzilla.gnome.org/show_bug.cgi?id=152151\n"
 "Intentando continuar..."
 
-#: main.c:442
+#: main.c:480
 #, c-format
 msgid ""
 "/* Save this file as %s/style.css */\n"
 "\n"
 msgstr ""
 
-#: main.c:482
+#: main.c:529
+#, c-format
+msgid "Ignoring option %s because --mb-sh-set is used\n"
+msgstr ""
+
+#: main.c:541
 msgid ""
 "The -o argument is no longer used. You can turn on override redirect from "
 "the Options box instead."
@@ -2348,62 +2358,97 @@ msgstr ""
 "El argumento -o ya no se usa. Puede en su lugar activar «override» en la "
 "ventana de «Opciones»."
 
-#: main.c:711
+#: main.c:751 main.c:761 main.c:771
+#, c-format
+msgid "Conflicting minibuffer options\n"
+msgstr ""
+
+#: main.c:782
+#, c-format
+msgid "--window specified twice\n"
+msgstr ""
+
+#: main.c:813
 #, c-format
 msgid "Invalid --view-type %s (1=Icon,2=List)\n"
 msgstr ""
 
-#: main.c:764
+#: main.c:866
 #, c-format
 msgid "Running as user '%s'"
 msgstr "Ejecutando como usuario '%s'"
 
-#: main.c:875
+#: main.c:873
+#, c-format
+msgid "Ignoring argument %s because --mb-sh-set is used\n"
+msgstr ""
+
+#: main.c:888
+#, c-format
+msgid "--window cannot be used with -R\n"
+msgstr ""
+
+#: main.c:893
+#, c-format
+msgid "--window cannot be combined with other actions\n"
+msgstr ""
+
+#: main.c:898
+#, c-format
+msgid "--window accepts at most one directory\n"
+msgstr ""
+
+#: main.c:906
+#, fuzzy, c-format
+msgid "--window requires a directory: %s\n"
+msgstr "No es posible ver estadísticas del directorio: %s"
+
+#: main.c:1030
 msgid ""
 "--view-type 1=Icon,2=List is supported only with a single directory window.\n"
 "Use -d DIR, -s FILE, or a single directory path.\n"
 msgstr ""
 
-#: main.c:1044
+#: main.c:1200
 #, c-format
 msgid "Compiled with GTK version %s\n"
 msgstr "Compilado con GTK versión %s\n"
 
-#: main.c:1045
+#: main.c:1201
 #, c-format
 msgid "Running with GTK version %d.%d.%d\n"
 msgstr "Ejecutando con GTK versión %d.%d.%d\n"
 
-#: main.c:1049
+#: main.c:1205
 msgid "features set at compile time"
 msgstr "características definidas al compilar"
 
-#: main.c:1050
+#: main.c:1206
 msgid "Large File Support"
 msgstr "Soporte para archivos largos (LFS)"
 
-#: main.c:1057
+#: main.c:1213
 msgid "Binary compatibility"
 msgstr "Compatibilidad binaria"
 
-#: main.c:1059
+#: main.c:1215
 msgid "Yes (can run with older glibc versions)"
 msgstr "Sí (puede ejecutarse con versiones antiguas del glibc)"
 
-#: main.c:1061
+#: main.c:1217
 msgid "No (apsymbols.h not found)"
 msgstr "No (no se encuentra apsymbols.h)"
 
-#: main.c:1065
+#: main.c:1221
 msgid "Extended attribute support"
 msgstr "Soporte para atributos extendidos"
 
-#: main.c:1219
+#: main.c:1413
 #, c-format
 msgid "Unable to read '%s': %s"
 msgstr "Incapaz de leer '%s': %s"
 
-#: main.c:1258
+#: main.c:1452
 #, c-format
 msgid ""
 "Left-click to run %s.\n"
@@ -2412,27 +2457,27 @@ msgstr ""
 "Presione en el botón izquierdo para ejecutar %s.\n"
 "Presiona el botón derecho para listar las versiones."
 
-#: main.c:1303 menu.c:2341 menu.c:2461 menu.c:2467
+#: main.c:1497 menu.c:2341 menu.c:2461 menu.c:2467
 #, c-format
 msgid "Error creating '%s': %s"
 msgstr "Ocurrió un error al crear '%s': %s"
 
-#: main.c:1335 main.c:1339 toolbar.c:199
+#: main.c:1529 main.c:1533 toolbar.c:199
 #, fuzzy
 msgid "Save"
 msgstr "Guardar como:"
 
-#: main.c:1344
+#: main.c:1538
 msgid "Start script"
 msgstr ""
 
-#: main.c:1372
+#: main.c:1566
 msgid ""
 "Click to save a script to run ROX-Filer.\n"
 "If you are using Zero Install you should use 0alias instead."
 msgstr ""
 
-#: main.c:1400
+#: main.c:1594
 msgid ""
 "Re-read style.css from your ROX-Filer\n"
 "configuration folder.\n"
@@ -2546,7 +2591,7 @@ msgstr "Ordenar por fecha"
 msgid "Sort by Size"
 msgstr "Ordenar por tamaño"
 
-#: menu.c:1081 toolbar.c:571
+#: menu.c:1081 toolbar.c:576
 #, fuzzy
 msgid "Sort by permissions"
 msgstr "Permisos"
@@ -3113,36 +3158,36 @@ msgstr "Renombrar"
 msgid "Set keyboard shortcuts"
 msgstr "Definir atajos de teclado"
 
-#: minibuffer.c:145
+#: minibuffer.c:147
 msgid "Goto:"
 msgstr "Ir a:"
 
-#: minibuffer.c:146
+#: minibuffer.c:148
 msgid "Shell:"
 msgstr "Comando:"
 
-#: minibuffer.c:147
+#: minibuffer.c:149
 msgid "Select If:"
 msgstr "Seleccionar si:"
 
-#: minibuffer.c:148
+#: minibuffer.c:150
 msgid "Select Named:"
 msgstr "Seleccionar nombre:"
 
-#: minibuffer.c:149
+#: minibuffer.c:151
 #, fuzzy
 msgid "Reg Select (i):"
 msgstr "Seleccionar si:"
 
-#: minibuffer.c:150
+#: minibuffer.c:152
 msgid "Pattern:"
 msgstr "Patrón:"
 
-#: minibuffer.c:151
+#: minibuffer.c:153
 msgid "Temp Filter (reg-i):"
 msgstr ""
 
-#: minibuffer.c:335
+#: minibuffer.c:350
 msgid ""
 "Enter the name of a file and I'll display it for you. Press Tab to fill in "
 "the longest match. Escape to close the minibuffer."
@@ -3150,14 +3195,14 @@ msgstr ""
 "Introduzca el nombre de un archivo a ser mostrado por el gestor, presione "
 "TAB para autocompletar con la selección más próxima, Esc para cerrar."
 
-#: minibuffer.c:341
+#: minibuffer.c:356
 msgid ""
 "Enter a shell command to execute. Click on a file to add it to the buffer."
 msgstr ""
 "Introduzca el comando de terminal a ejecutar. Haga clic en un archivo para "
 "asignarlo."
 
-#: minibuffer.c:346
+#: minibuffer.c:361
 #, fuzzy
 msgid ""
 "Enter a file name pattern to select all matching files:\n"
@@ -3178,7 +3223,7 @@ msgstr ""
 "[a-z] equivale a cualquier carácter desde la «a» la «z» (minúscula)\n"
 "*.png equivale a cualquier nombre que termine en «.png»"
 
-#: minibuffer.c:355
+#: minibuffer.c:370
 msgid ""
 "Enter a file name pattern to select all matching files:\n"
 "\n"
@@ -3197,7 +3242,7 @@ msgstr ""
 "[a-z] equivale a cualquier carácter desde la «a» la «z» (minúscula)\n"
 "*.png equivale a cualquier nombre que termine en «.png»"
 
-#: minibuffer.c:367
+#: minibuffer.c:382
 msgid ""
 "Enter a pattern to match for files to be shown.  An empty filter turns the "
 "filter off."
@@ -3205,7 +3250,7 @@ msgstr ""
 "Introduzca un patrón para los archivos que serán mostrados. Un filtro vacío "
 "equivale a un filtro desactivado."
 
-#: minibuffer.c:373
+#: minibuffer.c:388
 #, fuzzy
 msgid ""
 "Enter a pattern to match for files to be shown and press Enter Key.\n"
@@ -3214,7 +3259,7 @@ msgstr ""
 "Introduzca un patrón para los archivos que serán mostrados. Un filtro vacío "
 "equivale a un filtro desactivado."
 
-#: minibuffer.c:1060
+#: minibuffer.c:1094
 msgid "Invalid Find condition"
 msgstr "Condición de búsqueda no válida"
 
@@ -3271,7 +3316,7 @@ msgstr "(No está disponible guardar por CHOICESPATH -elección de la ruta-)"
 msgid "Error saving %s: %s"
 msgstr "Se produjo un error guardando %s: %s"
 
-#: options.c:1836
+#: options.c:1840
 msgid "Missing '='"
 msgstr "Falta '='"
 
@@ -3510,22 +3555,50 @@ msgstr "Gestión de miniaturas"
 msgid "rox-thumb-manager not found — install fatdog thumbnailers package"
 msgstr ""
 
-#: remote.c:852
+#: remote.c:865
+#, fuzzy
+msgid "Unknown minibuffer type"
+msgstr "Tipo desconocido:"
+
+#: remote.c:872
+msgid "Shell submission is disabled"
+msgstr ""
+
+#: remote.c:879
+msgid "Text is required"
+msgstr ""
+
+#: remote.c:891
+#, fuzzy
+msgid "Unknown window ID"
+msgstr "Desconocido"
+
+#: remote.c:892
+#, fuzzy
+msgid "No active filer window"
+msgstr "Cerrar la ventana del gestor"
+
+#: remote.c:905
+#, fuzzy
+msgid "Empty shell command"
+msgstr "Introduzca un comando de terminal:"
+
+#: remote.c:999
 #, c-format
 msgid "Unknown style '%s'"
 msgstr "Estilo '%s' desconocido"
 
-#: remote.c:874
+#: remote.c:1021
 #, c-format
 msgid "Unknown details type '%s'"
 msgstr "Detalles del tipo '%s' desconocidos"
 
-#: remote.c:903
+#: remote.c:1050
 #, c-format
 msgid "Unknown sorting type '%s'"
 msgstr "Tipo de ordenación '%s' desconocido"
 
-#: remote.c:1460
+#: remote.c:1607
 #, c-format
 msgid ""
 "ROX-Filer is about to exit.\n"
@@ -3538,16 +3611,16 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: remote.c:1468
+#: remote.c:1615
 #, fuzzy
 msgid "Force close"
 msgstr "Forzar"
 
-#: remote.c:1469
+#: remote.c:1616
 msgid "Keep running"
 msgstr ""
 
-#: remote.c:1670
+#: remote.c:1860
 #, c-format
 msgid "Attempt to invoke unknown SOAP method '%s'"
 msgstr "Intento de invocar el método '%s' SOAP desconocido"
@@ -3871,42 +3944,57 @@ msgstr "Sin elementos%s"
 msgid "%u selected (%s)"
 msgstr "%u seleccionado (%s)"
 
-#: toolbar.c:570
+#: toolbar.c:575
 msgid "Sort by name"
 msgstr "Ordenar por nombre"
 
-#: toolbar.c:570
+#: toolbar.c:575
 msgid "Sort by type"
 msgstr "Ordenar por tipo"
 
-#: toolbar.c:570
+#: toolbar.c:575
 msgid "Sort by date"
 msgstr "Ordenar por fecha"
 
-#: toolbar.c:570
+#: toolbar.c:575
 msgid "Sort by size"
 msgstr "Ordenar por tamaño"
 
-#: toolbar.c:571
+#: toolbar.c:576
 msgid "Sort by owner"
 msgstr "Ordenar por propietario"
 
-#: toolbar.c:571
+#: toolbar.c:576
 msgid "Sort by group"
 msgstr "Ordenar por grupo"
 
-#: toolbar.c:611
+#: toolbar.c:616
 msgid "ascending"
 msgstr "ascendente"
 
-#: toolbar.c:611
+#: toolbar.c:616
 msgid "descending"
 msgstr "descendente"
 
-#: toolbar.c:1025
+#: toolbar.c:1029
 #, fuzzy
 msgid "_N_Items_"
 msgstr "Elemento"
+
+#: toolbar.c:1044
+msgid ""
+"File count and selection\n"
+"  Left: Open directory under cursor\n"
+"  Right: Go to parent directory\n"
+"  Middle: Unlink windows and reset view\n"
+"  Left drag: Move window\n"
+"  Right drag: Resize window\n"
+"Scroll on empty toolbar space:\n"
+"  Scroll: Move cursor to next or previous directory and open linked view "
+"window\n"
+"  Ctrl+Scroll: Scroll this view\n"
+"  Shift+Scroll: Scroll linked view"
+msgstr ""
 
 #: type.c:226
 msgid "Sym link"
@@ -4060,12 +4148,12 @@ msgstr ""
 "Fallo creando el enlace simbólico '%s':\n"
 "%s"
 
-#: type.c:2050
+#: type.c:2060
 #, fuzzy
 msgid "Reset to defaults"
 msgstr "(predefinido)"
 
-#: type.c:2138
+#: type.c:2148
 #, fuzzy
 msgid "System Default"
 msgstr "Predeterminado"
@@ -4322,7 +4410,7 @@ msgstr ""
 msgid "Largest window size:"
 msgstr "Tamaño de la ventana más grande"
 
-#: tips:10 tips:13 tips:191 tips:343 ../Templates.ui.h:17
+#: tips:10 tips:13 tips:193 tips:345 ../Templates.ui.h:17
 #, no-c-format
 msgid "%"
 msgstr "%"
@@ -4418,7 +4506,7 @@ msgstr ""
 msgid "Single-click navigation"
 msgstr "Navegación con un sólo clic"
 
-#: tips:27 tips:199
+#: tips:27 tips:201
 msgid ""
 "Clicking on an item opens it with this on. Hold down Control to select the "
 "item instead. If off, clicking once selects an item; double click to open "
@@ -4491,7 +4579,7 @@ msgstr "Los directorios van antes (al ordenarlos por nombres)"
 msgid "If on, the Sort by Dates are reversed."
 msgstr ""
 
-#: tips:39 tips:366
+#: tips:39 tips:368
 msgid "Tweaks"
 msgstr ""
 
@@ -4616,7 +4704,7 @@ msgstr ""
 msgid "Huge Icons size:"
 msgstr "Iconos gigantes"
 
-#: tips:67 tips:86 tips:89 tips:94 tips:113 tips:376 tips:379
+#: tips:67 tips:86 tips:89 tips:94 tips:113 tips:378 tips:381
 msgid "pixels"
 msgstr "píxeles"
 
@@ -4628,15 +4716,15 @@ msgstr ""
 msgid "Default size:"
 msgstr "Tamaño predeterminado: "
 
-#: tips:72 tips:306
+#: tips:72 tips:308
 msgid "Huge Icons"
 msgstr "Iconos gigantes"
 
-#: tips:73 tips:305
+#: tips:73 tips:307
 msgid "Large Icons"
 msgstr "Iconos grandes"
 
-#: tips:74 tips:304
+#: tips:74 tips:306
 msgid "Small Icons"
 msgstr "Iconos pequeños"
 
@@ -4973,26 +5061,36 @@ msgstr ""
 "fueron añadidas."
 
 #: tips:153
-#, fuzzy
-msgid "Stdout handler"
-msgstr "Gestor de descargas"
+msgid "Allow RPC shell submission"
+msgstr ""
 
 #: tips:154
 msgid ""
-"This will be run when Mini Shell puts out string to stdout. $1 is the string."
+"Allow the Minibuffer SOAP method, --mb-sh-submit and --mb-sh-run to submit "
+"shell commands. Disabled by default."
 msgstr ""
 
 #: tips:155
 #, fuzzy
+msgid "Stdout handler"
+msgstr "Gestor de descargas"
+
+#: tips:156
+msgid ""
+"This will be run when Mini Shell puts out string to stdout. $1 is the string."
+msgstr ""
+
+#: tips:157
+#, fuzzy
 msgid "Errout handler"
 msgstr "Se produjo un error en: %s manejando %s"
 
-#: tips:156
+#: tips:158
 msgid ""
 "This will be run when Mini Shell puts out string to errout. $1 is the string."
 msgstr ""
 
-#: tips:159
+#: tips:161
 msgid ""
 "When thumbnails are turned on, each image file in a directory is loaded and "
 "a small thumbnail of it is shown."
@@ -5000,11 +5098,11 @@ msgstr ""
 "Cuando se activan las miniaturas, cada archivo de imagen de un directorio "
 "carga una pequeña miniatura para mostrar."
 
-#: tips:160
+#: tips:162
 msgid "Show image thumbnails"
 msgstr "Mostrar miniaturas"
 
-#: tips:161
+#: tips:163
 msgid ""
 "This is the default setting for new windows. Use the Display menu to turn "
 "thumbnails on and off for individual windows."
@@ -5012,34 +5110,34 @@ msgstr ""
 "Esta es la configuración predeterminada para las ventanas nuevas. Use el "
 "menú desplegable para activar/desactivar las miniaturas en las ventanas."
 
-#: tips:162
+#: tips:164
 #, fuzzy
 msgid "Show image thumbnail for directory."
 msgstr "Mostrar miniaturas"
 
-#: tips:163
+#: tips:165
 msgid ""
 "When no items in a sub-directory have a thumbnail, this process tries to "
 "create a thumbnail. If you don't like the choice, visit the sub-directory "
 "and middle-click the scan button in the toolbar to choose the first item."
 msgstr ""
 
-#: tips:164
+#: tips:166
 #, fuzzy
 msgid "Thumbnailers"
 msgstr "Miniaturas"
 
-#: tips:165
+#: tips:167
 msgid ""
 "Thumbnailers for additional file types can be added to the ROX-Filer system "
 "and user 'MIME-thumb' configuration directories."
 msgstr ""
 
-#: tips:166
+#: tips:168
 msgid "Thumbnails cache"
 msgstr "Caché de miniaturas"
 
-#: tips:167
+#: tips:169
 #, fuzzy
 msgid ""
 "To speed things up, the generated thumbnails are stored in the hidden ~/."
@@ -5050,68 +5148,68 @@ msgstr ""
 "directorio oculto ~/.thumbnails. Haga clic aquí para eliminar la cache de "
 "las miniaturas. Si es necesario volverán a crearse."
 
-#: tips:168
+#: tips:170
 msgid "being left over "
 msgstr ""
 
-#: tips:169
+#: tips:171
 msgid "days"
 msgstr ""
 
-#: tips:170
+#: tips:172
 msgid "0 is all."
 msgstr ""
 
-#: tips:171
+#: tips:173
 #, fuzzy
 msgid "Thumb file size:"
 msgstr "Miniaturas"
 
-#: tips:172
+#: tips:174
 msgid "Small (64px)"
 msgstr ""
 
-#: tips:173
+#: tips:175
 msgid "Normal (128px)"
 msgstr ""
 
-#: tips:174
+#: tips:176
 msgid "Large (256px)"
 msgstr ""
 
-#: tips:175
+#: tips:177
 msgid "Huge (512px)"
 msgstr ""
 
-#: tips:176
+#: tips:178
 #, fuzzy
 msgid "Use JPEG for thumbnails"
 msgstr "Miniaturas de vídeo"
 
-#: tips:177
+#: tips:179
 msgid ""
 "Small file size and about 4-6 times faster, but without alpha channel "
 "transparency."
 msgstr ""
 
-#: tips:178
+#: tips:180
 msgid "Purge Time for Memory Cache:"
 msgstr ""
 
-#: tips:179
+#: tips:181
 #, fuzzy
 msgid "sec"
 msgstr "Segundo"
 
-#: tips:180
+#: tips:182
 msgid "Purge Time for Memory cache. If you have an SSD, 0 is recommended"
 msgstr ""
 
-#: tips:181 tips:241
+#: tips:183 tips:243
 msgid "Pinboard"
 msgstr "Escritorio"
 
-#: tips:182
+#: tips:184
 msgid ""
 "When using a pinboard, you can drag files and applications onto the desktop "
 "background to create shortcuts to them."
@@ -5119,56 +5217,56 @@ msgstr ""
 "Usando un tablero, usted puede arrastrar archivos y aplicaciones en el fondo "
 "del escritorio para crear accesos rápidos."
 
-#: tips:183 tips:301
+#: tips:185 tips:303
 msgid "Appearance"
 msgstr "Apariencia"
 
-#: tips:184
+#: tips:186
 msgid "Foreground:"
 msgstr "Primer plano"
 
-#: tips:185
+#: tips:187
 msgid "Text shadow:"
 msgstr "Texto sombreado"
 
-#: tips:186
+#: tips:188
 msgid "No shadow"
 msgstr "Sin sombra"
 
-#: tips:187
+#: tips:189
 msgid "Thin"
 msgstr "Delgado"
 
-#: tips:188
+#: tips:190
 msgid "Thick"
 msgstr "Grueso"
 
-#: tips:189
+#: tips:191
 #, fuzzy
 msgid "Text background:"
 msgstr "Segundo plano"
 
-#: tips:190
+#: tips:192
 msgid "Transparency:"
 msgstr ""
 
-#: tips:192
+#: tips:194
 msgid "Background:"
 msgstr "Segundo plano"
 
-#: tips:193
+#: tips:195
 msgid "Use custom font:"
 msgstr "Usar fuentes personalizadas"
 
-#: tips:194
+#: tips:196
 msgid "The font used for the text displayed under the icons"
 msgstr "Fuente utilizada para el texto bajo los iconos"
 
-#: tips:195
+#: tips:197
 msgid "Fast scaling of images"
 msgstr "Escalado rápido de imágenes"
 
-#: tips:196
+#: tips:198
 msgid ""
 "Choose between the fast or slow method of scaling backdrop images.  The slow "
 "method can give better results."
@@ -5176,19 +5274,19 @@ msgstr ""
 "Escoja entre el método rápido o lento de escalado de imágenes para el fondo. "
 "El método lento puede dar mejores resultados."
 
-#: tips:197
+#: tips:199
 msgid "Pinboard behaviour"
 msgstr "Comportamiento del tablero"
 
-#: tips:198
+#: tips:200
 msgid "Single-click to open"
 msgstr "Un sólo clic para abrir"
 
-#: tips:200
+#: tips:202
 msgid "Keep icons within screen limits"
 msgstr "Mantener los iconos dentro de los limites de la pantalla"
 
-#: tips:201
+#: tips:203
 msgid ""
 "If this is set, pinboard icons are always kept completely within screen "
 "limits, including the label."
@@ -5196,39 +5294,39 @@ msgstr ""
 "Activada esta opción, los iconos se mantienen siempre dentro de los límites "
 "de la pantalla, incluida la etiqueta."
 
-#: tips:202
+#: tips:204
 msgid "Icon grid step:"
 msgstr "Rejilla de separación de iconos"
 
-#: tips:203
+#: tips:205
 msgid "Fine"
 msgstr "Fina"
 
-#: tips:204
+#: tips:206
 msgid "Use a 2-pixel grid for positioning icons on the desktop."
 msgstr "Usar rejilla de 2 píxeles para posicionar los iconos en el escritorio"
 
-#: tips:205
+#: tips:207
 msgid "Medium"
 msgstr "Media"
 
-#: tips:206
+#: tips:208
 msgid "Use a 16-pixel grid for positioning icons on the desktop."
 msgstr "Usar rejilla de 16 píxeles para posicionar los iconos en el escritorio"
 
-#: tips:207
+#: tips:209
 msgid "Coarse"
 msgstr "Gruesa"
 
-#: tips:208
+#: tips:210
 msgid "Use a 32-pixel grid for positioning icons on the desktop."
 msgstr "Usar rejilla de 32 píxeles para posicionar los iconos en el escritorio"
 
-#: tips:209 tips:211
+#: tips:211 tips:213
 msgid "Iconified windows"
 msgstr "Ventanas como iconos"
 
-#: tips:210
+#: tips:212
 msgid ""
 "Most window managers provide a way to iconify (or 'minimise') windows, and "
 "various programs, including ROX-Filer, can be used to display the iconified "
@@ -5238,11 +5336,11 @@ msgstr ""
 "«minimizar»), las ventanas, de diversos programas, entre ellos «ROX-Filer», "
 "puede utilizarlo para mostrar las ventanas como iconos."
 
-#: tips:212
+#: tips:214
 msgid "Show iconified windows"
 msgstr "Mostrar ventanas como iconos"
 
-#: tips:213
+#: tips:215
 msgid ""
 "If this option is on, the filer will show each iconified window as a small "
 "button on the pinboard. Requires a compatible window manager, and the "
@@ -5252,11 +5350,11 @@ msgstr ""
 "en el tablero. Requiere un gestor de ventanas compatible, y el tablero debe "
 "estar en uso."
 
-#: tips:214
+#: tips:216
 msgid "Show per workspace"
 msgstr "Mostrar por espacio de trabajo"
 
-#: tips:215
+#: tips:217
 msgid ""
 "If this option is on, the filer will only show iconified windows associated "
 "with the current workspace."
@@ -5264,39 +5362,39 @@ msgstr ""
 "Activada esta opción, el gestor sólo mostrará como iconos las ventanas "
 "asociadas con el actual espacio de trabajo."
 
-#: tips:216
+#: tips:218
 msgid "Iconify to the"
 msgstr "Poner los iconos"
 
-#: tips:217
+#: tips:219
 msgid "top-left"
 msgstr "arriba a la izquierda"
 
-#: tips:218
+#: tips:220
 msgid "top-right"
 msgstr "arriba a la derecha"
 
-#: tips:219
+#: tips:221
 msgid "bottom-left"
 msgstr "abajo a la izquierda"
 
-#: tips:220
+#: tips:222
 msgid "bottom-right"
 msgstr "abajo a la derecha"
 
-#: tips:221
+#: tips:223
 msgid ", going"
 msgstr ", en"
 
-#: tips:222
+#: tips:224
 msgid "horizontally"
 msgstr "horizontal"
 
-#: tips:223
+#: tips:225
 msgid "vertically"
 msgstr "vertical"
 
-#: tips:224
+#: tips:226
 msgid ""
 "Sometimes the filer doesn't know about your desktop furniture and puts "
 "iconified windows under (for example) the Gnome panel. You can define a top "
@@ -5308,43 +5406,43 @@ msgstr ""
 "de Gnome. Usted puede definir un margen inferior para evitar colocar iconos "
 "ahí. El gestor ya sabe de su propio panel."
 
-#: tips:225
+#: tips:227
 msgid "Top margin"
 msgstr "Margen superior"
 
-#: tips:226
+#: tips:228
 msgid "Height of no-go area at top of screen."
 msgstr "Altura de zona prohibida en el borde superior de la pantalla."
 
-#: tips:227
+#: tips:229
 msgid "Bottom margin"
 msgstr "Margen inferior"
 
-#: tips:228
+#: tips:230
 msgid "Height of no-go area at bottom of screen."
 msgstr "Altura de zona prohibida en el borde inferior de la pantalla."
 
-#: tips:229
+#: tips:231
 msgid "Left margin"
 msgstr "Margen izquierdo"
 
-#: tips:230
+#: tips:232
 msgid "Width of no-go area at left of screen."
 msgstr "Anchura de zona prohibida en el borde izquierdo de la pantalla."
 
-#: tips:231
+#: tips:233
 msgid "Right margin"
 msgstr "Margen derecho"
 
-#: tips:232
+#: tips:234
 msgid "Width of no-go area at right of screen."
 msgstr "Anchura de zona prohibida en el borde derecho de la pantalla."
 
-#: tips:233
+#: tips:235
 msgid "Desktop"
 msgstr "Escritorio"
 
-#: tips:234
+#: tips:236
 msgid ""
 "When run by a session manager program (such as ROX-Session) the filer can "
 "open up a panel and/or the pinboard.  Here you configure which."
@@ -5352,40 +5450,40 @@ msgstr ""
 "Cuando se ejecuta un administrador de sesiones (como ROX-Session) el gestor "
 "puede abrir un panel y/o un tablero. Configúrelo aquí."
 
-#: tips:235
+#: tips:237
 msgid "Panel only"
 msgstr "Sólo el panel"
 
-#: tips:236
+#: tips:238
 msgid "Only a panel is shown."
 msgstr "Sólo se muestra el panel"
 
-#: tips:237
+#: tips:239
 msgid "Pinboard only"
 msgstr "Sólo el tablero"
 
-#: tips:238
+#: tips:240
 msgid "Only the pinboard is shown."
 msgstr "Sólo se muestra el tablero (escritorio)"
 
-#: tips:239
+#: tips:241
 msgid "Panel and pinboard"
 msgstr "Panel y tablero"
 
-#: tips:240
+#: tips:242
 msgid "Both a panel and a pinboard are shown."
 msgstr "Muestre tanto el panel como el tablero"
 
-#: tips:242
+#: tips:244
 msgid "Enter the name of the pinboard to show here."
 msgstr "Ponga el nombre del tablero que va a ser mostrado"
 
-#: tips:243
+#: tips:245
 msgid "Changes here take effect the next time the filer is run."
 msgstr ""
 "Los cambios sólo tendrán efecto después de que inicie de nuevo «ROX-Filer»"
 
-#: tips:244
+#: tips:246
 #, fuzzy
 msgid ""
 "The session manager activates these options by\n"
@@ -5394,11 +5492,11 @@ msgstr ""
 "El administrador de sesiones activa estas opciones usando «-S» o «--rox-"
 "session» como argumentos de «rox»."
 
-#: tips:245
+#: tips:247
 msgid "Action windows"
 msgstr "Acciones en las ventanas"
 
-#: tips:246
+#: tips:248
 msgid ""
 "Action windows appear when you start a background\n"
 "operation, such as copying or deleting some files."
@@ -5406,73 +5504,73 @@ msgstr ""
 "La ventana de acciones aparece cuando se inicia una operación\n"
 "en segundo plano, como copiar o borrar archivos."
 
-#: tips:247
+#: tips:249
 msgid "Auto-start (Quiet) these actions"
 msgstr "Iniciar (silenciosamente) estas acciones"
 
-#: tips:249
+#: tips:251
 msgid "Copy files without confirming first."
 msgstr "Copiar archivos sin pedir confirmación"
 
-#: tips:251
+#: tips:253
 msgid "Move files without confirming first."
 msgstr "Mover archivos sin pedir confirmación"
 
-#: tips:253
+#: tips:255
 msgid "Create links to files without confirming first."
 msgstr "Crear enlaces a los archivos sin pedir confirmación"
 
-#: tips:255
+#: tips:257
 msgid "Delete files without confirming first."
 msgstr "Borrar archivos sin pedir confirmación"
 
-#: tips:256
+#: tips:258
 msgid "Mount"
 msgstr "Montar"
 
-#: tips:257
+#: tips:259
 msgid "Mount and unmount filesystems without confirming first."
 msgstr "Montar y desmontar sistemas de archivos sin pedir confirmación"
 
-#: tips:258
+#: tips:260
 msgid "Default settings"
 msgstr "Configuración predeterminada"
 
-#: tips:259
+#: tips:261
 #, fuzzy
 msgid "Force Del"
 msgstr "Forzar"
 
-#: tips:260
+#: tips:262
 msgid "Don't confirm deletion of non-writeable items."
 msgstr "No confirmar la eliminación de elementos no escribibles"
 
-#: tips:262
+#: tips:264
 msgid "Don't display so much information in the message area."
 msgstr "No mostrar mucha información en el área de mensajes"
 
-#: tips:264
+#: tips:266
 msgid "Also change contents of subdirectories."
 msgstr "También cambia el contenido de los directorios."
 
-#: tips:271
+#: tips:273
 msgid "Mount commands"
 msgstr "Comandos para el montaje"
 
-#: tips:272
+#: tips:274
 msgid "Mount command"
 msgstr "Orden de montaje"
 
-#: tips:273
+#: tips:275
 msgid "The command used to mount a filesystem. If unsure, use \"mount\"."
 msgstr ""
 "Orden para montar el sistema de archivos, si no está seguro use «mount»"
 
-#: tips:274
+#: tips:276
 msgid "Unmount command"
 msgstr "Orden de desmontaje"
 
-#: tips:275
+#: tips:277
 msgid ""
 "The command used to unmount a filesystem. If unsure, use \"umount\" (yes, "
 "without the first \"n\")."
@@ -5480,41 +5578,41 @@ msgstr ""
 "Orden para desmontar el sistema de archivos, si no está seguro use "
 "«umount»(sí, sin «un»)."
 
-#: tips:276
+#: tips:278
 msgid "Eject command"
 msgstr "Orden de expulsión"
 
-#: tips:277
+#: tips:279
 msgid "The command used to eject removable media. If unsure, use \"eject\"."
 msgstr ""
 "Orden usada para expulsar dispositivos extraíbles, si no esta seguro use "
 "«eject»"
 
-#: tips:278
+#: tips:280
 msgid "Wink"
 msgstr ""
 
-#: tips:279
+#: tips:281
 msgid "Wink last move/copy/linked item"
 msgstr ""
 
-#: tips:280
+#: tips:282
 msgid "Briefly flash the target item."
 msgstr ""
 
-#: tips:281
+#: tips:283
 msgid "Drag and Drop"
 msgstr "Arrastrar y pegar"
 
-#: tips:282
+#: tips:284
 msgid "Dragging to icons"
 msgstr "Arrastrar a iconos"
 
-#: tips:283
+#: tips:285
 msgid "Allow dragging to icons in filer windows"
 msgstr "Permite arrastrar iconos a la ventana del gestor"
 
-#: tips:284
+#: tips:286
 msgid ""
 "When this is on you can drag a file over a sub-directory or program in a "
 "filer window. The item will highlight when you do this and dropping the file "
@@ -5525,11 +5623,11 @@ msgstr ""
 "soltar el archivo lo pondrá dentro del directorio, o lo cargará con el "
 "programa."
 
-#: tips:285
+#: tips:287
 msgid "Directories spring open"
 msgstr "Apertura automática de directorios"
 
-#: tips:286
+#: tips:288
 msgid ""
 "This option, which requires the above option to be turned on too, causes the "
 "highlighted directory to 'spring open' after the file is held over it for a "
@@ -5539,15 +5637,15 @@ msgstr ""
 "hace que el directorio pase a foco como «apertura automática» durante un "
 "breve tiempo después de que el archivo sea desplazado sobre él."
 
-#: tips:287
+#: tips:289
 msgid "Spring delay:"
 msgstr "Retardo de «apertura automática»:"
 
-#: tips:288
+#: tips:290
 msgid "ms"
 msgstr "ms"
 
-#: tips:289
+#: tips:291
 msgid ""
 "This option sets how long, in ms, you must hold a file over a directory "
 "before it will spring open. The above option must be turned on for this to "
@@ -5557,19 +5655,19 @@ msgstr ""
 "sobre un directorio antes de que adopte «apertura automática». Esa opción "
 "debe haber sido activada para que esto tenga efecto."
 
-#: tips:290
+#: tips:292
 msgid "When dragging files with the left mouse button"
 msgstr "Cuando se arrastran los archivos con el botón izquierdo del ratón"
 
-#: tips:291 tips:295
+#: tips:293 tips:297
 msgid "Show a menu of possible actions"
 msgstr "Mostrar un menú de acciones posibles"
 
-#: tips:292
+#: tips:294
 msgid "Copy the files"
 msgstr "Copiar los archivos"
 
-#: tips:293
+#: tips:295
 msgid ""
 "Note that you can still get the menu to appear, by dragging with Alt held "
 "down."
@@ -5577,15 +5675,15 @@ msgstr ""
 "Observe que puede obtener el menú desplegable, arrastrando al tiempo que "
 "mantiene presionada la tecla «Alt»."
 
-#: tips:294
+#: tips:296
 msgid "When dragging files with the middle mouse button"
 msgstr "Cuando arrastra los archivos con el botón del medio del ratón"
 
-#: tips:296
+#: tips:298
 msgid "Move the files"
 msgstr "Mover los archivos"
 
-#: tips:297
+#: tips:299
 msgid ""
 "Note that you can still get the menu to appear, by dragging with the left "
 "button and holding down the Alt key."
@@ -5593,11 +5691,11 @@ msgstr ""
 "Observe que puede obtener el menú desplegable, arrastrando con el botón "
 "izquierdo al tiempo que mantiene presionada la tecla «Alt»."
 
-#: tips:298
+#: tips:300
 msgid "Download handler"
 msgstr "Gestor de descargas"
 
-#: tips:299
+#: tips:301
 msgid ""
 "When you drag a file from a web browser or other remote source, this program "
 "will be run to download it. $1 is the URI dragged to the filer, and the "
@@ -5609,27 +5707,27 @@ msgstr ""
 "gestor, y el directorio actual será el de destino. Ej:\n"
 "xterm-e wget $1"
 
-#: tips:300
+#: tips:302
 msgid "Menus"
 msgstr "Menús"
 
-#: tips:302
+#: tips:304
 msgid "Size of icons in menus:"
 msgstr "Tamaño de los iconos en el menú: "
 
-#: tips:303
+#: tips:305
 msgid "No Icons"
 msgstr "Sin iconos"
 
-#: tips:307
+#: tips:309
 msgid "Behaviour"
 msgstr "Comportamiento"
 
-#: tips:308
+#: tips:310
 msgid "File menu on right-click"
 msgstr "Menú de archivo con clic en botón derecho"
 
-#: tips:309
+#: tips:311
 msgid ""
 "Show the File menu instead of the main menu when right-clicking with files "
 "selected (the main menu can be accessed by holding down Control)."
@@ -5638,28 +5736,28 @@ msgstr ""
 "botón derecho con archivo seleccionados (para acceder al menú principal "
 "mantenga presionada la tecla «Ctrl»."
 
-#: tips:310
+#: tips:312
 msgid "Terminal emulator program"
 msgstr "Programa emulador de terminal"
 
-#: tips:311
+#: tips:313
 msgid "The program to launch when you choose `Terminal Here' from the menu."
 msgstr ""
 "Este programa se iniciará cuando elija en el menú «Abrir aquí un terminal»"
 
-#: tips:312
+#: tips:314
 msgid "Keyboard shortcuts"
 msgstr "Atajos de teclado"
 
-#: tips:313
+#: tips:315
 msgid "Types"
 msgstr "Tipos"
 
-#: tips:314
+#: tips:316
 msgid "MIME types"
 msgstr "Tipos MIME"
 
-#: tips:315
+#: tips:317
 msgid ""
 "The filer uses a set of rules to work out the correct MIME type for each "
 "regular file, and then chooses a suitable icon for that type."
@@ -5668,27 +5766,27 @@ msgstr ""
 "correcto para cada archivo regular y luego escoge el icono adecuado para ese "
 "tipo."
 
-#: tips:316
+#: tips:318
 msgid "Edit MIME rules"
 msgstr "Editar las reglas MIME"
 
-#: tips:317
+#: tips:319
 msgid "Themes"
 msgstr "Temas"
 
-#: tips:318
+#: tips:320
 msgid "Icon theme"
 msgstr "Tema de iconos"
 
-#: tips:319
+#: tips:321
 msgid "Only themes that provide icons for MIME types are listed."
 msgstr ""
 
-#: tips:320
+#: tips:322
 msgid "Themes should be placed inside the ~/.icons directory."
 msgstr "Los temas de iconos deben estar en el directorio «~/.icons»"
 
-#: tips:321
+#: tips:323
 msgid ""
 "Use the 'Set Icon...' dialog box to set the icon for each MIME type. Note "
 "that icons set this way override those from the selected theme."
@@ -5697,41 +5795,41 @@ msgstr ""
 "de cada tipo MIME. Tenga en cuenta que los iconos definidos de esta forma "
 "anulan a los del tema seleccionado."
 
-#: tips:322
+#: tips:324
 msgid "Colours"
 msgstr "Colores"
 
-#: tips:323
+#: tips:325
 msgid "File type colours"
 msgstr "Colores de tipos de archivo"
 
-#: tips:324
+#: tips:326
 msgid "Colour files based on their types"
 msgstr "Colorear los archivos según estos tipos"
 
-#: tips:325
+#: tips:327
 msgid "Filenames (and details) are coloured according to the file's type."
 msgstr ""
 "Los nombres de archivo (y de los detalles) han de colocarse de acuerdo con "
 "el tipo de archivo"
 
-#: tips:326
+#: tips:328
 msgid "Directory:"
 msgstr "Directorio:"
 
-#: tips:327
+#: tips:329
 msgid "Regular file:"
 msgstr "Archivo regular:"
 
-#: tips:328
+#: tips:330
 msgid "Pipe:"
 msgstr "Canalización:"
 
-#: tips:329
+#: tips:331
 msgid "Socket:"
 msgstr "Socket:"
 
-#: tips:331
+#: tips:333
 msgid ""
 "Error, such as a symlink which points to a non-existant file, or a file "
 "which the filer does not have permission to examine."
@@ -5739,19 +5837,19 @@ msgstr ""
 "Se produjo un error, el enlace simbólico apunta a un archivo que no existe o "
 "a un archivo en el que el gestor no tiene permisos para acceder."
 
-#: tips:332
+#: tips:334
 msgid "Character device:"
 msgstr "Dispositivo de carácter:"
 
-#: tips:333
+#: tips:335
 msgid "Block device:"
 msgstr "Dispositivo de bloque:"
 
-#: tips:334
+#: tips:336
 msgid "Door:"
 msgstr "Puerta:"
 
-#: tips:335
+#: tips:337
 msgid ""
 "Door files are a bit like sockets or pipes, and have only been seen on "
 "Solaris."
@@ -5759,73 +5857,73 @@ msgstr ""
 "Archivos de puerta son como «sockets» o «canalizaciones» y sólo se usan en "
 "Solaris."
 
-#: tips:336
+#: tips:338
 msgid "Executable file:"
 msgstr "Archivo ejecutable:"
 
-#: tips:337
+#: tips:339
 msgid "Application directory:"
 msgstr "Directorio de aplicación:"
 
-#: tips:338
+#: tips:340
 msgid "Unknown type:"
 msgstr "Tipo desconocido:"
 
-#: tips:339
+#: tips:341
 #, fuzzy
 msgid "Background colour"
 msgstr "Segundo plano"
 
-#: tips:340
+#: tips:342
 #, fuzzy
 msgid "Use custom background colour:"
 msgstr "Usar fuentes personalizadas"
 
-#: tips:341 ../Templates.ui.h:14
+#: tips:343 ../Templates.ui.h:14
 msgid "Transparency"
 msgstr ""
 
-#: tips:342
+#: tips:344
 #, fuzzy
 msgid "Icon View:"
 msgstr "Ver como iconos"
 
-#: tips:344
+#: tips:346
 msgid ""
 "This depends on your environment. Basically if your windows have shadows, "
 "then they can also be transparent."
 msgstr ""
 
-#: tips:345
+#: tips:347
 msgid "Stylesheet"
 msgstr ""
 
-#: tips:346
+#: tips:348
 msgid "Reload stylesheet"
 msgstr ""
 
-#: tips:347
+#: tips:349
 msgid "Compatibility"
 msgstr "Compatibilidad"
 
-#: tips:348
+#: tips:350
 msgid "Command line program"
 msgstr ""
 
-#: tips:349
+#: tips:351
 msgid "Make script"
 msgstr ""
 
-#: tips:350
+#: tips:352
 msgid "Window manager problems"
 msgstr "Problemas en el gestor de ventanas"
 
-#: tips:351
+#: tips:353
 msgid "Override window manager control of the pinboard and panels"
 msgstr ""
 "Sobreescribir el control del gestor de ventanas con el tablero y el panel"
 
-#: tips:352
+#: tips:354
 msgid ""
 "Some window managers don't support the new Extended Window Manager Hints "
 "system, and so treat the pinboard and panels like normal windows. Turn this "
@@ -5839,11 +5937,11 @@ msgstr ""
 "primer plano cuando presiona en él, barras de título y otras decoraciones de "
 "ventanas, o que tengan que aparecer en la lista de ventanas."
 
-#: tips:353
+#: tips:355
 msgid "Pass all backdrop mouse clicks to window manager"
 msgstr "Enviar los clics del ratón del escritorio al gestor de ventanas"
 
-#: tips:354
+#: tips:356
 msgid ""
 "Normally, right clicking on the desktop background will open the pinboard "
 "menu and left clicking will clear the selection. Turn this on to forward the "
@@ -5853,11 +5951,11 @@ msgstr ""
 "el izquierdo limpia la selección. Active esta opción si desea enviar estos "
 "eventos al gestor de ventanas. Los clics en los iconos no serán enviados."
 
-#: tips:355
+#: tips:357
 msgid "Blackbox root menus hack"
 msgstr "Menús de «Blackbox» cortados"
 
-#: tips:356
+#: tips:358
 msgid ""
 "Blackbox, Fluxbox and similar window managers do not yet work well with the "
 "ROX-Filer pinboard. This option enables some workarounds. These window "
@@ -5869,11 +5967,11 @@ msgstr ""
 "espera que estos gestores de ventanas cambien su comportamiento en nuevas "
 "versiones para que esto no sea necesario."
 
-#: tips:357
+#: tips:359
 msgid "Panel is a 'dock'"
 msgstr "Dejar «fijo» el panel"
 
-#: tips:358
+#: tips:360
 msgid ""
 "Makes sure panels stay against screen edges. Disable this option if the "
 "panel stays above other windows against your wishes. Requires a restart to "
@@ -5883,11 +5981,11 @@ msgstr ""
 "esta opción si el panel se mantiene por encima de otras ventanas en contra "
 "de sus deseos. Requiere un reinicio para tener efecto."
 
-#: tips:359
+#: tips:361
 msgid "Panel stays on top"
 msgstr "El panel permanece en primer plano"
 
-#: tips:360
+#: tips:362
 msgid ""
 "Keeps the panel above other windows. Enable this option to make sure the "
 "dock option works correctly in some versions of compiz. May require a "
@@ -5897,25 +5995,25 @@ msgstr ""
 "asegurarse de que la opción acoplar funciona correctamente en algunas "
 "versiones de compiz. Puede requerir un reinicio para tener efecto."
 
-#: tips:361
+#: tips:363
 msgid "Panel confined to work area"
 msgstr ""
 
-#: tips:362
+#: tips:364
 msgid ""
 "Keeps the panel confined to the work area specified by the Extended Window "
 "Manager Specification. Applies to new panels."
 msgstr ""
 
-#: tips:363
+#: tips:365
 msgid "Drag and drop"
 msgstr "Arrastrar y soltar"
 
-#: tips:364
+#: tips:366
 msgid "Don't use hostnames"
 msgstr "No usar nombres de host"
 
-#: tips:365
+#: tips:367
 msgid ""
 "Some older applications don't support XDND fully and may need to have this "
 "option turned on. Use this if dragging files to an application shows a + "
@@ -5925,11 +6023,11 @@ msgstr ""
 "opción esté activada. Use esta opción si al arrastrar un archivo a la "
 "aplicación muestra un «+» en el puntero, pero no trabaja."
 
-#: tips:367
+#: tips:369
 msgid "Don't use extended attributes"
 msgstr "No usar los atributos extendidos"
 
-#: tips:368
+#: tips:370
 msgid ""
 "This disables the use of extended attributes available in newer operating "
 "systems and file systems.  With this option set the 'Set Type' menu entry is "
@@ -5942,53 +6040,53 @@ msgstr ""
 "únicamente el nombre de los archivos y la ventana de propiedades nos informa "
 "de ellos."
 
-#: tips:369
+#: tips:371
 #, fuzzy
 msgid "Fast string width"
 msgstr "Tamaño de la ventana más grande"
 
-#: tips:370
+#: tips:372
 msgid "Enable this to compute label sizes faster in small-icon mode."
 msgstr ""
 
-#: tips:371
+#: tips:373
 msgid "Purge Dir Cache"
 msgstr ""
 
-#: tips:372
+#: tips:374
 msgid "Don't check this if you haven't problems with RAM."
 msgstr ""
 
-#: tips:373
+#: tips:375
 msgid "Take control of window move on auto-resize"
 msgstr ""
 
-#: tips:374
+#: tips:376
 msgid ""
 "When this is on, rox rather than the window manager, handles window move. "
 "When this is off, pointer warp on auto-move is disabled."
 msgstr ""
 
-#: tips:375
+#: tips:377
 #, fuzzy
 msgid "Bottom gap:"
 msgstr "Borde inferior"
 
-#: tips:377 tips:380
+#: tips:379 tips:382
 msgid ""
 "For the overridden auto-move in the auto-resize and the display settings."
 msgstr ""
 
-#: tips:378
+#: tips:380
 #, fuzzy
 msgid "Right gap:"
 msgstr "Borde derecho"
 
-#: tips:381
+#: tips:383
 msgid "Disable pointer warp"
 msgstr ""
 
-#: tips:382
+#: tips:384
 msgid ""
 "Check this if you don't want your mouse pointer to be moved on window shrink/"
 "auto-move."

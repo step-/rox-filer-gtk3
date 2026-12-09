@@ -3,6 +3,7 @@
 
 *Contents*
 * [Unreleased]
+* [Release candidate 3 2026-12-09]
 * [Release candidate 2 2026-11-24]
 * [Release candidate 1 2026-11-10]
 * [Beta 2 test 2026-10-21]
@@ -14,6 +15,9 @@
 ---
 
 **All together:**
+[New since release candidate 2] ·
+[Changed since release candidate 2] ·
+[Fixed since release candidate 2] ·
 [New since release candidate 1] ·
 [Changed since release candidate 1] ·
 [Fixed since release candidate 1] ·
@@ -71,6 +75,62 @@
 ---
 
 ## Unreleased
+
+## Release candidate 3 2026-12-09
+
+*Contents*
+* [New since release candidate 2]
+* [Changed since release candidate 2]
+* [Fixed since release candidate 2]
+
+Commit: 7c4ea670
+
+### New since release candidate 2
+
+* Added tooltips to the toolbar's info box to make its mouse actions, as
+  well as scrolling over empty toolbar space (including linked view windows),
+  more discoverable. Added a dedicated CSS selector for the info box.
+
+* Added the `Minibuffer` SOAP method and the `--mb-sh-set` command-line
+  option to set shell command text from another program. `--window` sets
+  a stable window ID.
+
+* Added shell submission to the `Minibuffer` SOAP method and the
+  `--mb-sh-submit` and `--mb-sh-run` command-line options.
+  Submission is disabled by default and requires the `Allow RPC shell
+  submission` option.
+
+* Added the `ListWindows` SOAP method and the `--list-windows`
+  command-line option for window discovery.
+
+### Changed since release candidate 2
+
+* The `ROX-Filer/ROX/MIME` directory no longer contains the
+  classic icon theme. The classic icons have moved to the
+  <https://github.com/step-/rox-filer-classic-mimetype-icon-theme>
+  repository.
+
+* Changed the toolbar button color from `#2590ca` to `#77b0f4`.
+  To use the GTK theme's default foreground color instead, set `color:
+  currentColor` in `style.css` (see the [Instance stylesheet] section).
+
+* Added a 10-pixel empty margin to the right of the toolbar to make
+  the mouse-wheel functions described in its tooltip easier to access.
+
+* Removed the non-standard notify-send `-a` parameter from the
+  "stdout" and "errout" default options of the shell minibuffer.
+
+### Fixed since release candidate 2
+
+* The `Reset to defaults` button in the `File type colours`
+  option shows the theme-adjusted colors after a reset.
+  The swatches match the colors used by file items.
+
+* The toolbar info box stays visible when enabled. Auto-resize
+  includes the info area in the width needed for the configured
+  minimum number of toolbar buttons.
+
+* Updated the English Manual, the rox.1 man page and the translation templates.
 
 ## Release candidate 2 2026-11-24
 
@@ -830,6 +890,11 @@ How to try: change the minibuffer colors via the [Instance stylesheet].
 [ROX-Filer2]: https://forum.puppylinux.com/viewtopic.php?t=17225
 
 [Unreleased]: #unreleased
+[Release candidate 3 2026-12-09]: #release-candidate-3-2026-12-09
+[Release candidate 3]: #release-candidate-3
+[New since release candidate 2]: #new-since-release-candidate-2
+[Changed since release candidate 2]: #changed-since-release-candidate-2
+[Fixed since release candidate 2]: #fixed-since-release-candidate-2
 [Release candidate 2 2026-11-24]: #release-candidate-2-2026-11-24
 [Release candidate 2]: #release-candidate-2
 [New since release candidate 1]: #new-since-release-candidate-1

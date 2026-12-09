@@ -162,15 +162,22 @@
       <frame label='Minibuffer'>
         <toggle name='filer_beep_fail' label='Beep if Tab-completion fails'>When using the `Enter Path...' minibuffer and Tab is pressed, beep if nothing happens (eg, because there are several possibilities and the next letter varies).</toggle>
         <toggle name='filer_beep_multi' label='Beep if there are several matches'>When using the `Enter Path...' minibuffer and Tab is pressed, beep if there is more than one matching file, even though some more letters were added.</toggle>
+        <toggle name='rpc_allow_shell_submit' label='Allow RPC shell submission'>Allow the Minibuffer SOAP method, --mb-sh-submit and --mb-sh-run to submit shell commands. Disabled by default.</toggle>
 	<spacer/>
-		<entry
-			label='Stdout handler'
-			name='mini_stdout'
-			>This will be run when Mini Shell puts out string to stdout. $1 is the string.</entry>
-		<entry
-			label='Errout handler'
-			name='mini_errout'
-			>This will be run when Mini Shell puts out string to errout. $1 is the string.</entry>
+        <grid row-spacing='4' column-spacing='12'>
+          <label col='0' row='0'>Stdout handler</label>
+          <entry
+            name='mini_stdout'
+            col='1' row='0'
+            width-chars='50'
+            >This will be run when Mini Shell puts out string to stdout. $1 is the string.</entry>
+          <label col='0' row='1'>Errout handler</label>
+          <entry
+            name='mini_errout'
+            col='1' row='1'
+            width-chars='50'
+            >This will be run when Mini Shell puts out string to errout. $1 is the string.</entry>
+        </grid>
 
       </frame>
     </section>

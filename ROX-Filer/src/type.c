@@ -2035,6 +2035,16 @@ static void reset_type_colours(GtkWidget *button, gpointer data)
 	theme_colours_adapted = FALSE;
 	type_adapt_default_colours(gtk_widget_get_style_context(button));
 
+	for (i = 0; i < NUM_TYPE_COLOURS; i++)
+	{
+		Option *o = &o_type_colours[i];
+
+		if (o->widget && o->update_widget)
+		{
+			o->update_widget(o);
+		}
+	}
+
 	options_notify();
 }
 

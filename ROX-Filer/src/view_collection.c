@@ -2203,6 +2203,7 @@ static void view_collection_autosize(ViewIface *view, gboolean turn)
 	int 		x;
 	int		rows, cols;
 	int		max_x, max_y, min_x = 0;
+	int		toolbar_width = 0;
 	const float	r = 1.6;
 	int		t = 0, tn;
 	int		space = 0, exh = 0;
@@ -2250,10 +2251,12 @@ static void view_collection_autosize(ViewIface *view, gboolean turn)
 
 		/* A toolbar-derived floor spans the whole window width
 		 * (including the scrollbar column), so apply it after the
-		 * scrollbar adjustment. Zero means the option is off or
-		 * not measured yet. [20260825111241] */
-		if (toolbar_usable_width)
-			min_x = MAX(min_x, toolbar_usable_width);
+		 * scrollbar adjustment. The measured row includes the
+		 * count area. Zero means the option is off or the toolbar
+		 * is unavailable. [20260825111241] */
+		toolbar_width = toolbar_get_usable_width(filer_window);
+		if (toolbar_width)
+			min_x = MAX(min_x, toolbar_width);
 	}
 
 	/* Leave some room for extra icons, but only in Small Icons mode

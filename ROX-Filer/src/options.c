@@ -1522,6 +1522,7 @@ static GList *build_entry(Option *option, xmlNode *node, gchar *label)
 	GtkWidget	*hbox;
 	GtkWidget	*entry;
 	GtkWidget	*label_wid;
+	int		width_chars;
 
 	g_return_val_if_fail(option != NULL, NULL);
 
@@ -1536,6 +1537,9 @@ static GList *build_entry(Option *option, xmlNode *node, gchar *label)
 	}
 
 	entry = gtk_entry_new();
+	width_chars = get_int(node, "width-chars");
+	if (width_chars > 0)
+		gtk_entry_set_width_chars(GTK_ENTRY(entry), width_chars);
 	gtk_box_pack_start(GTK_BOX(hbox), entry, TRUE, TRUE, 0);
 	add_to_size_group(node, entry);
 	may_add_tip(entry, node);

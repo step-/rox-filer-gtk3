@@ -43,6 +43,7 @@
 #include "run.h"
 #include "remote.h"
 #include "filer.h"
+#include "minibuffer.h"
 #include "pinboard.h"
 #include "panel.h"
 #include "action.h"
@@ -86,6 +87,8 @@ static xmlNodePtr rpc_Version(GList *args);
 static xmlNodePtr rpc_GetOption(GList *args);
 static xmlNodePtr rpc_SetOption(GList *args);
 static xmlNodePtr rpc_OpenDir(GList *args);
+static xmlNodePtr rpc_Minibuffer(GList *args);
+static xmlNodePtr rpc_ListWindows(GList *args);
 static xmlNodePtr rpc_CloseDir(GList *args);
 static xmlNodePtr rpc_Examine(GList *args);
 static xmlNodePtr rpc_Show(GList *args);
@@ -115,6 +118,8 @@ static xmlNodePtr rpc_UnsetIcon(GList *args);
 
 void ipc_window_destroy(void);
 static GtkWidget *ipc_window = NULL;
+static gboolean remote_rpc_mode = FALSE;
+static gboolean remote_list_windows_mode = FALSE;
 
 /****************************************************************
  *			EXTERNAL INTERFACE			*
@@ -125,7 +130,8 @@ static GtkWidget *ipc_window = NULL;
  * new_copy is FALSE); TRUE if we succeed.
  * Create an IPC widget so that future filers can contact us.
  */
-gboolean remote_init(xmlDocPtr rpc, gboolean new_copy, gboolean disable_rpc)
+gboolean remote_init(xmlDocPtr rpc, gboolean new_copy, gboolean disable_rpc,
+		gboolean rpc_mode, gboolean list_windows_mode)
 {
 	gchar		*unique_id;
 	GdkWindow	*existing_ipc_window;
@@ -133,6 +139,8 @@ gboolean remote_init(xmlDocPtr rpc, gboolean new_copy, gboolean disable_rpc)
 
 	/* xmlDocDump(stdout, rpc); */
 
+	remote_rpc_mode = rpc_mode;
+	remote_list_windows_mode = list_windows_mode;
 	rpc_calls = g_hash_table_new(g_str_hash, g_str_equal);
 
 	soap_register("Version", rpc_Version, NULL, NULL);
@@ -143,6 +151,8 @@ gboolean remote_init(xmlDocPtr rpc, gboolean new_copy, gboolean disable_rpc)
 	soap_register("Run", rpc_Run, "Filename", "Details");
 	soap_register("OpenDir", rpc_OpenDir, "Filename",
 			      "Style,Details,Sort,Class,ID,Hidden,Filter");
+	soap_register("Minibuffer", rpc_Minibuffer, NULL, "Text,ID,Type,Submit");
+	soap_register("ListWindows", rpc_ListWindows, NULL, NULL);
 	soap_register("CloseDir", rpc_CloseDir, "Filename", NULL);
 	soap_register("Examine", rpc_Examine, "Filename", NULL);
 	soap_register("Show", rpc_Show, "Directory,Leafname", "Details");
@@ -384,6 +394,29 @@ out:
 }
 
 
+/* Recursively collect fault strings from a SOAP reply. */
+static void collect_faultstrings(xmlNodePtr node, GSList **errlist)
+{
+	for (; node; node = node->next)
+	{
+		if (node->type == XML_ELEMENT_NODE)
+		{
+			if (xmlStrcmp(node->name, BAD_CAST "faultstring") == 0)
+			{
+				xmlChar *txt = xmlNodeGetContent(node);
+
+				if (txt)
+				{
+					*errlist = g_slist_append(*errlist,
+							g_strdup((const gchar *) txt));
+					xmlFree(txt);
+				}
+			}
+			collect_faultstrings(node->children, errlist);
+		}
+	}
+}
+
 /* Parse a SOAP reply and extract any fault strings, returning them as
  * a NULL terminated list of strings (g_strfreev).
  */
@@ -392,46 +425,14 @@ gchar **extract_soap_errors(xmlDocPtr reply)
 	gchar **errs;
 	GSList *errlist=NULL, *tmp;
 	int i, n;
-
-	xmlNodePtr root, node;
+	xmlNodePtr root;
 
 	if(!reply)
 		return NULL;
 
 	root=xmlDocGetRootElement(reply);
-	if(xmlStrcmp(root->name, BAD_CAST "Envelope")==0) {
-		node=get_subnode(root, SOAP_ENV_NS, BAD_CAST "Body");
-		if(node) {
-			xmlNodePtr sub, fault;
-			for(sub=node->xmlChildrenNode; sub;
-			    sub=sub->next) {
-				if(sub->type != XML_ELEMENT_NODE)
-					continue;
-				if(xmlStrcmp(sub->name, BAD_CAST "env:Fault")!=0)
-					continue;
-
-				/*if (sub->ns == NULL)
-				  continue;
-
-				  if(strcmp(sub->ns->href,
-				  SOAP_ENV_NS)!=0)
-				  continue;*/
-
-				fault=get_subnode(sub, NULL,
-						  BAD_CAST "faultstring");
-				if(fault) {
-					xmlChar *txt;
-					txt=xmlNodeGetContent(fault);
-					if(txt) {
-						errlist=g_slist_append(errlist,
-								       g_strdup((const gchar *) txt));
-
-						xmlFree(txt);
-					}
-				}
-			}
-		}
-	}
+	if(root)
+		collect_faultstrings(root, &errlist);
 
 	n=g_slist_length(errlist);
 	errs=g_malloc(sizeof(gchar *)*(n+1));
@@ -442,6 +443,36 @@ gchar **extract_soap_errors(xmlDocPtr reply)
 	g_slist_free(errlist);
 
 	return errs;
+}
+
+gchar *soap_result_text(xmlDocPtr reply)
+{
+	xmlNodePtr root, body, node, child;
+
+	if (!reply)
+		return NULL;
+
+	root = xmlDocGetRootElement(reply);
+	if (!root)
+		return NULL;
+	body = get_subnode(root, SOAP_ENV_NS, BAD_CAST "Body");
+	if (!body)
+		return NULL;
+
+	for (node = body->xmlChildrenNode; node; node = node->next)
+	{
+		if (node->type != XML_ELEMENT_NODE)
+			continue;
+		for (child = node->xmlChildrenNode; child;
+		     child = child->next)
+		{
+			if (child->type == XML_ELEMENT_NODE &&
+			    xmlStrcmp(child->name, BAD_CAST "result") == 0)
+				return (gchar *) xmlNodeGetContent(child);
+		}
+	}
+
+	return NULL;
 }
 
 /****************************************************************
@@ -798,6 +829,122 @@ static xmlNodePtr rpc_SetOption(GList *args)
 	g_free(option_name);
 
 	return NULL;
+}
+
+static xmlNodePtr soap_fault(const char *code, const char *message)
+{
+	xmlNodePtr reply;
+
+	reply = xmlNewNode(NULL, BAD_CAST "env:Fault");
+	xmlNewNs(reply, SOAP_RPC_NS, BAD_CAST "rpc");
+	xmlNewNs(reply, SOAP_ENV_NS, BAD_CAST "env");
+	xmlNewTextChild(reply, NULL, BAD_CAST "faultcode",
+			(const xmlChar *) code);
+	xmlNewTextChild(reply, NULL, BAD_CAST "faultstring",
+			(const xmlChar *) message);
+	return reply;
+}
+
+static xmlNodePtr rpc_Minibuffer(GList *args)
+{
+	char *text, *id, *type;
+	int submit;
+	FilerWindow *fwin = NULL;
+	xmlNodePtr reply = NULL;
+
+	text = string_value(ARG(0));
+	id = string_value(ARG(1));
+	type = string_value(ARG(2));
+	submit = bool_value(ARG(3));
+
+	if (type && g_ascii_strcasecmp(type, "Shell") != 0)
+	{
+		reply = soap_fault("rpc:InvalidArguments",
+				_("Unknown minibuffer type"));
+		goto out;
+	}
+
+	if (submit == TRUE && !o_rpc_allow_shell_submit.int_value)
+	{
+		reply = soap_fault("rpc:InvalidArguments",
+				_("Shell submission is disabled"));
+		goto out;
+	}
+
+	if (!text && submit != TRUE)
+	{
+		reply = soap_fault("rpc:InvalidArguments",
+				_("Text is required"));
+		goto out;
+	}
+
+	if (id)
+		fwin = filer_get_by_id(id);
+	else
+		fwin = filer_get_active_window();
+
+	if (!fwin)
+	{
+		reply = soap_fault("rpc:InvalidArguments",
+				id ? _("Unknown window ID")
+				   : _("No active filer window"));
+		goto out;
+	}
+
+	if (text)
+	{
+		minibuffer_show(fwin, MINI_SHELL, 0);
+		minibuffer_set_text(fwin, text);
+	}
+
+	if (submit == TRUE && !minibuffer_submit(fwin))
+	{
+		reply = soap_fault("rpc:InvalidArguments",
+				_("Empty shell command"));
+		goto out;
+	}
+
+out:
+	g_free(text);
+	g_free(id);
+	g_free(type);
+	return reply;
+}
+
+static xmlNodePtr rpc_ListWindows(GList *args)
+{
+	xmlNodePtr reply;
+	GList *lines = NULL, *next;
+	GString *result;
+	FilerWindow *active = filer_get_active_window();
+
+	for (next = all_filer_windows; next; next = next->next)
+	{
+		FilerWindow *fwin = (FilerWindow *) next->data;
+		gchar *line = g_strdup_printf("%c\t%s\t%s",
+				fwin == active ? '+': '-',
+				fwin->window_id ? fwin->window_id : "-",
+				fwin->sym_path ? fwin->sym_path : "");
+		lines = g_list_prepend(lines, line);
+	}
+	lines = g_list_sort(lines, (GCompareFunc) g_strcmp0);
+
+	result = g_string_new(NULL);
+	for (next = lines; next; next = next->next)
+	{
+		g_string_append(result, (const gchar *) next->data);
+		g_string_append_c(result, '\n');
+		g_free(next->data);
+	}
+	g_list_free(lines);
+
+	reply = xmlNewNode(NULL, BAD_CAST "rox:ListWindowsResponse");
+	xmlNewNs(reply, SOAP_RPC_NS, BAD_CAST "soap");
+	xmlNewTextChild(reply, NULL, BAD_CAST "soap:result",
+			(const xmlChar *) result->str);
+	g_string_free(result, TRUE);
+
+	return reply;
 }
 
 /* Args: Path, [Style, Details, Sort, Class, Window] */
@@ -1570,7 +1717,50 @@ reply:
 		data = read_property(event->window, event->atom, &length);
 
 		if (data)
+		{
+			if (!remote_rpc_mode)
+			{
+				xmlDocPtr doc = xmlReadMemory(data, strlen(data),
+						"reply.xml", NULL, 0);
+				gchar **errs = doc ? extract_soap_errors(doc) : NULL;
+
+				if (errs && errs[0])
+				{
+					int i;
+
+					for (i = 0; errs[i]; i++)
+						fprintf(stderr, "%s\n", errs[i]);
+					g_strfreev(errs);
+					if (doc)
+						xmlFreeDoc(doc);
+					g_free(data);
+					exit(EXIT_FAILURE);
+				}
+
+				if (errs)
+					g_strfreev(errs);
+
+				if (remote_list_windows_mode)
+				{
+					gchar *text = soap_result_text(doc);
+
+					if (text)
+					{
+						fputs(text, stdout);
+						g_free(text);
+					}
+					if (doc)
+						xmlFreeDoc(doc);
+					g_free(data);
+					gtk_main_quit();
+					return;
+				}
+
+				if (doc)
+					xmlFreeDoc(doc);
+			}
 			puts(data);
+		}
 	}
 
 	gtk_main_quit();

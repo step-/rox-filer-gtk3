@@ -80,6 +80,7 @@ static void view_select_if_reg(ViewIface *obj, const gchar *pattern);
 static Option o_filer_beep_fail, o_filer_beep_multi;
 static Option o_mini_stdout, o_mini_errout;
 Option o_group_digits_modifier;
+Option o_rpc_allow_shell_submit;
 
 void minibuffer_init(void)
 {
@@ -87,12 +88,13 @@ void minibuffer_init(void)
 	option_add_int(&o_filer_beep_multi, "filer_beep_multi", 1);
 	option_add_int(&o_group_digits_modifier,
 			"group_digits_modifier", FALSE);
+	option_add_int(&o_rpc_allow_shell_submit,
+			"rpc_allow_shell_submit", FALSE);
 
-	//todo: which category?
 	option_add_string(&o_mini_stdout, "mini_stdout",
-			"notify-send -a rox -u normal -t 3000 \"$1\"");
+			"notify-send -u normal -t 3000 \"$1\"");
 	option_add_string(&o_mini_errout, "mini_errout",
-			"notify-send -a rox -u critical -t 9000 \"$1\"");
+			"notify-send -u critical -t 9000 \"$1\"");
 }
 
 /* Creates the minibuffer widgets, setting the appropriate fields
@@ -254,6 +256,19 @@ void minibuffer_show(FilerWindow *filer_window, MiniType mini_type, guint keyval
 	gtk_widget_grab_focus(filer_window->minibuffer);
 
 	filer_autosize(filer_window);
+}
+
+void minibuffer_set_text(FilerWindow *filer_window, const gchar *text)
+{
+	GtkEntry *mini;
+
+	g_return_if_fail(filer_window != NULL);
+	g_return_if_fail(filer_window->minibuffer != NULL);
+
+	mini = GTK_ENTRY(filer_window->minibuffer);
+	gtk_entry_set_text(mini, text ? text : "");
+	gtk_editable_set_position(GTK_EDITABLE(mini), -1);
+	gtk_widget_grab_focus(filer_window->minibuffer);
 }
 
 void minibuffer_hide(FilerWindow *filer_window)
@@ -925,24 +940,21 @@ static gboolean errout_cb(GIOChannel *ch, GIOCondition cond, gpointer udata)
 	return _out_cb(ch, cond, udata, o_mini_errout.value);
 }
 
-/* Either execute the command or make it the default run action */
-static void shell_return_pressed(FilerWindow *filer_window)
+static gboolean shell_execute(FilerWindow *filer_window, const gchar *entry)
 {
 	GPtrArray	*argv;
-	const gchar	*entry;
 	GError		*error = NULL;
 	pid_t		child;
 	DirItem		*item;
 	ViewIter	iter;
 	gint out, errout;
-
-	entry = mini_contents(filer_window);
+	int out_f, errout_f;
 
 	if (!entry)
-		goto out;
+		return FALSE;
 
-	int out_f = strlen(o_mini_stdout.value);
-	int errout_f = strlen(o_mini_errout.value);
+	out_f = strlen(o_mini_stdout.value);
+	errout_f = strlen(o_mini_errout.value);
 
 	add_to_history(entry);
 
@@ -971,28 +983,50 @@ static void shell_return_pressed(FilerWindow *filer_window)
 			&error))
 	{
 		delayed_error("%s", error ? error->message : "(null)");
-		g_error_free(error);
+		if (error)
+			g_error_free(error);
+		g_ptr_array_free(argv, TRUE);
+		return FALSE;
 	}
-	else
-	{
-		on_child_death(child, (CallbackFn) shell_done, filer_window);
 
-		if (out_f)
-		{
-			GIOChannel *outch = g_io_channel_unix_new(out);
-			g_io_add_watch(outch, G_IO_IN | G_IO_HUP | G_IO_ERR, out_cb, strdup(filer_window->sym_path));
-		}
-		if (errout_f)
-		{
-			GIOChannel *erroutch = g_io_channel_unix_new(errout);
-			g_io_add_watch(erroutch, G_IO_IN | G_IO_HUP | G_IO_ERR, errout_cb, strdup(filer_window->sym_path));
-		}
+	on_child_death(child, (CallbackFn) shell_done, filer_window);
+
+	if (out_f)
+	{
+		GIOChannel *outch = g_io_channel_unix_new(out);
+		g_io_add_watch(outch, G_IO_IN | G_IO_HUP | G_IO_ERR, out_cb, strdup(filer_window->sym_path));
+	}
+	if (errout_f)
+	{
+		GIOChannel *erroutch = g_io_channel_unix_new(errout);
+		g_io_add_watch(erroutch, G_IO_IN | G_IO_HUP | G_IO_ERR, errout_cb, strdup(filer_window->sym_path));
 	}
 
 	g_ptr_array_free(argv, TRUE);
+	return TRUE;
+}
 
-out:
+/* Either execute the command or make it the default run action */
+static void shell_return_pressed(FilerWindow *filer_window)
+{
+	const gchar *entry;
+
+	entry = mini_contents(filer_window);
+	if (entry)
+		shell_execute(filer_window, entry);
+
 	minibuffer_hide(filer_window);
+}
+
+gboolean minibuffer_submit(FilerWindow *filer_window)
+{
+	const gchar *entry;
+	gboolean ok;
+
+	entry = mini_contents(filer_window);
+	ok = entry ? shell_execute(filer_window, entry) : FALSE;
+	minibuffer_hide(filer_window);
+	return ok;
 }
 
 /* Move through the shell history */

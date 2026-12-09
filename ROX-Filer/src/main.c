@@ -155,9 +155,14 @@ int opt_view_type = -1;
        "      --dump-css	print internal CSS to stdout and exit\n"	\
        "      --exit		close all windows of this configuration\n"	\
        "      --exit-force	quit without prompting; quits a blocked --exit\n"	\
+       "      --list-windows	list filer window IDs and paths\n"	\
+       "      --mb-sh-set=TEXT	set the shell command minibuffer\n"	\
+       "      --mb-sh-submit	submit the shell command minibuffer\n"	\
+       "      --mb-sh-run=TEXT	set and submit the shell command minibuffer\n" \
        "      --options		open the Options dialog\n"			\
        "      --property=FILE	print FILE's properties and exit\n" \
        "      --property0=FILE	same, NUL-separated records\n" \
+       "      --window=ID	target a filer window or open a directory with ID\n" \
        "\nReport bugs to %s.\n"		\
        "Home page (including updated versions): http://rox.sourceforge.net/\n")
 
@@ -167,7 +172,10 @@ int opt_view_type = -1;
 enum {
 	OPT_DUMP_CSS = 256, OPT_PROJECT_NAME = 257,
 	OPT_SHOW_OPTIONS = 258, OPT_EXIT = 259, OPT_EXIT_FORCE = 260,
-	OPT_PROPERTY = 261, OPT_PROPERTY0 = 262
+	OPT_PROPERTY = 261, OPT_PROPERTY0 = 262,
+	OPT_MB_SH_SET = 263, OPT_WINDOW = 264,
+	OPT_MB_SH_SUBMIT = 265, OPT_MB_SH_RUN = 266,
+	OPT_LIST_WINDOWS = 267
 };
 
 static struct option long_opts[] =
@@ -195,6 +203,11 @@ static struct option long_opts[] =
 	{"view-type", 1, NULL, 'V'},
 	{"dump-css", 0, NULL, OPT_DUMP_CSS},
 	{"options", 0, NULL, OPT_SHOW_OPTIONS},
+	{"mb-sh-set", 1, NULL, OPT_MB_SH_SET},
+	{"mb-sh-submit", 0, NULL, OPT_MB_SH_SUBMIT},
+	{"mb-sh-run", 1, NULL, OPT_MB_SH_RUN},
+	{"window", 1, NULL, OPT_WINDOW},
+	{"list-windows", 0, NULL, OPT_LIST_WINDOWS},
 	{"exit", 0, NULL, OPT_EXIT},
 	{"exit-force", 0, NULL, OPT_EXIT_FORCE},
 	{"property", 1, NULL, OPT_PROPERTY},
@@ -232,7 +245,10 @@ static void soap_add(xmlNodePtr body,
 			   const gchar *function,
 			   const gchar *arg1_name, const gchar *arg1_value,
 			   const gchar *arg2_name, const gchar *arg2_value);
-static void soap_reply(xmlDocPtr reply, gboolean rpc_mode);
+static void soap_add_minibuffer(xmlNodePtr body, const gchar *text,
+			   const gchar *id, gboolean submit);
+static gboolean soap_reply(xmlDocPtr reply, gboolean rpc_mode,
+		gboolean list_windows_mode);
 static void child_died(int signum);
 static void child_died_callback(void);
 static gboolean wake_up_cb(GIOChannel *source, GIOCondition condition,
@@ -303,7 +319,14 @@ int main(int argc, char **argv)
 	gchar *client_id = NULL, *base;
 	gboolean	show_user = FALSE;
 	gboolean	rpc_mode = FALSE;
+	gboolean	minibuffer_mode = FALSE;
+	gboolean	minibuffer_action_seen = FALSE;
+	gboolean	minibuffer_submit = FALSE;
+	gboolean	list_windows_mode = FALSE;
+	gchar		*minibuffer_text = NULL;
+	gchar		*window_id = NULL;
 	xmlDocPtr	rpc, soap_rpc = NULL, reply;
+	gboolean	reply_ok = TRUE;
 	xmlNodePtr	body;
 	int		fd, ofd0=-1;
 
@@ -429,24 +452,40 @@ int main(int argc, char **argv)
 	 */
 	rpc = soap_new(&body);
 
-	/* --dump-css: print internal CSS and exit.  No GTK needed. */
 	for (i = 1; i < argc; i++)
 	{
-		if (g_strcmp0(argv[i], "--dump-css") == 0)
+		if (strcmp(argv[i], "--mb-sh-set") == 0 ||
+		    g_str_has_prefix(argv[i], "--mb-sh-set=") ||
+		    strcmp(argv[i], "--mb-sh-submit") == 0 ||
+		    strcmp(argv[i], "--mb-sh-run") == 0 ||
+		    g_str_has_prefix(argv[i], "--mb-sh-run="))
 		{
-			/* Name the save location first. */
-			gchar *dir = choices_find_xdg_path_save(NULL,
-						project_name, SITE, FALSE);
-			if (dir)
+			minibuffer_mode = TRUE;
+			break;
+		}
+	}
+
+	/* --dump-css: print internal CSS and exit.  No GTK needed. */
+	if (!minibuffer_mode)
+	{
+		for (i = 1; i < argc; i++)
+		{
+			if (g_strcmp0(argv[i], "--dump-css") == 0)
 			{
-				g_print(_("/* Save this file as"
-					" %s/style.css */\n\n"), dir);
-				g_free(dir);
+				/* Name the save location first. */
+				gchar *dir = choices_find_xdg_path_save(NULL,
+							project_name, SITE, FALSE);
+				if (dir)
+				{
+					g_print(_("/* Save this file as"
+						" %s/style.css */\n\n"), dir);
+					g_free(dir);
+				}
+				GString *css = css_build_internal(TRUE);
+				g_print("%s", css->str);
+				g_string_free(css, TRUE);
+				return EXIT_SUCCESS;
 			}
-			GString *css = css_build_internal(TRUE);
-			g_print("%s", css->str);
-			g_string_free(css, TRUE);
-			return EXIT_SUCCESS;
 		}
 	}
 
@@ -472,6 +511,26 @@ int main(int argc, char **argv)
 
 		if (c == EOF)
 			break;		/* No more options */
+
+		if (c == '?')
+		{
+			printf(_(USAGE));
+			return EXIT_FAILURE;
+		}
+
+#ifdef HAVE_GETOPT_LONG
+		if (minibuffer_mode &&
+		    c != OPT_MB_SH_SET &&
+		    c != OPT_MB_SH_SUBMIT &&
+		    c != OPT_MB_SH_RUN &&
+		    c != OPT_WINDOW &&
+		    c != OPT_PROJECT_NAME)
+		{
+			g_printerr(_("Ignoring option %s because --mb-sh-set is used\n"),
+					argv[optind - 1]);
+			continue;
+		}
+#endif
 
 		switch (c)
 		{
@@ -686,6 +745,49 @@ int main(int argc, char **argv)
 				project_name = opt_project_name;
 				g_setenv("ROX_FILER_CONFIG", project_name, TRUE);
 				break;
+			case OPT_MB_SH_SET:
+				if (minibuffer_action_seen)
+				{
+					fprintf(stderr, _("Conflicting minibuffer options\n"));
+					return EXIT_FAILURE;
+				}
+				minibuffer_action_seen = TRUE;
+				minibuffer_text = g_strdup(optarg);
+				minibuffer_mode = TRUE;
+				break;
+			case OPT_MB_SH_SUBMIT:
+				if (minibuffer_action_seen)
+				{
+					fprintf(stderr, _("Conflicting minibuffer options\n"));
+					return EXIT_FAILURE;
+				}
+				minibuffer_action_seen = TRUE;
+				minibuffer_submit = TRUE;
+				minibuffer_mode = TRUE;
+				break;
+			case OPT_MB_SH_RUN:
+				if (minibuffer_action_seen)
+				{
+					fprintf(stderr, _("Conflicting minibuffer options\n"));
+					return EXIT_FAILURE;
+				}
+				minibuffer_action_seen = TRUE;
+				minibuffer_text = g_strdup(optarg);
+				minibuffer_submit = TRUE;
+				minibuffer_mode = TRUE;
+				break;
+			case OPT_WINDOW:
+				if (window_id)
+				{
+					fprintf(stderr, _("--window specified twice\n"));
+					return EXIT_FAILURE;
+				}
+				window_id = g_strdup(optarg);
+				break;
+			case OPT_LIST_WINDOWS:
+				soap_add(body, "ListWindows", NULL, NULL, NULL, NULL);
+				list_windows_mode = TRUE;
+				break;
 			case OPT_SHOW_OPTIONS:
 				/* [20260914054021] Queued as SOAP so a running
 				 * copy handles it; also counts as an action,
@@ -764,17 +866,70 @@ int main(int argc, char **argv)
 		show_user_message = g_strdup_printf(_("Running as user '%s'"),
 						    user_name(euid));
 
-	/* Add each remaining (non-option) argument to the list of files
-	 * to run.
-	 */
-	i = optind;
-	while (i < argc)
+	/* --mb-sh-set is an exclusive action. Keep --config and --window. */
+	if (minibuffer_mode)
 	{
-		tmp = pathdup(argv[i++]);
+		for (i = optind; i < argc; i++)
+			g_printerr(_("Ignoring argument %s because --mb-sh-set is used\n"),
+					argv[i]);
 
-		soap_add(body, "Run", "Filename", tmp, NULL, NULL);
+		soap_add_minibuffer(body, minibuffer_text, window_id,
+				minibuffer_submit);
+		g_free(minibuffer_text);
+		minibuffer_text = NULL;
+		g_free(window_id);
+		window_id = NULL;
+	}
+	/* --window without --mb-sh-set opens one directory with this ID. */
+	else if (window_id)
+	{
+		if (soap_rpc)
+		{
+			fprintf(stderr, _("--window cannot be used with -R\n"));
+			return EXIT_FAILURE;
+		}
+		if (body->xmlChildrenNode)
+		{
+			fprintf(stderr, _("--window cannot be combined with other actions\n"));
+			return EXIT_FAILURE;
+		}
+		if (argc - optind > 1)
+		{
+			fprintf(stderr, _("--window accepts at most one directory\n"));
+			return EXIT_FAILURE;
+		}
+		if (argc - optind == 1)
+		{
+			tmp = pathdup(argv[optind]);
+			if (!g_file_test(tmp, G_FILE_TEST_IS_DIR))
+			{
+				fprintf(stderr, _("--window requires a directory: %s\n"), tmp);
+				g_free(tmp);
+				return EXIT_FAILURE;
+			}
+		}
+		else
+			tmp = g_get_current_dir();
 
+		soap_add(body, "OpenDir", "Filename", tmp, "ID", window_id);
 		g_free(tmp);
+		g_free(window_id);
+		window_id = NULL;
+	}
+	else
+	{
+		/* Add each remaining (non-option) argument to the list of files
+		 * to run.
+		 */
+		i = optind;
+		while (i < argc)
+		{
+			tmp = pathdup(argv[i++]);
+
+			soap_add(body, "Run", "Filename", tmp, NULL, NULL);
+
+			g_free(tmp);
+		}
 	}
 
 	if (soap_rpc)
@@ -912,7 +1067,8 @@ int main(int argc, char **argv)
 
 	/* Try to send the request to an already-running copy of the filer */
 	gui_support_init();
-	if (remote_init(rpc, new_copy, disable_rpc)) {
+	if (remote_init(rpc, new_copy, disable_rpc, rpc_mode,
+				list_windows_mode)) {
 		xmlFreeDoc(rpc);	/* avoid memleak */
 		return EXIT_SUCCESS;	/* It worked - exit */
 	}
@@ -992,7 +1148,7 @@ int main(int argc, char **argv)
 	/* Finally, execute the request */
 	reply = run_soap(rpc);
 	xmlFreeDoc(rpc);
-	soap_reply(reply, rpc_mode);
+	reply_ok = soap_reply(reply, rpc_mode, list_windows_mode);
 
 	/* Try to find out why we crash with GTK 2.4 */
 	XSetErrorHandler(rox_x_error);
@@ -1008,9 +1164,9 @@ int main(int argc, char **argv)
 	gdk_display_flush(gdk_display_get_default()); /* [20260914054209] */
 
 	if (!new_copy)
-		_exit(EXIT_SUCCESS);
+		_exit(reply_ok ? EXIT_SUCCESS : EXIT_FAILURE);
 
-	return EXIT_SUCCESS;
+	return reply_ok ? EXIT_SUCCESS : EXIT_FAILURE;
 }
 
 /* Register a function to be called when process number 'child' dies. */
@@ -1088,32 +1244,70 @@ static void soap_add(xmlNodePtr body,
 	}
 }
 
-static void soap_reply(xmlDocPtr reply, gboolean rpc_mode)
+static void soap_add_minibuffer(xmlNodePtr body, const gchar *text,
+			   const gchar *id, gboolean submit)
+{
+	xmlNodePtr node;
+	xmlNs *rox;
+
+	rox = xmlSearchNsByHref(body->doc, body, ROX_NS);
+	node = xmlNewChild(body, rox, BAD_CAST "Minibuffer", NULL);
+
+	if (text)
+		xmlNewTextChild(node, rox, BAD_CAST "Text",
+				(const xmlChar *) text);
+	if (id)
+		xmlNewTextChild(node, rox, BAD_CAST "ID",
+				(const xmlChar *) id);
+	if (submit)
+		xmlNewTextChild(node, rox, BAD_CAST "Submit",
+				BAD_CAST "yes");
+}
+
+static gboolean soap_reply(xmlDocPtr reply, gboolean rpc_mode,
+		gboolean list_windows_mode)
 {
 	gboolean print=TRUE;
+	gboolean ok=TRUE;
 
 	if(!reply)
-		return;
+		return TRUE;
 
 	if(!rpc_mode) {
 		gchar **errs=extract_soap_errors(reply);
 
-		if(errs) {
+		if(errs && errs[0]) {
 			int i;
 
 			print=FALSE;
+			ok=FALSE;
 
 			for(i=0; errs[i]; i++)
 				fprintf(stderr, "%s\n", errs[i]);
 
 			g_strfreev(errs);
 		}
+		else if (errs)
+			g_strfreev(errs);
+	}
+
+	if (list_windows_mode && ok)
+	{
+		gchar *text = soap_result_text(reply);
+
+		if (text)
+		{
+			fputs(text, stdout);
+			g_free(text);
+		}
+		print=FALSE;
 	}
 
 	/* Write the result, if any, to stdout */
 	if(print)
 		save_xml_file(reply, "-");
 	xmlFreeDoc(reply);
+	return ok;
 }
 
 /* This is called as a signal handler; simply ensures that

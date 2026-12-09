@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ROX-Filer 2.11\n"
 "Report-Msgid-Bugs-To: <https://github.com/step-/rox-filer-gtk3/issues>\n"
-"POT-Creation-Date: 2026-11-24 13:21+0100\n"
+"POT-Creation-Date: 2026-12-09 09:41+0100\n"
 "PO-Revision-Date: 2011-10-12 01:30+0900\n"
 "Last-Translator: team OKATANA<mkato@par.odn.ne.jp,mosaicist@par.odn.ne.jp> "
 "<>\n"
@@ -23,7 +23,7 @@ msgstr ""
 msgid "<src>"
 msgstr ""
 
-#: abox.c:212 bulk_rename.c:81 filer.c:5065 gtksavebox.c:300 gui_support.c:196
+#: abox.c:212 bulk_rename.c:81 filer.c:5091 gtksavebox.c:300 gui_support.c:196
 #: icon.c:923
 #, fuzzy
 msgid "_Cancel"
@@ -366,11 +366,11 @@ msgstr ""
 msgid "ERROR"
 msgstr "エラー"
 
-#: action.c:825 main.c:1052 main.c:1066
+#: action.c:825 main.c:1208 main.c:1222
 msgid "Yes"
 msgstr "はい"
 
-#: action.c:828 main.c:1054 main.c:1066
+#: action.c:828 main.c:1210 main.c:1222
 msgid "No"
 msgstr "いいえ"
 
@@ -683,7 +683,7 @@ msgstr "マウント/アンマウント"
 msgid "ROX-Filer does not yet support mount points on your system. Sorry."
 msgstr "ROX-Filer はこのマウントポイントをサポートできていません。ごめん!"
 
-#: action.c:2493 menu.c:1005 tips:254
+#: action.c:2493 menu.c:1005 tips:256
 msgid "Delete"
 msgstr "削除"
 
@@ -696,7 +696,7 @@ msgid "Don't confirm deletion of non-writeable items"
 msgstr "書き込み禁止アイテムの削除を確認しません"
 
 #: action.c:2510 action.c:2572 action.c:2638 action.c:2729 action.c:2787
-#: tips:261
+#: tips:263
 msgid "Brief"
 msgstr "簡略"
 
@@ -736,7 +736,7 @@ msgstr "パーミッション"
 msgid "Don't list processed files"
 msgstr "作業中のファイルを表示しません"
 
-#: action.c:2575 action.c:2641 tips:263
+#: action.c:2575 action.c:2641 tips:265
 msgid "Recurse"
 msgstr "再帰"
 
@@ -764,7 +764,7 @@ msgstr "サブディレクトリ以下の内容も変更します"
 msgid "Type:"
 msgstr "種類:"
 
-#: action.c:2696 dnd.c:1201 menu.c:991 tips:248
+#: action.c:2696 dnd.c:1201 menu.c:991 tips:250
 msgid "Copy"
 msgstr "コピー"
 
@@ -773,29 +773,29 @@ msgstr "コピー"
 msgid "Don't confirm over-write."
 msgstr "操作ごとに確認を求めません"
 
-#: action.c:2717 action.c:2775 tips:269
+#: action.c:2717 action.c:2775 tips:271
 msgid "Ignore Older"
 msgstr ""
 
-#: action.c:2718 action.c:2776 tips:270
+#: action.c:2718 action.c:2776 tips:272
 #, fuzzy
 msgid "Silently ignore if source is older than destination."
 msgstr "対象より新しいときだけ上書きします"
 
-#: action.c:2721 action.c:2779 tips:267
+#: action.c:2721 action.c:2779 tips:269
 msgid "Newer"
 msgstr "新しいとき"
 
-#: action.c:2722 action.c:2780 tips:268
+#: action.c:2722 action.c:2780 tips:270
 #, fuzzy
 msgid "Always over-write if source is newer than destination."
 msgstr "対象より新しいときだけ上書きします"
 
-#: action.c:2725 action.c:2783 tips:265
+#: action.c:2725 action.c:2783 tips:267
 msgid "Merge"
 msgstr ""
 
-#: action.c:2726 action.c:2784 tips:266
+#: action.c:2726 action.c:2784 tips:268
 #, fuzzy
 msgid "Always merge directories."
 msgstr "ディレクトリ"
@@ -804,7 +804,7 @@ msgstr "ディレクトリ"
 msgid "Only log directories as they are copied"
 msgstr "ディレクトリをコピーするときのみログを表示します"
 
-#: action.c:2754 dnd.c:1202 tips:250
+#: action.c:2754 dnd.c:1202 tips:252
 msgid "Move"
 msgstr "移動"
 
@@ -812,7 +812,7 @@ msgstr "移動"
 msgid "Don't log each file as it is moved"
 msgstr "各ファイルの移動時にログを表示しません"
 
-#: action.c:2811 tips:252
+#: action.c:2811 tips:254
 msgid "Link"
 msgstr "リンク"
 
@@ -876,7 +876,7 @@ msgstr "タイトル"
 msgid "Path"
 msgstr "パス"
 
-#: bookmarks.c:373 filer.c:5070 gui_support.c:198 usericons.c:359
+#: bookmarks.c:373 filer.c:5096 gui_support.c:198 usericons.c:359
 #, fuzzy
 msgid "_Delete"
 msgstr "削除"
@@ -1394,148 +1394,148 @@ msgstr ""
 "定して下さい。 その後にファイルを再選択するには %s を押してください。\n"
 "10キーで設定するなら NumLock が on であることを確認してください。"
 
-#: filer.c:2994
+#: filer.c:3020
 msgid "A"
 msgstr "A"
 
-#: filer.c:2995 filer.c:3007
+#: filer.c:3021 filer.c:3033
 msgid "!"
 msgstr ""
 
-#: filer.c:2998 find.c:924
+#: filer.c:3024 find.c:924
 msgid "G"
 msgstr "G"
 
-#: filer.c:3003
+#: filer.c:3029
 msgid "S"
 msgstr "S"
 
-#: filer.c:3008
+#: filer.c:3034
 msgid "T"
 msgstr "T"
 
-#: filer.c:3009
+#: filer.c:3035
 msgid "D"
 msgstr ""
 
-#: filer.c:3010
+#: filer.c:3036
 msgid "F"
 msgstr ""
 
-#: filer.c:3020
+#: filer.c:3046
 msgid "ALL, "
 msgstr ""
 
-#: filer.c:3020
+#: filer.c:3046
 msgid "Not ALL, "
 msgstr ""
 
-#: filer.c:3025
+#: filer.c:3051
 #, c-format
 msgid "Glob (%s), "
 msgstr "(%s)に合致,"
 
-#: filer.c:3033
+#: filer.c:3059
 msgid "Scanning, "
 msgstr "走査中, "
 
-#: filer.c:3036
+#: filer.c:3062
 msgid "Thumbs, "
 msgstr "サムネイル, "
 
-#: filer.c:3036
+#: filer.c:3062
 #, fuzzy
 msgid "Not Thumbs, "
 msgstr "サムネイル, "
 
-#: filer.c:3037
+#: filer.c:3063
 msgid "Dirs only, "
 msgstr ""
 
-#: filer.c:3038
+#: filer.c:3064
 msgid "Files only, "
 msgstr ""
 
-#: filer.c:3508
+#: filer.c:3534
 msgid "Symbolic link to "
 msgstr "シンボリックリンク -> "
 
-#: filer.c:3561
+#: filer.c:3587
 msgid "This filename is not valid UTF-8. You should rename it.\n"
 msgstr "不適切な UTF-8 のファイル名です。リネームしてください\n"
 
-#: filer.c:3992 menu.c:4209
+#: filer.c:4018 menu.c:4209
 msgid "Item no longer exists!"
 msgstr "アイテムは存在しません"
 
-#: filer.c:4824
+#: filer.c:4850
 msgid "▼"
 msgstr ""
 
-#: filer.c:4824
+#: filer.c:4850
 msgid "▽"
 msgstr ""
 
-#: filer.c:4835
+#: filer.c:4861
 msgid "▷"
 msgstr ""
 
-#: filer.c:4835
+#: filer.c:4861
 msgid "▶"
 msgstr ""
 
-#: filer.c:5074 icon.c:925 options.c:975
+#: filer.c:5100 icon.c:925 options.c:975
 msgid "_OK"
 msgstr ""
 
-#: filer.c:5083
+#: filer.c:5109
 msgid "Select display properties to save"
 msgstr "保存する表示属性の選択"
 
-#: filer.c:5088
+#: filer.c:5114
 #, fuzzy
 msgid "<b>Save display settings for parent directory/*</b>"
 msgstr "<b>このディレクトリ表示設定の保存</b>"
 
-#: filer.c:5089
+#: filer.c:5115
 msgid "<b>Save display settings for directory</b>"
 msgstr "<b>このディレクトリ表示設定の保存</b>"
 
-#: filer.c:5096
+#: filer.c:5122
 msgid "Select settings to save"
 msgstr "設定を保存する項目"
 
-#: filer.c:5103
+#: filer.c:5129
 msgid "Position"
 msgstr "位置"
 
-#: filer.c:5108
+#: filer.c:5134
 #, fuzzy
 msgid "Window size"
 msgstr "ウィンドウ"
 
-#: filer.c:5113
+#: filer.c:5139
 msgid "Show hidden"
 msgstr "隠しファイルを表示"
 
-#: filer.c:5119
+#: filer.c:5145
 #, fuzzy
 msgid "Display style (Icon size)"
 msgstr "表示スタイル"
 
-#: filer.c:5125
+#: filer.c:5151
 msgid "Sort type and order"
 msgstr "ソート方法と順序"
 
-#: filer.c:5130
+#: filer.c:5156
 msgid "Details"
 msgstr "詳細表示"
 
-#: filer.c:5135 tips:157 tips:158
+#: filer.c:5161 tips:159 tips:160
 msgid "Thumbnails"
 msgstr "サムネイル"
 
-#: filer.c:5141
+#: filer.c:5167
 msgid "Filter"
 msgstr "フィルタ"
 
@@ -2051,7 +2051,7 @@ msgstr ""
 "%s\n"
 "(注意:古いリンクは削除されました。)"
 
-#: infobox.c:620 tips:330
+#: infobox.c:620 tips:332
 msgid "Error:"
 msgstr "エラー:"
 
@@ -2311,9 +2311,14 @@ msgid ""
 "      --dump-css\tprint internal CSS to stdout and exit\n"
 "      --exit\t\tclose all windows of this configuration\n"
 "      --exit-force\tquit without prompting; quits a blocked --exit\n"
+"      --list-windows\tlist filer window IDs and paths\n"
+"      --mb-sh-set=TEXT\tset the shell command minibuffer\n"
+"      --mb-sh-submit\tsubmit the shell command minibuffer\n"
+"      --mb-sh-run=TEXT\tset and submit the shell command minibuffer\n"
 "      --options\t\topen the Options dialog\n"
 "      --property=FILE\tprint FILE's properties and exit\n"
 "      --property0=FILE\tsame, NUL-separated records\n"
+"      --window=ID\ttarget a filer window or open a directory with ID\n"
 "\n"
 "Report bugs to %s.\n"
 "Home page (including updated versions): http://rox.sourceforge.net/\n"
@@ -2345,11 +2350,11 @@ msgstr ""
 "バグ報告は %s まで.\n"
 "Home page (最新バージョンを置いてあります): http://rox.sourceforge.net/\n"
 
-#: main.c:276
+#: main.c:292
 msgid "Trying to continue..."
 msgstr ""
 
-#: main.c:282
+#: main.c:298
 msgid ""
 "We got a BadWindow error from the X server. This might be due to this GTK "
 "bug (during drag-and-drop?):\n"
@@ -2361,14 +2366,19 @@ msgstr ""
 "show_bug.cgi?id=152151\n"
 "再試行してみて下さい..."
 
-#: main.c:442
+#: main.c:480
 #, c-format
 msgid ""
 "/* Save this file as %s/style.css */\n"
 "\n"
 msgstr ""
 
-#: main.c:482
+#: main.c:529
+#, c-format
+msgid "Ignoring option %s because --mb-sh-set is used\n"
+msgstr ""
+
+#: main.c:541
 msgid ""
 "The -o argument is no longer used. You can turn on override redirect from "
 "the Options box instead."
@@ -2376,62 +2386,97 @@ msgstr ""
 " -o オプションは現在使われなくなりました(ウィンドウマネージャによるパネル制"
 "御)。  代わりにオプションボックスから設定可能です。"
 
-#: main.c:711
+#: main.c:751 main.c:761 main.c:771
+#, c-format
+msgid "Conflicting minibuffer options\n"
+msgstr ""
+
+#: main.c:782
+#, c-format
+msgid "--window specified twice\n"
+msgstr ""
+
+#: main.c:813
 #, c-format
 msgid "Invalid --view-type %s (1=Icon,2=List)\n"
 msgstr ""
 
-#: main.c:764
+#: main.c:866
 #, c-format
 msgid "Running as user '%s'"
 msgstr "ユーザ '%s' で実行"
 
-#: main.c:875
+#: main.c:873
+#, c-format
+msgid "Ignoring argument %s because --mb-sh-set is used\n"
+msgstr ""
+
+#: main.c:888
+#, c-format
+msgid "--window cannot be used with -R\n"
+msgstr ""
+
+#: main.c:893
+#, c-format
+msgid "--window cannot be combined with other actions\n"
+msgstr ""
+
+#: main.c:898
+#, c-format
+msgid "--window accepts at most one directory\n"
+msgstr ""
+
+#: main.c:906
+#, fuzzy, c-format
+msgid "--window requires a directory: %s\n"
+msgstr "ディレクトリの情報が得られません: %s"
+
+#: main.c:1030
 msgid ""
 "--view-type 1=Icon,2=List is supported only with a single directory window.\n"
 "Use -d DIR, -s FILE, or a single directory path.\n"
 msgstr ""
 
-#: main.c:1044
+#: main.c:1200
 #, c-format
 msgid "Compiled with GTK version %s\n"
 msgstr "GTKバージョン %s でコンパイル\n"
 
-#: main.c:1045
+#: main.c:1201
 #, c-format
 msgid "Running with GTK version %d.%d.%d\n"
 msgstr "GTKバージョン %d.%d.%d で実行\n"
 
-#: main.c:1049
+#: main.c:1205
 msgid "features set at compile time"
 msgstr "機能はコンパイル時に設定します"
 
-#: main.c:1050
+#: main.c:1206
 msgid "Large File Support"
 msgstr "Large File サポート"
 
-#: main.c:1057
+#: main.c:1213
 msgid "Binary compatibility"
 msgstr "バイナリ互換性"
 
-#: main.c:1059
+#: main.c:1215
 msgid "Yes (can run with older glibc versions)"
 msgstr "はい (より古いバージョンの glibc で実行可能)"
 
-#: main.c:1061
+#: main.c:1217
 msgid "No (apsymbols.h not found)"
 msgstr "いいえ (apsymbols.h がみつかりません)"
 
-#: main.c:1065
+#: main.c:1221
 msgid "Extended attribute support"
 msgstr "拡張属性サポート"
 
-#: main.c:1219
+#: main.c:1413
 #, c-format
 msgid "Unable to read '%s': %s"
 msgstr "'%s'を読み込めませんでした : %s"
 
-#: main.c:1258
+#: main.c:1452
 #, c-format
 msgid ""
 "Left-click to run %s.\n"
@@ -2440,20 +2485,20 @@ msgstr ""
 "左クリックで %s を実行。\n"
 "右クリックでバージョン一覧を表示。"
 
-#: main.c:1303 menu.c:2341 menu.c:2461 menu.c:2467
+#: main.c:1497 menu.c:2341 menu.c:2461 menu.c:2467
 #, c-format
 msgid "Error creating '%s': %s"
 msgstr "作成失敗 '%s': %s"
 
-#: main.c:1335 main.c:1339 toolbar.c:199
+#: main.c:1529 main.c:1533 toolbar.c:199
 msgid "Save"
 msgstr "保存"
 
-#: main.c:1344
+#: main.c:1538
 msgid "Start script"
 msgstr "起動スクリプト"
 
-#: main.c:1372
+#: main.c:1566
 msgid ""
 "Click to save a script to run ROX-Filer.\n"
 "If you are using Zero Install you should use 0alias instead."
@@ -2461,7 +2506,7 @@ msgstr ""
 "クリックして ROX-Filer 起動スクリプトを保存して下さい\n"
 "Zero Install を使用している場合は 0alias で代用してください"
 
-#: main.c:1400
+#: main.c:1594
 msgid ""
 "Re-read style.css from your ROX-Filer\n"
 "configuration folder.\n"
@@ -2575,7 +2620,7 @@ msgstr "日付でソート"
 msgid "Sort by Size"
 msgstr "サイズでソート"
 
-#: menu.c:1081 toolbar.c:571
+#: menu.c:1081 toolbar.c:576
 #, fuzzy
 msgid "Sort by permissions"
 msgstr "パーミッション"
@@ -3137,36 +3182,36 @@ msgstr "リネーム"
 msgid "Set keyboard shortcuts"
 msgstr "キーボードショートカットを設定"
 
-#: minibuffer.c:145
+#: minibuffer.c:147
 msgid "Goto:"
 msgstr "Goto:"
 
-#: minibuffer.c:146
+#: minibuffer.c:148
 msgid "Shell:"
 msgstr "シェル:"
 
-#: minibuffer.c:147
+#: minibuffer.c:149
 msgid "Select If:"
 msgstr "条件選択:"
 
-#: minibuffer.c:148
+#: minibuffer.c:150
 msgid "Select Named:"
 msgstr "名前選択:"
 
-#: minibuffer.c:149
+#: minibuffer.c:151
 #, fuzzy
 msgid "Reg Select (i):"
 msgstr "条件選択:"
 
-#: minibuffer.c:150
+#: minibuffer.c:152
 msgid "Pattern:"
 msgstr "パターン"
 
-#: minibuffer.c:151
+#: minibuffer.c:153
 msgid "Temp Filter (reg-i):"
 msgstr ""
 
-#: minibuffer.c:335
+#: minibuffer.c:350
 msgid ""
 "Enter the name of a file and I'll display it for you. Press Tab to fill in "
 "the longest match. Escape to close the minibuffer."
@@ -3174,14 +3219,14 @@ msgstr ""
 "ファイル/パス名を入力すれば該当するものを表示します。tab キーによる補完が可能"
 "です。ミニバッファの閉じるには 'Escape' キーを押して下さい。"
 
-#: minibuffer.c:341
+#: minibuffer.c:356
 msgid ""
 "Enter a shell command to execute. Click on a file to add it to the buffer."
 msgstr ""
 "シェルコマンドを入力して下さい。ファイル/ディレクトリをあらかじめ選択しておく"
 "か、クリックするとパラメ-タとしてコマンドラインに追加されます。"
 
-#: minibuffer.c:346
+#: minibuffer.c:361
 #, fuzzy
 msgid ""
 "Enter a file name pattern to select all matching files:\n"
@@ -3201,7 +3246,7 @@ msgstr ""
 "[a-z] 'a' から 'z' まで(小文字)のいずれか1文字に一致します\n"
 "*.png '.png'で終わる総てのアイテムに適合します"
 
-#: minibuffer.c:355
+#: minibuffer.c:370
 msgid ""
 "Enter a file name pattern to select all matching files:\n"
 "\n"
@@ -3219,7 +3264,7 @@ msgstr ""
 "[a-z] 'a' から 'z' まで(小文字)のいずれか1文字に一致します\n"
 "*.png '.png'で終わる総てのアイテムに適合します"
 
-#: minibuffer.c:367
+#: minibuffer.c:382
 msgid ""
 "Enter a pattern to match for files to be shown.  An empty filter turns the "
 "filter off."
@@ -3232,7 +3277,7 @@ msgstr ""
 "象になります。\n"
 "(ワイルドカードやメタキャラクタが使用可能。参照 : (j)man 7 glob )"
 
-#: minibuffer.c:373
+#: minibuffer.c:388
 #, fuzzy
 msgid ""
 "Enter a pattern to match for files to be shown and press Enter Key.\n"
@@ -3246,7 +3291,7 @@ msgstr ""
 "象になります。\n"
 "(ワイルドカードやメタキャラクタが使用可能。参照 : (j)man 7 glob )"
 
-#: minibuffer.c:1060
+#: minibuffer.c:1094
 msgid "Invalid Find condition"
 msgstr "無効な検索条件です"
 
@@ -3301,7 +3346,7 @@ msgstr "(環境変数 CHOICESPATHにより保存できません)"
 msgid "Error saving %s: %s"
 msgstr "保存エラー %s: %s"
 
-#: options.c:1836
+#: options.c:1840
 msgid "Missing '='"
 msgstr "'=' がありません"
 
@@ -3548,22 +3593,50 @@ msgstr "サムネイルの管理"
 msgid "rox-thumb-manager not found — install fatdog thumbnailers package"
 msgstr ""
 
-#: remote.c:852
+#: remote.c:865
+#, fuzzy
+msgid "Unknown minibuffer type"
+msgstr "不明な種類:"
+
+#: remote.c:872
+msgid "Shell submission is disabled"
+msgstr ""
+
+#: remote.c:879
+msgid "Text is required"
+msgstr ""
+
+#: remote.c:891
+#, fuzzy
+msgid "Unknown window ID"
+msgstr "不明な端部"
+
+#: remote.c:892
+#, fuzzy
+msgid "No active filer window"
+msgstr "ファイラーウィンドウを閉じる"
+
+#: remote.c:905
+#, fuzzy
+msgid "Empty shell command"
+msgstr "シェルコマンドを入力してください:"
+
+#: remote.c:999
 #, c-format
 msgid "Unknown style '%s'"
 msgstr "不明なスタイル'%s'"
 
-#: remote.c:874
+#: remote.c:1021
 #, c-format
 msgid "Unknown details type '%s'"
 msgstr "不明な詳細の種類'%s'"
 
-#: remote.c:903
+#: remote.c:1050
 #, c-format
 msgid "Unknown sorting type '%s'"
 msgstr "不明な並べ変え方法'%s'"
 
-#: remote.c:1460
+#: remote.c:1607
 #, c-format
 msgid ""
 "ROX-Filer is about to exit.\n"
@@ -3576,16 +3649,16 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: remote.c:1468
+#: remote.c:1615
 #, fuzzy
 msgid "Force close"
 msgstr "強行"
 
-#: remote.c:1469
+#: remote.c:1616
 msgid "Keep running"
 msgstr ""
 
-#: remote.c:1670
+#: remote.c:1860
 #, c-format
 msgid "Attempt to invoke unknown SOAP method '%s'"
 msgstr "不明な SOAP 方式 '%s' を試します。"
@@ -3909,42 +3982,57 @@ msgstr "アイテム無し%s"
 msgid "%u selected (%s)"
 msgstr "%u 個を選択(%s)"
 
-#: toolbar.c:570
+#: toolbar.c:575
 msgid "Sort by name"
 msgstr "名前でソート"
 
-#: toolbar.c:570
+#: toolbar.c:575
 msgid "Sort by type"
 msgstr "種類でソート"
 
-#: toolbar.c:570
+#: toolbar.c:575
 msgid "Sort by date"
 msgstr "日付でソート"
 
-#: toolbar.c:570
+#: toolbar.c:575
 msgid "Sort by size"
 msgstr "サイズでソート"
 
-#: toolbar.c:571
+#: toolbar.c:576
 msgid "Sort by owner"
 msgstr "所有者でソート"
 
-#: toolbar.c:571
+#: toolbar.c:576
 msgid "Sort by group"
 msgstr "グループでソート"
 
-#: toolbar.c:611
+#: toolbar.c:616
 msgid "ascending"
 msgstr "昇順"
 
-#: toolbar.c:611
+#: toolbar.c:616
 msgid "descending"
 msgstr "降順"
 
-#: toolbar.c:1025
+#: toolbar.c:1029
 #, fuzzy
 msgid "_N_Items_"
 msgstr "対象"
+
+#: toolbar.c:1044
+msgid ""
+"File count and selection\n"
+"  Left: Open directory under cursor\n"
+"  Right: Go to parent directory\n"
+"  Middle: Unlink windows and reset view\n"
+"  Left drag: Move window\n"
+"  Right drag: Resize window\n"
+"Scroll on empty toolbar space:\n"
+"  Scroll: Move cursor to next or previous directory and open linked view "
+"window\n"
+"  Ctrl+Scroll: Scroll this view\n"
+"  Shift+Scroll: Scroll linked view"
+msgstr ""
 
 #: type.c:226
 msgid "Sym link"
@@ -4097,12 +4185,12 @@ msgstr ""
 "シンボリックリンク '%s' が作れませんでした :\n"
 "%s"
 
-#: type.c:2050
+#: type.c:2060
 #, fuzzy
 msgid "Reset to defaults"
 msgstr "(デフォルトを使用)"
 
-#: type.c:2138
+#: type.c:2148
 #, fuzzy
 msgid "System Default"
 msgstr "デフォルト"
@@ -4356,7 +4444,7 @@ msgstr ""
 msgid "Largest window size:"
 msgstr "ウィンドウの最大サイズ:"
 
-#: tips:10 tips:13 tips:191 tips:343 ../Templates.ui.h:17
+#: tips:10 tips:13 tips:193 tips:345 ../Templates.ui.h:17
 #, no-c-format
 msgid "%"
 msgstr "%"
@@ -4451,7 +4539,7 @@ msgstr ""
 msgid "Single-click navigation"
 msgstr "シングルクリックで操作する"
 
-#: tips:27 tips:199
+#: tips:27 tips:201
 msgid ""
 "Clicking on an item opens it with this on. Hold down Control to select the "
 "item instead. If off, clicking once selects an item; double click to open "
@@ -4522,7 +4610,7 @@ msgstr "ディレクトリを先に表示(名前で並べ変える場合)"
 msgid "If on, the Sort by Dates are reversed."
 msgstr ""
 
-#: tips:39 tips:366
+#: tips:39 tips:368
 msgid "Tweaks"
 msgstr ""
 
@@ -4647,7 +4735,7 @@ msgstr ""
 msgid "Huge Icons size:"
 msgstr "特大アイコン"
 
-#: tips:67 tips:86 tips:89 tips:94 tips:113 tips:376 tips:379
+#: tips:67 tips:86 tips:89 tips:94 tips:113 tips:378 tips:381
 msgid "pixels"
 msgstr "ピクセル"
 
@@ -4659,15 +4747,15 @@ msgstr ""
 msgid "Default size:"
 msgstr "デフォルトのサイズ:"
 
-#: tips:72 tips:306
+#: tips:72 tips:308
 msgid "Huge Icons"
 msgstr "特大アイコン"
 
-#: tips:73 tips:305
+#: tips:73 tips:307
 msgid "Large Icons"
 msgstr "大きいアイコン"
 
-#: tips:74 tips:304
+#: tips:74 tips:306
 msgid "Small Icons"
 msgstr "小さいアイコン"
 
@@ -4983,26 +5071,36 @@ msgstr ""
 "数のファイルに適合するような場合、警告音を鳴らします。"
 
 #: tips:153
-#, fuzzy
-msgid "Stdout handler"
-msgstr "ダウンロード実行コマンド"
+msgid "Allow RPC shell submission"
+msgstr ""
 
 #: tips:154
 msgid ""
-"This will be run when Mini Shell puts out string to stdout. $1 is the string."
+"Allow the Minibuffer SOAP method, --mb-sh-submit and --mb-sh-run to submit "
+"shell commands. Disabled by default."
 msgstr ""
 
 #: tips:155
 #, fuzzy
+msgid "Stdout handler"
+msgstr "ダウンロード実行コマンド"
+
+#: tips:156
+msgid ""
+"This will be run when Mini Shell puts out string to stdout. $1 is the string."
+msgstr ""
+
+#: tips:157
+#, fuzzy
 msgid "Errout handler"
 msgstr "%s にエラ-: %s"
 
-#: tips:156
+#: tips:158
 msgid ""
 "This will be run when Mini Shell puts out string to errout. $1 is the string."
 msgstr ""
 
-#: tips:159
+#: tips:161
 msgid ""
 "When thumbnails are turned on, each image file in a directory is loaded and "
 "a small thumbnail of it is shown."
@@ -5010,11 +5108,11 @@ msgstr ""
 "サムネイルを有効にすると、ディレクトリ内の画像ファイルが小さなサムネイルで表"
 "示されます。"
 
-#: tips:160
+#: tips:162
 msgid "Show image thumbnails"
 msgstr "画像のサムネイルを表示"
 
-#: tips:161
+#: tips:163
 msgid ""
 "This is the default setting for new windows. Use the Display menu to turn "
 "thumbnails on and off for individual windows."
@@ -5022,34 +5120,34 @@ msgstr ""
 "これが新規ウィンドウ起動時のデフォルト設定になりますが、 表示メニューにより、"
 "各ウィンドウのサムネイル表示を、個別に ON/OFF することも出来ます。"
 
-#: tips:162
+#: tips:164
 #, fuzzy
 msgid "Show image thumbnail for directory."
 msgstr "画像のサムネイルを表示"
 
-#: tips:163
+#: tips:165
 msgid ""
 "When no items in a sub-directory have a thumbnail, this process tries to "
 "create a thumbnail. If you don't like the choice, visit the sub-directory "
 "and middle-click the scan button in the toolbar to choose the first item."
 msgstr ""
 
-#: tips:164
+#: tips:166
 #, fuzzy
 msgid "Thumbnailers"
 msgstr "サムネイル"
 
-#: tips:165
+#: tips:167
 msgid ""
 "Thumbnailers for additional file types can be added to the ROX-Filer system "
 "and user 'MIME-thumb' configuration directories."
 msgstr ""
 
-#: tips:166
+#: tips:168
 msgid "Thumbnails cache"
 msgstr "サムネイルのキャッシュ"
 
-#: tips:167
+#: tips:169
 #, fuzzy
 msgid ""
 "To speed things up, the generated thumbnails are stored in the hidden ~/."
@@ -5060,68 +5158,68 @@ msgstr ""
 "れます。ここをクリックすると保存したサムネイルを削除します。それらは必要に応"
 "じて再生成されるでしょう。"
 
-#: tips:168
+#: tips:170
 msgid "being left over "
 msgstr ""
 
-#: tips:169
+#: tips:171
 msgid "days"
 msgstr ""
 
-#: tips:170
+#: tips:172
 msgid "0 is all."
 msgstr ""
 
-#: tips:171
+#: tips:173
 #, fuzzy
 msgid "Thumb file size:"
 msgstr "サムネイル"
 
-#: tips:172
+#: tips:174
 msgid "Small (64px)"
 msgstr ""
 
-#: tips:173
+#: tips:175
 msgid "Normal (128px)"
 msgstr ""
 
-#: tips:174
+#: tips:176
 msgid "Large (256px)"
 msgstr ""
 
-#: tips:175
+#: tips:177
 msgid "Huge (512px)"
 msgstr ""
 
-#: tips:176
+#: tips:178
 #, fuzzy
 msgid "Use JPEG for thumbnails"
 msgstr "ビデオ・サムネイル"
 
-#: tips:177
+#: tips:179
 msgid ""
 "Small file size and about 4-6 times faster, but without alpha channel "
 "transparency."
 msgstr ""
 
-#: tips:178
+#: tips:180
 msgid "Purge Time for Memory Cache:"
 msgstr ""
 
-#: tips:179
+#: tips:181
 #, fuzzy
 msgid "sec"
 msgstr "Sec"
 
-#: tips:180
+#: tips:182
 msgid "Purge Time for Memory cache. If you have an SSD, 0 is recommended"
 msgstr ""
 
-#: tips:181 tips:241
+#: tips:183 tips:243
 msgid "Pinboard"
 msgstr "ピンボード"
 
-#: tips:182
+#: tips:184
 msgid ""
 "When using a pinboard, you can drag files and applications onto the desktop "
 "background to create shortcuts to them."
@@ -5131,56 +5229,56 @@ msgstr ""
 "ます。ピンボード使用時(rox -h 参照)は、ファイラー画面上のアイテムをデスクトッ"
 "プにドロップして、デスクトップアイコンを作ることが出来ます"
 
-#: tips:183 tips:301
+#: tips:185 tips:303
 msgid "Appearance"
 msgstr "外観"
 
-#: tips:184
+#: tips:186
 msgid "Foreground:"
 msgstr "文字の色:"
 
-#: tips:185
+#: tips:187
 msgid "Text shadow:"
 msgstr "文字の影:"
 
-#: tips:186
+#: tips:188
 msgid "No shadow"
 msgstr "文字の影なし"
 
-#: tips:187
+#: tips:189
 msgid "Thin"
 msgstr "細い"
 
-#: tips:188
+#: tips:190
 msgid "Thick"
 msgstr "太い"
 
-#: tips:189
+#: tips:191
 #, fuzzy
 msgid "Text background:"
 msgstr "背景の色:"
 
-#: tips:190
+#: tips:192
 msgid "Transparency:"
 msgstr ""
 
-#: tips:192
+#: tips:194
 msgid "Background:"
 msgstr "背景の色:"
 
-#: tips:193
+#: tips:195
 msgid "Use custom font:"
 msgstr "カスタムフォントを使う:"
 
-#: tips:194
+#: tips:196
 msgid "The font used for the text displayed under the icons"
 msgstr "アイコンのテキスト(ラベル名)のフォントを指定します。"
 
-#: tips:195
+#: tips:197
 msgid "Fast scaling of images"
 msgstr "画像のサイズ調整を高速にする"
 
-#: tips:196
+#: tips:198
 msgid ""
 "Choose between the fast or slow method of scaling backdrop images.  The slow "
 "method can give better results."
@@ -5188,19 +5286,19 @@ msgstr ""
 "'ON' の場合、背景画像のサイズ調整が高速になります。'OFF' の場合、速度は低下す"
 "るがより高画質です。"
 
-#: tips:197
+#: tips:199
 msgid "Pinboard behaviour"
 msgstr "ピンボードの動作"
 
-#: tips:198
+#: tips:200
 msgid "Single-click to open"
 msgstr "シングルクリックで開く"
 
-#: tips:200
+#: tips:202
 msgid "Keep icons within screen limits"
 msgstr "アイコンを画面内に収める"
 
-#: tips:201
+#: tips:203
 msgid ""
 "If this is set, pinboard icons are always kept completely within screen "
 "limits, including the label."
@@ -5208,39 +5306,39 @@ msgstr ""
 "これを指定すると、デスクトップのアイコンが(テキスト)ラベルも含めて常に画面内"
 "に収まるようになります。"
 
-#: tips:202
+#: tips:204
 msgid "Icon grid step:"
 msgstr "アイコンのグリッド間隔:"
 
-#: tips:203
+#: tips:205
 msgid "Fine"
 msgstr "細かい"
 
-#: tips:204
+#: tips:206
 msgid "Use a 2-pixel grid for positioning icons on the desktop."
 msgstr "デスクトップ上でアイコンを 2 ピクセル単位で移動、配置。"
 
-#: tips:205
+#: tips:207
 msgid "Medium"
 msgstr "中間"
 
-#: tips:206
+#: tips:208
 msgid "Use a 16-pixel grid for positioning icons on the desktop."
 msgstr "デスクトップ上でアイコンを 16 ピクセル単位で移動、配置。"
 
-#: tips:207
+#: tips:209
 msgid "Coarse"
 msgstr "粗い"
 
-#: tips:208
+#: tips:210
 msgid "Use a 32-pixel grid for positioning icons on the desktop."
 msgstr "デスクトップ上でアイコンを 32 ピクセル単位で移動、配置。"
 
-#: tips:209 tips:211
+#: tips:211 tips:213
 msgid "Iconified windows"
 msgstr "最小化ウィンドウのアイコン表示"
 
-#: tips:210
+#: tips:212
 msgid ""
 "Most window managers provide a way to iconify (or 'minimise') windows, and "
 "various programs, including ROX-Filer, can be used to display the iconified "
@@ -5249,11 +5347,11 @@ msgstr ""
 "ピンボードを有効にした時、ROXファイラーを含む様々な起動中のプログラムは、デス"
 "クトップにアイコン化することが出来ます"
 
-#: tips:212
+#: tips:214
 msgid "Show iconified windows"
 msgstr "アイコン化したウィンドウを表示"
 
-#: tips:213
+#: tips:215
 msgid ""
 "If this option is on, the filer will show each iconified window as a small "
 "button on the pinboard. Requires a compatible window manager, and the "
@@ -5263,11 +5361,11 @@ msgstr ""
 "にアイコンとして表示されるようになります。(機能をサポートするウィンドウマネー"
 "ジャ上でピンボードを使用している場合)。 "
 
-#: tips:214
+#: tips:216
 msgid "Show per workspace"
 msgstr "ワークスペース毎に表示"
 
-#: tips:215
+#: tips:217
 msgid ""
 "If this option is on, the filer will only show iconified windows associated "
 "with the current workspace."
@@ -5275,39 +5373,39 @@ msgstr ""
 "このオプションを利用すると、最小化アイコンは、カレントワークスペースのものの"
 "みが表示されるようになります。"
 
-#: tips:216
+#: tips:218
 msgid "Iconify to the"
 msgstr "アイコン化する場所"
 
-#: tips:217
+#: tips:219
 msgid "top-left"
 msgstr "左上"
 
-#: tips:218
+#: tips:220
 msgid "top-right"
 msgstr "右上"
 
-#: tips:219
+#: tips:221
 msgid "bottom-left"
 msgstr "左下"
 
-#: tips:220
+#: tips:222
 msgid "bottom-right"
 msgstr "右下"
 
-#: tips:221
+#: tips:223
 msgid ", going"
 msgstr ", 並びかた"
 
-#: tips:222
+#: tips:224
 msgid "horizontally"
 msgstr "水平に"
 
-#: tips:223
+#: tips:225
 msgid "vertically"
 msgstr "垂直に"
 
-#: tips:224
+#: tips:226
 msgid ""
 "Sometimes the filer doesn't know about your desktop furniture and puts "
 "iconified windows under (for example) the Gnome panel. You can define a top "
@@ -5318,43 +5416,43 @@ msgstr ""
 "ンドウ(のアイコン)を置くような場合も有ります。下の上部余白、下部余白の設定に"
 "よりこれを回避することが出来ます。ROX パネルに関しては常に正常に認識されます"
 
-#: tips:225
+#: tips:227
 msgid "Top margin"
 msgstr "上端余白"
 
-#: tips:226
+#: tips:228
 msgid "Height of no-go area at top of screen."
 msgstr "画面最上部の表示禁止区域の高さ"
 
-#: tips:227
+#: tips:229
 msgid "Bottom margin"
 msgstr "下端余白"
 
-#: tips:228
+#: tips:230
 msgid "Height of no-go area at bottom of screen."
 msgstr "画面最下部の表示禁止区域の高さ"
 
-#: tips:229
+#: tips:231
 msgid "Left margin"
 msgstr "左端余白"
 
-#: tips:230
+#: tips:232
 msgid "Width of no-go area at left of screen."
 msgstr "画面左端部の表示禁止区域の幅"
 
-#: tips:231
+#: tips:233
 msgid "Right margin"
 msgstr "右端余白"
 
-#: tips:232
+#: tips:234
 msgid "Width of no-go area at right of screen."
 msgstr "画面右端部の表示禁止区域の幅"
 
-#: tips:233
+#: tips:235
 msgid "Desktop"
 msgstr "デスクトップ"
 
-#: tips:234
+#: tips:236
 msgid ""
 "When run by a session manager program (such as ROX-Session) the filer can "
 "open up a panel and/or the pinboard.  Here you configure which."
@@ -5363,39 +5461,39 @@ msgstr ""
 "時、ファイラーはパネル、ピンボードのいずれか、又は両方を開くことができます。"
 "下のいずれかを選んで下さい。"
 
-#: tips:235
+#: tips:237
 msgid "Panel only"
 msgstr "パネルのみ"
 
-#: tips:236
+#: tips:238
 msgid "Only a panel is shown."
 msgstr "パネルのみを表示します。"
 
-#: tips:237
+#: tips:239
 msgid "Pinboard only"
 msgstr "ピンボードのみ"
 
-#: tips:238
+#: tips:240
 msgid "Only the pinboard is shown."
 msgstr "ピンボードのみを表示します。"
 
-#: tips:239
+#: tips:241
 msgid "Panel and pinboard"
 msgstr "パネルとピンボード"
 
-#: tips:240
+#: tips:242
 msgid "Both a panel and a pinboard are shown."
 msgstr "パネルとピンボードを共に表示します。"
 
-#: tips:242
+#: tips:244
 msgid "Enter the name of the pinboard to show here."
 msgstr "表示するピンボードの名前を入力して下さい。"
 
-#: tips:243
+#: tips:245
 msgid "Changes here take effect the next time the filer is run."
 msgstr "変更は次回の rox 起動時に有効になります。"
 
-#: tips:244
+#: tips:246
 msgid ""
 "The session manager activates these options by\n"
 "using the -S or --rox-session argument to rox."
@@ -5403,11 +5501,11 @@ msgstr ""
 "rox を -S 又は --rox-session オプションで起動した場合に、\n"
 "セッション・マネージャは これらのオプションを有効にします"
 
-#: tips:245
+#: tips:247
 msgid "Action windows"
 msgstr "確認ダイアログ"
 
-#: tips:246
+#: tips:248
 msgid ""
 "Action windows appear when you start a background\n"
 "operation, such as copying or deleting some files."
@@ -5415,64 +5513,64 @@ msgstr ""
 "確認ダイアログは、バックグラウンド操作(ファイルのコピーや削除など)を始めよう"
 "とした時に表示されます。"
 
-#: tips:247
+#: tips:249
 msgid "Auto-start (Quiet) these actions"
 msgstr "以下を実行するときに確認を求めない:"
 
-#: tips:249
+#: tips:251
 msgid "Copy files without confirming first."
 msgstr "ファイルをコピーするときに確認を求ません"
 
-#: tips:251
+#: tips:253
 msgid "Move files without confirming first."
 msgstr "ファイルを移動/リネームするときに確認を求めません"
 
-#: tips:253
+#: tips:255
 msgid "Create links to files without confirming first."
 msgstr "リンクを張るときに確認を求めません"
 
-#: tips:255
+#: tips:257
 msgid "Delete files without confirming first."
 msgstr "ファイルを削除するときに確認を求めません"
 
-#: tips:256
+#: tips:258
 msgid "Mount"
 msgstr "マウント"
 
-#: tips:257
+#: tips:259
 msgid "Mount and unmount filesystems without confirming first."
 msgstr "マウント/アンマウントするときに確認を求めません"
 
-#: tips:258
+#: tips:260
 msgid "Default settings"
 msgstr "デフォルトの設定"
 
-#: tips:259
+#: tips:261
 #, fuzzy
 msgid "Force Del"
 msgstr "強行"
 
-#: tips:260
+#: tips:262
 msgid "Don't confirm deletion of non-writeable items."
 msgstr "書き込み禁止アイテムを削除するときも確認を求めません"
 
-#: tips:262
+#: tips:264
 msgid "Don't display so much information in the message area."
 msgstr "ログメッセージの表示を簡略化します"
 
-#: tips:264
+#: tips:266
 msgid "Also change contents of subdirectories."
 msgstr "サブディレクトリ以下の内容にも、作動を適用します"
 
-#: tips:271
+#: tips:273
 msgid "Mount commands"
 msgstr "マウント コマンド"
 
-#: tips:272
+#: tips:274
 msgid "Mount command"
 msgstr "マウント コマンド"
 
-#: tips:273
+#: tips:275
 msgid "The command used to mount a filesystem. If unsure, use \"mount\"."
 msgstr ""
 "ファイルシステムのマウントを行うコマンドです。\n"
@@ -5481,11 +5579,11 @@ msgstr ""
 "よく分からない場合は \"mount\" コマンドを利用\n"
 "してください。"
 
-#: tips:274
+#: tips:276
 msgid "Unmount command"
 msgstr "アンマウント コマンド"
 
-#: tips:275
+#: tips:277
 msgid ""
 "The command used to unmount a filesystem. If unsure, use \"umount\" (yes, "
 "without the first \"n\")."
@@ -5496,41 +5594,41 @@ msgstr ""
 "よく分からない場合は \"umount\" コマンドを利用して\n"
 "ください。(u \"n\" mount ではないですよ)。"
 
-#: tips:276
+#: tips:278
 msgid "Eject command"
 msgstr "イジェクト コマンド"
 
-#: tips:277
+#: tips:279
 msgid "The command used to eject removable media. If unsure, use \"eject\"."
 msgstr ""
 "リムーバブルメディアのイジェクトを行うコマンドです。よく分からない場合は "
 "\"eject\" コマンドを利用してください。"
 
-#: tips:278
+#: tips:280
 msgid "Wink"
 msgstr ""
 
-#: tips:279
+#: tips:281
 msgid "Wink last move/copy/linked item"
 msgstr ""
 
-#: tips:280
+#: tips:282
 msgid "Briefly flash the target item."
 msgstr ""
 
-#: tips:281
+#: tips:283
 msgid "Drag and Drop"
 msgstr "ドラッグ＆ドロップ"
 
-#: tips:282
+#: tips:284
 msgid "Dragging to icons"
 msgstr "アイコンへのドラッグ"
 
-#: tips:283
+#: tips:285
 msgid "Allow dragging to icons in filer windows"
 msgstr "ファイラーウィンドウでアイコンへのドラッグ動作を可能にする"
 
-#: tips:284
+#: tips:286
 msgid ""
 "When this is on you can drag a file over a sub-directory or program in a "
 "filer window. The item will highlight when you do this and dropping the file "
@@ -5540,11 +5638,11 @@ msgstr ""
 "のドラッグが可能になります。操作中、アイテムは強調表示され、指定ディレクトリ"
 "に コピー(又は移動かリンク作成)されるか、指定プログラムで開かれます。"
 
-#: tips:285
+#: tips:287
 msgid "Directories spring open"
 msgstr "ディレクトリのスプリングオープン"
 
-#: tips:286
+#: tips:288
 msgid ""
 "This option, which requires the above option to be turned on too, causes the "
 "highlighted directory to 'spring open' after the file is held over it for a "
@@ -5554,15 +5652,15 @@ msgstr ""
 "ファイルをドラッグしてディレクトリの上に保持すると、そのディレクトリが '跳ね"
 "開け' られます。"
 
-#: tips:287
+#: tips:289
 msgid "Spring delay:"
 msgstr "開くまでの時間:"
 
-#: tips:288
+#: tips:290
 msgid "ms"
 msgstr "ms"
 
-#: tips:289
+#: tips:291
 msgid ""
 "This option sets how long, in ms, you must hold a file over a directory "
 "before it will spring open. The above option must be turned on for this to "
@@ -5571,19 +5669,19 @@ msgstr ""
 "ドラッグしたファイルでディレクトリをスプリングオープンする際の保持時間を(ミリ"
 "セコンド単位で)設定します。'スプリングオープン'が'ON'の場合に有効です。"
 
-#: tips:290
+#: tips:292
 msgid "When dragging files with the left mouse button"
 msgstr "マウスの左ボタンでファイルをドラッグしたときの動作"
 
-#: tips:291 tips:295
+#: tips:293 tips:297
 msgid "Show a menu of possible actions"
 msgstr "実行可能なメニューを表示"
 
-#: tips:292
+#: tips:294
 msgid "Copy the files"
 msgstr "ファイルをコピー"
 
-#: tips:293
+#: tips:295
 msgid ""
 "Note that you can still get the menu to appear, by dragging with Alt held "
 "down."
@@ -5591,15 +5689,15 @@ msgstr ""
 "'ON'にした場合には、'Alt'キーを押しながら左ボタンでドラッグすれば、オプション"
 "メニューを表示できます。"
 
-#: tips:294
+#: tips:296
 msgid "When dragging files with the middle mouse button"
 msgstr "マウスの中ボタンでファイルをドラッグしたときの動作"
 
-#: tips:296
+#: tips:298
 msgid "Move the files"
 msgstr "ファイルを移動"
 
-#: tips:297
+#: tips:299
 msgid ""
 "Note that you can still get the menu to appear, by dragging with the left "
 "button and holding down the Alt key."
@@ -5607,11 +5705,11 @@ msgstr ""
 "'ON'にした場合には、'Alt'キーを押しながら左ボタンでドラッグすれば、オプション"
 "メニューを表示できます。"
 
-#: tips:298
+#: tips:300
 msgid "Download handler"
 msgstr "ダウンロード実行コマンド"
 
-#: tips:299
+#: tips:301
 msgid ""
 "When you drag a file from a web browser or other remote source, this program "
 "will be run to download it. $1 is the URI dragged to the filer, and the "
@@ -5624,27 +5722,27 @@ msgstr ""
 "ドされます。\n"
 "例：xterm -e wget $1"
 
-#: tips:300
+#: tips:302
 msgid "Menus"
 msgstr "メニュー"
 
-#: tips:302
+#: tips:304
 msgid "Size of icons in menus:"
 msgstr "メニューのアイコンの大きさ:"
 
-#: tips:303
+#: tips:305
 msgid "No Icons"
 msgstr "アイコンなし"
 
-#: tips:307
+#: tips:309
 msgid "Behaviour"
 msgstr "動作"
 
-#: tips:308
+#: tips:310
 msgid "File menu on right-click"
 msgstr "右クリックでアイテム用メニュー"
 
-#: tips:309
+#: tips:311
 msgid ""
 "Show the File menu instead of the main menu when right-clicking with files "
 "selected (the main menu can be accessed by holding down Control)."
@@ -5652,27 +5750,27 @@ msgstr ""
 "アイテム上で右クリックした時、メインメニューの代わりにアイテム用メニューを開"
 "きます。(Ctrl キーを押す事によりメインメニューも開けます)"
 
-#: tips:310
+#: tips:312
 msgid "Terminal emulator program"
 msgstr "常用ターミナルエミュレータ"
 
-#: tips:311
+#: tips:313
 msgid "The program to launch when you choose `Terminal Here' from the menu."
 msgstr "メニューの`ここでxtermを起動'を選んだときに起動するプログラム"
 
-#: tips:312
+#: tips:314
 msgid "Keyboard shortcuts"
 msgstr "キーボードショートカット"
 
-#: tips:313
+#: tips:315
 msgid "Types"
 msgstr "タイプ"
 
-#: tips:314
+#: tips:316
 msgid "MIME types"
 msgstr "MIME 形式"
 
-#: tips:315
+#: tips:317
 msgid ""
 "The filer uses a set of rules to work out the correct MIME type for each "
 "regular file, and then chooses a suitable icon for that type."
@@ -5680,27 +5778,27 @@ msgstr ""
 "ROX は標準的なルールに従ってファイルの MIME 形式を判別し、適切なアイコンを設"
 "定します。"
 
-#: tips:316
+#: tips:318
 msgid "Edit MIME rules"
 msgstr "MIME ルール編集"
 
-#: tips:317
+#: tips:319
 msgid "Themes"
 msgstr "テーマ"
 
-#: tips:318
+#: tips:320
 msgid "Icon theme"
 msgstr "アイコンテーマ"
 
-#: tips:319
+#: tips:321
 msgid "Only themes that provide icons for MIME types are listed."
 msgstr ""
 
-#: tips:320
+#: tips:322
 msgid "Themes should be placed inside the ~/.icons directory."
 msgstr "テーマは ~/.icons ディレクトリに置いて下さい"
 
-#: tips:321
+#: tips:323
 msgid ""
 "Use the 'Set Icon...' dialog box to set the icon for each MIME type. Note "
 "that icons set this way override those from the selected theme."
@@ -5708,130 +5806,130 @@ msgstr ""
 "MIME 型式ごとにアイコンを設定するのは 'アイコンを設定...' ダイアログを使用し"
 "ます。標準に設定されるアイコンより優先されます。"
 
-#: tips:322
+#: tips:324
 msgid "Colours"
 msgstr "色"
 
-#: tips:323
+#: tips:325
 msgid "File type colours"
 msgstr "ファイルの色分け"
 
-#: tips:324
+#: tips:326
 msgid "Colour files based on their types"
 msgstr "タイプごとにファイルを色分けする"
 
-#: tips:325
+#: tips:327
 msgid "Filenames (and details) are coloured according to the file's type."
 msgstr "ファイル名(及び詳細情報)はアイテムの種別に従って色分け表示されます。"
 
-#: tips:326
+#: tips:328
 msgid "Directory:"
 msgstr "ディレクトリ:"
 
-#: tips:327
+#: tips:329
 msgid "Regular file:"
 msgstr "通常ファイル:"
 
-#: tips:328
+#: tips:330
 msgid "Pipe:"
 msgstr "パイプ:"
 
-#: tips:329
+#: tips:331
 msgid "Socket:"
 msgstr "ソケット:"
 
-#: tips:331
+#: tips:333
 msgid ""
 "Error, such as a symlink which points to a non-existant file, or a file "
 "which the filer does not have permission to examine."
 msgstr ""
 "エラー、存在しない、あるいは参照許可のないファイルへのシンボリックリンク。"
 
-#: tips:332
+#: tips:334
 msgid "Character device:"
 msgstr "キャラクタデバイス:"
 
-#: tips:333
+#: tips:335
 msgid "Block device:"
 msgstr "ブロックデバイス:"
 
-#: tips:334
+#: tips:336
 msgid "Door:"
 msgstr "Door:"
 
-#: tips:335
+#: tips:337
 msgid ""
 "Door files are a bit like sockets or pipes, and have only been seen on "
 "Solaris."
 msgstr ""
 "Doorファイルは 'ソケットやパイプ類似のもので、Solaris のみで使われます。"
 
-#: tips:336
+#: tips:338
 msgid "Executable file:"
 msgstr "実行可能ファイル:"
 
-#: tips:337
+#: tips:339
 msgid "Application directory:"
 msgstr "アプリケーションディレクトリ:"
 
-#: tips:338
+#: tips:340
 msgid "Unknown type:"
 msgstr "不明な種類:"
 
-#: tips:339
+#: tips:341
 #, fuzzy
 msgid "Background colour"
 msgstr "背景の色:"
 
-#: tips:340
+#: tips:342
 #, fuzzy
 msgid "Use custom background colour:"
 msgstr "カスタムフォントを使う:"
 
-#: tips:341 ../Templates.ui.h:14
+#: tips:343 ../Templates.ui.h:14
 msgid "Transparency"
 msgstr ""
 
-#: tips:342
+#: tips:344
 #, fuzzy
 msgid "Icon View:"
 msgstr "アイコン表示"
 
-#: tips:344
+#: tips:346
 msgid ""
 "This depends on your environment. Basically if your windows have shadows, "
 "then they can also be transparent."
 msgstr ""
 
-#: tips:345
+#: tips:347
 msgid "Stylesheet"
 msgstr ""
 
-#: tips:346
+#: tips:348
 msgid "Reload stylesheet"
 msgstr ""
 
-#: tips:347
+#: tips:349
 msgid "Compatibility"
 msgstr "互換性"
 
-#: tips:348
+#: tips:350
 msgid "Command line program"
 msgstr "コマンドライン・プログラム"
 
-#: tips:349
+#: tips:351
 msgid "Make script"
 msgstr "スクリプト作成"
 
-#: tips:350
+#: tips:352
 msgid "Window manager problems"
 msgstr "ウィンドウマネージャ関連の問題"
 
-#: tips:351
+#: tips:353
 msgid "Override window manager control of the pinboard and panels"
 msgstr "ピンボードとパネルの制御をウィンドウマネージャの支配下に置かない"
 
-#: tips:352
+#: tips:354
 msgid ""
 "Some window managers don't support the new Extended Window Manager Hints "
 "system, and so treat the pinboard and panels like normal windows. Turn this "
@@ -5847,11 +5945,11 @@ msgstr ""
 "※ 'Extended Window Manager Hints' の詳細については、以下を。\n"
 "http://standards.freedesktop.org/wm-spec/wm-spec-latest.html"
 
-#: tips:353
+#: tips:355
 msgid "Pass all backdrop mouse clicks to window manager"
 msgstr "デスクトップの背景でのマウスクリックはウィンドウマネージャに渡す"
 
-#: tips:354
+#: tips:356
 msgid ""
 "Normally, right clicking on the desktop background will open the pinboard "
 "menu and left clicking will clear the selection. Turn this on to forward the "
@@ -5861,11 +5959,11 @@ msgstr ""
 "クリックで消えます。ここを ON にすれば、マウスイベントはウィンドウマネージャ"
 "に渡されます。この場合もアイコン上でのクリックは ROX に渡されます"
 
-#: tips:355
+#: tips:357
 msgid "Blackbox root menus hack"
 msgstr "Blackbox の root メニューの改善"
 
-#: tips:356
+#: tips:358
 msgid ""
 "Blackbox, Fluxbox and similar window managers do not yet work well with the "
 "ROX-Filer pinboard. This option enables some workarounds. These window "
@@ -5877,11 +5975,11 @@ msgstr ""
 "らのウィンドウマネージャの新版ではこのオプションが不要になるよう修正されるで"
 "しょう。"
 
-#: tips:357
+#: tips:359
 msgid "Panel is a 'dock'"
 msgstr "パネルを'dock'として扱う"
 
-#: tips:358
+#: tips:360
 msgid ""
 "Makes sure panels stay against screen edges. Disable this option if the "
 "panel stays above other windows against your wishes. Requires a restart to "
@@ -5891,11 +5989,11 @@ msgstr ""
 "なるような事が有る場合は、このオプションを'OFF'にして下さい。有効にするには再"
 "起動が必要です"
 
-#: tips:359
+#: tips:361
 msgid "Panel stays on top"
 msgstr "パネルを最上層に配置"
 
-#: tips:360
+#: tips:362
 msgid ""
 "Keeps the panel above other windows. Enable this option to make sure the "
 "dock option works correctly in some versions of compiz. May require a "
@@ -5905,11 +6003,11 @@ msgstr ""
 "事で、compiz の幾つかのバージョンにおいても 'パネルを dock として扱う' オプ"
 "ションが正しく機能するように出来ます。有効にするには再起動が必要です"
 
-#: tips:361
+#: tips:363
 msgid "Panel confined to work area"
 msgstr "パネルをワークエリア内に収める"
 
-#: tips:362
+#: tips:364
 msgid ""
 "Keeps the panel confined to the work area specified by the Extended Window "
 "Manager Specification. Applies to new panels."
@@ -5917,15 +6015,15 @@ msgstr ""
 "パネル位置を拡張ウィンドウマネージャ仕様(EWMH)のワークエリア内に制限します。"
 "新規パネルから適用されます"
 
-#: tips:363
+#: tips:365
 msgid "Drag and drop"
 msgstr "ドラッグ＆ドロップ"
 
-#: tips:364
+#: tips:366
 msgid "Don't use hostnames"
 msgstr "ホスト名を使わない"
 
-#: tips:365
+#: tips:367
 msgid ""
 "Some older applications don't support XDND fully and may need to have this "
 "option turned on. Use this if dragging files to an application shows a + "
@@ -5936,11 +6034,11 @@ msgstr ""
 "ラッグした際、ポインタが + マークになってもドロップが機能しない場合に使用して"
 "ください"
 
-#: tips:367
+#: tips:369
 msgid "Don't use extended attributes"
 msgstr "拡張属性を使わない"
 
-#: tips:368
+#: tips:370
 msgid ""
 "This disables the use of extended attributes available in newer operating "
 "systems and file systems.  With this option set the 'Set Type' menu entry is "
@@ -5952,53 +6050,53 @@ msgstr ""
 "になり、MIME型の決定はファイル名のみによりなされ、プロパティダイアログには拡"
 "張属性はレポートされません"
 
-#: tips:369
+#: tips:371
 #, fuzzy
 msgid "Fast string width"
 msgstr "ウィンドウの最大サイズ:"
 
-#: tips:370
+#: tips:372
 msgid "Enable this to compute label sizes faster in small-icon mode."
 msgstr ""
 
-#: tips:371
+#: tips:373
 msgid "Purge Dir Cache"
 msgstr ""
 
-#: tips:372
+#: tips:374
 msgid "Don't check this if you haven't problems with RAM."
 msgstr ""
 
-#: tips:373
+#: tips:375
 msgid "Take control of window move on auto-resize"
 msgstr ""
 
-#: tips:374
+#: tips:376
 msgid ""
 "When this is on, rox rather than the window manager, handles window move. "
 "When this is off, pointer warp on auto-move is disabled."
 msgstr ""
 
-#: tips:375
+#: tips:377
 #, fuzzy
 msgid "Bottom gap:"
 msgstr "下端"
 
-#: tips:377 tips:380
+#: tips:379 tips:382
 msgid ""
 "For the overridden auto-move in the auto-resize and the display settings."
 msgstr ""
 
-#: tips:378
+#: tips:380
 #, fuzzy
 msgid "Right gap:"
 msgstr "右端"
 
-#: tips:381
+#: tips:383
 msgid "Disable pointer warp"
 msgstr ""
 
-#: tips:382
+#: tips:384
 msgid ""
 "Check this if you don't want your mouse pointer to be moved on window shrink/"
 "auto-move."

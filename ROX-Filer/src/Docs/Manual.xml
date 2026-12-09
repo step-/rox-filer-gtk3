@@ -307,8 +307,7 @@
       <step><para>
        Choose <guimenuitem>Window Attributes</guimenuitem> from the pulldown
        menu. In the <guilabel>Attributes</guilabel> frame, choose the
-       features you want the pinboard icons to have; I recommend the
-       following:
+       features you want the pinboard icons to have; these are recommended:
 	<itemizedlist>
 	 <listitem><para>Disable titlebar</para></listitem>
 	 <listitem><para>Disable resizebar</para></listitem>
@@ -323,7 +322,7 @@
       <step><para>
        Choose <guimenuitem>Advanced Options</guimenuitem> from the pulldown
        menu. In the <guilabel>Advanced</guilabel> frame, choose the advanced
-       features you wish; I recommend the following:
+       features you wish; these are recommended:
 
        <itemizedlist>
 	<listitem><para>Do not show in the window list</para></listitem>
@@ -1810,16 +1809,39 @@ generated.
     </para><para>
     Opening the minibuffer with a selection adds <computeroutput>"$@"</computeroutput>
     to the end of the command &mdash; this expands to all the selected files.
+   </para><para>
+    You can set or submit the shell command from another program with the
+    <function>Minibuffer</function> SOAP RPC method (see
+    <xref linkend="soap"/>) or with the command-line options.
+    <option>--mb-sh-set=TEXT</option> sets and shows the command.
+    <option>--mb-sh-submit</option> submits the current command.
+    <option>--mb-sh-run=TEXT</option> sets and submits the command.
+    Submission requires the <guilabel>Allow RPC shell submission</guilabel>
+    option.
+    Without <option>--window=ID</option>, the command targets the active
+    filer window.
+    Use <option>--window=ID</option> to target a specific window.
+    With <option>--window=ID</option> and no <option>--mb-sh-set</option>,
+    the filer opens a directory in that window and assigns the ID.
    </para>
 
    <informalexample><para>Examples:
+
+     <screen>
+rox --config=test --mb-sh-set='chmod +x "$@"'
+rox --config=test --mb-sh-submit
+rox --config=test --mb-sh-run='chmod +x "$@"'
+rox --config=test --window=work --mb-sh-set='chmod +x "$@"'
+rox --config=test --list-windows
+     </screen>
+
+     Use <option>list-windows</option> to discover the active filer window and the IDs that <option>--window</option> accepts.
 
      <orderedlist><title>To untar a <filename>.tgz</filename> archive:</title>
 
       <listitem><para>
         Open the minibuffer by choosing <guimenuitem>Shell Command...</guimenuitem> from
-        the <guimenu>Window</guimenu> menu.
-        I usually bind this to the bang (<keycap>!</keycap>) key.
+        the <guimenu>Window</guimenu> menu (bound to <keycap>!</keycap> by default).
       </para></listitem>
 
       <listitem><para>
@@ -1885,7 +1907,7 @@ generated.
     <orderedlist><title>For example, to select all files larger than 5Mb:</title>
 
      <listitem><para>
-       Open the Select If minibuffer (bound to <keycap>?</keycap> by dafault).
+       Open the Select If minibuffer (bound to <keycap>?</keycap> by default).
      </para></listitem>
 
      <listitem><para>
@@ -3281,6 +3303,33 @@ this option blocks and prompts the user to confirm the exit.
         <listitem><para>quit without prompting; quits a blocked <option>--exit</option>.
        </para></listitem></varlistentry>
 
+       <varlistentry><term><option>--list-windows</option></term>
+        <listitem><para>list filer window IDs and paths. The first field is a
+plus sign for the active filer window otherwise a hyphen. The second field is
+the ID, or a hypen for a window without an ID. The third field is the path.
+       </para></listitem></varlistentry>
+
+       <varlistentry><term><option>--mb-sh-set=TEXT</option></term>
+        <listitem><para>set the shell command minibuffer text and show it.
+Without <option>--window</option>, use the active filer window.
+Other action options and file arguments are ignored except
+<option>--window</option> and <option>--config</option>.
+       </para></listitem></varlistentry>
+
+       <varlistentry><term><option>--mb-sh-submit</option></term>
+        <listitem><para>submit the current shell command minibuffer text.
+Requires the <guilabel>Allow RPC shell submission</guilabel> option.
+Other action options and file arguments are ignored except
+<option>--window</option> and <option>--config</option>.
+       </para></listitem></varlistentry>
+
+       <varlistentry><term><option>--mb-sh-run=TEXT</option></term>
+        <listitem><para>set and submit the shell command minibuffer text.
+Requires the <guilabel>Allow RPC shell submission</guilabel> option.
+Other action options and file arguments are ignored except
+<option>--window</option> and <option>--config</option>.
+       </para></listitem></varlistentry>
+
        <varlistentry><term><option>--options</option></term>
         <listitem><para>open the Options dialog.
        </para></listitem></varlistentry>
@@ -3292,6 +3341,13 @@ this option blocks and prompts the user to confirm the exit.
 
        <varlistentry><term><option>--property0=FILE</option></term>
         <listitem><para>same as the <option>--property</option> but with NUL-separated records.
+       </para></listitem></varlistentry>
+
+       <varlistentry><term><option>--window=ID</option></term>
+        <listitem><para>target the filer window with ID.
+With <option>--mb-sh-set</option>, the window must exist.
+Without <option>--mb-sh-set</option>, open one directory in that window and
+assign the ID.
        </para></listitem></varlistentry>
 
       </variablelist>
@@ -3443,6 +3499,22 @@ EOF</screen>
      Returns the filer's version.
    </para></listitem>
 
+   <listitem><para><function>ShowOptions</function>()
+     Opens the Options dialog.
+   </para></listitem>
+
+   <listitem><para><function>ListWindows</function>()
+     List filer windows. Each line contains a plus sign for the active file
+     window otherwise a hyphen, a tab, the window ID or a hyphen if the window has
+     no ID, a tab, and the window path.
+   </para></listitem>
+
+   <listitem><para><function>Exit</function>([<parameter>Force</parameter>])
+     Close all windows of the configuration. Without arguments it behaves as
+     <option>--exit</option>. If <parameter>Force</parameter> is
+     <userinput>yes</userinput>, it behaves as <option>--exit-force</option>.
+   </para></listitem>
+
    <listitem><para><function>CloseDir</function>(<parameter>Filename</parameter>)
      Close directory <parameter>Filename</parameter> and all its subdirectories.
    </para></listitem>
@@ -3584,7 +3656,7 @@ then this must match the label of the item.  If more than one item matches, only
    </para></listitem>
 
    <listitem><para><function>SetIcon</function>(<parameter>Path</parameter>,
-   <parameter>Icon</parameter>)
+   <parameter>Icon</parameter>, [<parameter>Type</parameter>])
      Set the icon to use for the given path. With no <parameter>Type</parameter>,
      <parameter>Icon</parameter> is a file path. This is equivalent to using the
      <guimenuitem>Set Icon...</guimenuitem> menu item with a dropped icon file.
@@ -3596,6 +3668,18 @@ then this must match the label of the item.  If more than one item matches, only
 
    <listitem><para><function>UnsetIcon</function>(<parameter>Path</parameter>)
      Clear the icon to use for the given path.
+   </para></listitem>
+
+   <listitem><para><function>ReloadCSS</function>()
+     Reload <filename>style.css</filename> without restarting ROX-Filer.
+   </para></listitem>
+
+   <listitem><para><function>Minibuffer</function>([<parameter>Text</parameter>,
+     <parameter>ID</parameter>, <parameter>Type</parameter>, <parameter>Submit</parameter>])
+     Set or submit shell command text. <parameter>ID</parameter> targets a filer
+     window. Without <parameter>ID</parameter>, use the active filer window.
+     <parameter>Type</parameter> is <userinput>Shell</userinput>.
+     <userinput>Submit=yes</userinput> requires the <guilabel>Allow RPC shell submission</guilabel> option.
    </para></listitem>
   </itemizedlist>
 

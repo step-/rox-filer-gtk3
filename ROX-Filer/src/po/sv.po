@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: <https://github.com/step-/rox-filer-gtk3/issues>\n"
-"POT-Creation-Date: 2026-11-24 13:21+0100\n"
+"POT-Creation-Date: 2026-12-09 09:41+0100\n"
 "PO-Revision-Date: 2002-09-15 19:25+0200\n"
 "Last-Translator: Marcys Lundblad <ml@update.uu.se>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -19,7 +19,7 @@ msgstr ""
 msgid "<src>"
 msgstr ""
 
-#: abox.c:212 bulk_rename.c:81 filer.c:5065 gtksavebox.c:300 gui_support.c:196
+#: abox.c:212 bulk_rename.c:81 filer.c:5091 gtksavebox.c:300 gui_support.c:196
 #: icon.c:923
 #, fuzzy
 msgid "_Cancel"
@@ -300,11 +300,11 @@ msgstr ""
 msgid "ERROR"
 msgstr "FEL"
 
-#: action.c:825 main.c:1052 main.c:1066
+#: action.c:825 main.c:1208 main.c:1222
 msgid "Yes"
 msgstr "Ja"
 
-#: action.c:828 main.c:1054 main.c:1066
+#: action.c:828 main.c:1210 main.c:1222
 msgid "No"
 msgstr "Nej"
 
@@ -614,7 +614,7 @@ msgstr "Montera/avmontera"
 msgid "ROX-Filer does not yet support mount points on your system. Sorry."
 msgstr "ROX-Filer stödjer tyvärr ännu inte monteringspunkter på ditt system."
 
-#: action.c:2493 menu.c:1005 tips:254
+#: action.c:2493 menu.c:1005 tips:256
 msgid "Delete"
 msgstr "Radera"
 
@@ -627,7 +627,7 @@ msgid "Don't confirm deletion of non-writeable items"
 msgstr "Fråga inte om lov för att radera skrivskyddade objekt."
 
 #: action.c:2510 action.c:2572 action.c:2638 action.c:2729 action.c:2787
-#: tips:261
+#: tips:263
 msgid "Brief"
 msgstr "Kort"
 
@@ -667,7 +667,7 @@ msgstr "Rättigheter"
 msgid "Don't list processed files"
 msgstr "Lista ej bearbetade filer "
 
-#: action.c:2575 action.c:2641 tips:263
+#: action.c:2575 action.c:2641 tips:265
 msgid "Recurse"
 msgstr "Rekursivt"
 
@@ -698,7 +698,7 @@ msgstr "Innehållet i underkataloger skall också ändras."
 msgid "Type:"
 msgstr "Typ:"
 
-#: action.c:2696 dnd.c:1201 menu.c:991 tips:248
+#: action.c:2696 dnd.c:1201 menu.c:991 tips:250
 msgid "Copy"
 msgstr "Kopiera"
 
@@ -707,30 +707,30 @@ msgstr "Kopiera"
 msgid "Don't confirm over-write."
 msgstr "Bekräfta inte alla kommandon"
 
-#: action.c:2717 action.c:2775 tips:269
+#: action.c:2717 action.c:2775 tips:271
 msgid "Ignore Older"
 msgstr ""
 
-#: action.c:2718 action.c:2776 tips:270
+#: action.c:2718 action.c:2776 tips:272
 #, fuzzy
 msgid "Silently ignore if source is older than destination."
 msgstr "Skriv endast över om källan är nyare än destinationen"
 
-#: action.c:2721 action.c:2779 tips:267
+#: action.c:2721 action.c:2779 tips:269
 #, fuzzy
 msgid "Newer"
 msgstr "Nyare"
 
-#: action.c:2722 action.c:2780 tips:268
+#: action.c:2722 action.c:2780 tips:270
 #, fuzzy
 msgid "Always over-write if source is newer than destination."
 msgstr "Skriv endast över om källan är nyare än destinationen"
 
-#: action.c:2725 action.c:2783 tips:265
+#: action.c:2725 action.c:2783 tips:267
 msgid "Merge"
 msgstr ""
 
-#: action.c:2726 action.c:2784 tips:266
+#: action.c:2726 action.c:2784 tips:268
 #, fuzzy
 msgid "Always merge directories."
 msgstr "katalog"
@@ -740,7 +740,7 @@ msgstr "katalog"
 msgid "Only log directories as they are copied"
 msgstr "Logga endast radering av kataloger"
 
-#: action.c:2754 dnd.c:1202 tips:250
+#: action.c:2754 dnd.c:1202 tips:252
 msgid "Move"
 msgstr "Flytta"
 
@@ -748,7 +748,7 @@ msgstr "Flytta"
 msgid "Don't log each file as it is moved"
 msgstr ""
 
-#: action.c:2811 tips:252
+#: action.c:2811 tips:254
 msgid "Link"
 msgstr "Gör en genväg"
 
@@ -818,7 +818,7 @@ msgstr "Upprepad"
 msgid "Path"
 msgstr "Sti: "
 
-#: bookmarks.c:373 filer.c:5070 gui_support.c:198 usericons.c:359
+#: bookmarks.c:373 filer.c:5096 gui_support.c:198 usericons.c:359
 #, fuzzy
 msgid "_Delete"
 msgstr "Radera"
@@ -1288,152 +1288,152 @@ msgstr ""
 "Grupp %s är inte satt. Välj någon/några filer och tryck Ctrl+%s för att "
 "sätta gruppen. Tryck %s för att åter välja filerne senare."
 
-#: filer.c:2994
+#: filer.c:3020
 msgid "A"
 msgstr ""
 
-#: filer.c:2995 filer.c:3007
+#: filer.c:3021 filer.c:3033
 msgid "!"
 msgstr ""
 
-#: filer.c:2998 find.c:924
+#: filer.c:3024 find.c:924
 msgid "G"
 msgstr ""
 
-#: filer.c:3003
+#: filer.c:3029
 msgid "S"
 msgstr ""
 
-#: filer.c:3008
+#: filer.c:3034
 msgid "T"
 msgstr ""
 
-#: filer.c:3009
+#: filer.c:3035
 msgid "D"
 msgstr ""
 
-#: filer.c:3010
+#: filer.c:3036
 msgid "F"
 msgstr ""
 
-#: filer.c:3020
+#: filer.c:3046
 msgid "ALL, "
 msgstr ""
 
-#: filer.c:3020
+#: filer.c:3046
 msgid "Not ALL, "
 msgstr ""
 
-#: filer.c:3025
+#: filer.c:3051
 #, c-format
 msgid "Glob (%s), "
 msgstr ""
 
-#: filer.c:3033
+#: filer.c:3059
 msgid "Scanning, "
 msgstr "Skannar, "
 
-#: filer.c:3036
+#: filer.c:3062
 msgid "Thumbs, "
 msgstr "Förhandsgranskning, "
 
-#: filer.c:3036
+#: filer.c:3062
 #, fuzzy
 msgid "Not Thumbs, "
 msgstr "Förhandsgranskning, "
 
-#: filer.c:3037
+#: filer.c:3063
 msgid "Dirs only, "
 msgstr ""
 
-#: filer.c:3038
+#: filer.c:3064
 msgid "Files only, "
 msgstr ""
 
-#: filer.c:3508
+#: filer.c:3534
 msgid "Symbolic link to "
 msgstr "Symbolisk genväg till "
 
-#: filer.c:3561
+#: filer.c:3587
 msgid "This filename is not valid UTF-8. You should rename it.\n"
 msgstr "Detta filnamn är inte giltig UTF-8. Du måste ändra dess namn.\n"
 
-#: filer.c:3992 menu.c:4209
+#: filer.c:4018 menu.c:4209
 msgid "Item no longer exists!"
 msgstr "Objektet finns inte längre!"
 
-#: filer.c:4824
+#: filer.c:4850
 msgid "▼"
 msgstr ""
 
-#: filer.c:4824
+#: filer.c:4850
 msgid "▽"
 msgstr ""
 
-#: filer.c:4835
+#: filer.c:4861
 msgid "▷"
 msgstr ""
 
-#: filer.c:4835
+#: filer.c:4861
 msgid "▶"
 msgstr ""
 
-#: filer.c:5074 icon.c:925 options.c:975
+#: filer.c:5100 icon.c:925 options.c:975
 #, fuzzy
 msgid "_OK"
 msgstr "OK"
 
-#: filer.c:5083
+#: filer.c:5109
 msgid "Select display properties to save"
 msgstr ""
 
-#: filer.c:5088
+#: filer.c:5114
 msgid "<b>Save display settings for parent directory/*</b>"
 msgstr ""
 
-#: filer.c:5089
+#: filer.c:5115
 msgid "<b>Save display settings for directory</b>"
 msgstr ""
 
-#: filer.c:5096
+#: filer.c:5122
 #, fuzzy
 msgid "Select settings to save"
 msgstr "Standardinställning:"
 
-#: filer.c:5103
+#: filer.c:5129
 msgid "Position"
 msgstr ""
 
-#: filer.c:5108
+#: filer.c:5134
 #, fuzzy
 msgid "Window size"
 msgstr "Vindues-størrelse grænse"
 
-#: filer.c:5113
+#: filer.c:5139
 #, fuzzy
 msgid "Show hidden"
 msgstr "Visa gömda"
 
-#: filer.c:5119
+#: filer.c:5145
 #, fuzzy
 msgid "Display style (Icon size)"
 msgstr "Visa"
 
-#: filer.c:5125
+#: filer.c:5151
 #, fuzzy
 msgid "Sort type and order"
 msgstr "Sortera efter storlek"
 
-#: filer.c:5130
+#: filer.c:5156
 msgid "Details"
 msgstr "Detaljer"
 
-#: filer.c:5135 tips:157 tips:158
+#: filer.c:5161 tips:159 tips:160
 #, fuzzy
 msgid "Thumbnails"
 msgstr "Visa förhandsgranskningar"
 
-#: filer.c:5141
+#: filer.c:5167
 #, fuzzy
 msgid "Filter"
 msgstr "Fil"
@@ -1947,7 +1947,7 @@ msgid ""
 "(note: old link has been deleted)"
 msgstr "Mislykkedes i at skabe en børne-process"
 
-#: infobox.c:620 tips:330
+#: infobox.c:620 tips:332
 msgid "Error:"
 msgstr "Fel:"
 
@@ -2227,9 +2227,14 @@ msgid ""
 "      --dump-css\tprint internal CSS to stdout and exit\n"
 "      --exit\t\tclose all windows of this configuration\n"
 "      --exit-force\tquit without prompting; quits a blocked --exit\n"
+"      --list-windows\tlist filer window IDs and paths\n"
+"      --mb-sh-set=TEXT\tset the shell command minibuffer\n"
+"      --mb-sh-submit\tsubmit the shell command minibuffer\n"
+"      --mb-sh-run=TEXT\tset and submit the shell command minibuffer\n"
 "      --options\t\topen the Options dialog\n"
 "      --property=FILE\tprint FILE's properties and exit\n"
 "      --property0=FILE\tsame, NUL-separated records\n"
+"      --window=ID\ttarget a filer window or open a directory with ID\n"
 "\n"
 "Report bugs to %s.\n"
 "Home page (including updated versions): http://rox.sourceforge.net/\n"
@@ -2261,11 +2266,11 @@ msgstr ""
 "\n"
 "Rapportera fel till <tal197@users.sourceforge.net>.\n"
 
-#: main.c:276
+#: main.c:292
 msgid "Trying to continue..."
 msgstr ""
 
-#: main.c:282
+#: main.c:298
 msgid ""
 "We got a BadWindow error from the X server. This might be due to this GTK "
 "bug (during drag-and-drop?):\n"
@@ -2273,103 +2278,143 @@ msgid ""
 "Trying to continue..."
 msgstr ""
 
-#: main.c:442
+#: main.c:480
 #, c-format
 msgid ""
 "/* Save this file as %s/style.css */\n"
 "\n"
 msgstr ""
 
-#: main.c:482
+#: main.c:529
+#, c-format
+msgid "Ignoring option %s because --mb-sh-set is used\n"
+msgstr ""
+
+#: main.c:541
 msgid ""
 "The -o argument is no longer used. You can turn on override redirect from "
 "the Options box instead."
 msgstr ""
 
-#: main.c:711
+#: main.c:751 main.c:761 main.c:771
+#, c-format
+msgid "Conflicting minibuffer options\n"
+msgstr ""
+
+#: main.c:782
+#, c-format
+msgid "--window specified twice\n"
+msgstr ""
+
+#: main.c:813
 #, c-format
 msgid "Invalid --view-type %s (1=Icon,2=List)\n"
 msgstr ""
 
-#: main.c:764
+#: main.c:866
 #, c-format
 msgid "Running as user '%s'"
 msgstr "Kör som användare '%s'"
 
-#: main.c:875
+#: main.c:873
+#, c-format
+msgid "Ignoring argument %s because --mb-sh-set is used\n"
+msgstr ""
+
+#: main.c:888
+#, c-format
+msgid "--window cannot be used with -R\n"
+msgstr ""
+
+#: main.c:893
+#, c-format
+msgid "--window cannot be combined with other actions\n"
+msgstr ""
+
+#: main.c:898
+#, c-format
+msgid "--window accepts at most one directory\n"
+msgstr ""
+
+#: main.c:906
+#, fuzzy, c-format
+msgid "--window requires a directory: %s\n"
+msgstr "Kan inte öppna katalogen: %s"
+
+#: main.c:1030
 msgid ""
 "--view-type 1=Icon,2=List is supported only with a single directory window.\n"
 "Use -d DIR, -s FILE, or a single directory path.\n"
 msgstr ""
 
-#: main.c:1044
+#: main.c:1200
 #, c-format
 msgid "Compiled with GTK version %s\n"
 msgstr ""
 
-#: main.c:1045
+#: main.c:1201
 #, c-format
 msgid "Running with GTK version %d.%d.%d\n"
 msgstr ""
 
-#: main.c:1049
+#: main.c:1205
 msgid "features set at compile time"
 msgstr "funktioner satt vid kompilering"
 
-#: main.c:1050
+#: main.c:1206
 msgid "Large File Support"
 msgstr "Stöd för stora filer"
 
-#: main.c:1057
+#: main.c:1213
 msgid "Binary compatibility"
 msgstr ""
 
-#: main.c:1059
+#: main.c:1215
 msgid "Yes (can run with older glibc versions)"
 msgstr ""
 
-#: main.c:1061
+#: main.c:1217
 msgid "No (apsymbols.h not found)"
 msgstr ""
 
-#: main.c:1065
+#: main.c:1221
 #, fuzzy
 msgid "Extended attribute support"
 msgstr "Använd inte maskinnamn"
 
-#: main.c:1219
+#: main.c:1413
 #, fuzzy, c-format
 msgid "Unable to read '%s': %s"
 msgstr "Mislykkedes i at skabe en børne-process"
 
-#: main.c:1258
+#: main.c:1452
 #, c-format
 msgid ""
 "Left-click to run %s.\n"
 "Right-click for a list of versions."
 msgstr ""
 
-#: main.c:1303 menu.c:2341 menu.c:2461 menu.c:2467
+#: main.c:1497 menu.c:2341 menu.c:2461 menu.c:2467
 #, c-format
 msgid "Error creating '%s': %s"
 msgstr "Fel när '%s' skapades: %s"
 
-#: main.c:1335 main.c:1339 toolbar.c:199
+#: main.c:1529 main.c:1533 toolbar.c:199
 #, fuzzy
 msgid "Save"
 msgstr "Spara som:"
 
-#: main.c:1344
+#: main.c:1538
 msgid "Start script"
 msgstr ""
 
-#: main.c:1372
+#: main.c:1566
 msgid ""
 "Click to save a script to run ROX-Filer.\n"
 "If you are using Zero Install you should use 0alias instead."
 msgstr ""
 
-#: main.c:1400
+#: main.c:1594
 msgid ""
 "Re-read style.css from your ROX-Filer\n"
 "configuration folder.\n"
@@ -2488,7 +2533,7 @@ msgstr "Sortera efter datum"
 msgid "Sort by Size"
 msgstr "Sortera efter storlek"
 
-#: menu.c:1081 toolbar.c:571
+#: menu.c:1081 toolbar.c:576
 #, fuzzy
 msgid "Sort by permissions"
 msgstr "Rättigheter"
@@ -3047,37 +3092,37 @@ msgstr "Ändra namn"
 msgid "Set keyboard shortcuts"
 msgstr "Ställ in kortkommandon"
 
-#: minibuffer.c:145
+#: minibuffer.c:147
 msgid "Goto:"
 msgstr "Gå till:"
 
-#: minibuffer.c:146
+#: minibuffer.c:148
 msgid "Shell:"
 msgstr "Shell:"
 
-#: minibuffer.c:147
+#: minibuffer.c:149
 msgid "Select If:"
 msgstr "Välj om:"
 
-#: minibuffer.c:148
+#: minibuffer.c:150
 #, fuzzy
 msgid "Select Named:"
 msgstr "Välj om:"
 
-#: minibuffer.c:149
+#: minibuffer.c:151
 #, fuzzy
 msgid "Reg Select (i):"
 msgstr "Välj om:"
 
-#: minibuffer.c:150
+#: minibuffer.c:152
 msgid "Pattern:"
 msgstr ""
 
-#: minibuffer.c:151
+#: minibuffer.c:153
 msgid "Temp Filter (reg-i):"
 msgstr ""
 
-#: minibuffer.c:335
+#: minibuffer.c:350
 msgid ""
 "Enter the name of a file and I'll display it for you. Press Tab to fill in "
 "the longest match. Escape to close the minibuffer."
@@ -3085,14 +3130,14 @@ msgstr ""
 "Skriv namner på en fil och jag kommer visa den för dig. Tryck på Tab for att "
 "fylla den längsta matchningen. Escapetangenten stänger inmatningsraden."
 
-#: minibuffer.c:341
+#: minibuffer.c:356
 msgid ""
 "Enter a shell command to execute. Click on a file to add it to the buffer."
 msgstr ""
 "Skriv ett shell-kommando som skall köras. Klicka på en fil for att lägga "
 "till den till bufferten."
 
-#: minibuffer.c:346
+#: minibuffer.c:361
 msgid ""
 "Enter a file name pattern to select all matching files:\n"
 "\n"
@@ -3104,7 +3149,7 @@ msgid ""
 "Shift + Enter: switch to Temp Filter."
 msgstr ""
 
-#: minibuffer.c:355
+#: minibuffer.c:370
 msgid ""
 "Enter a file name pattern to select all matching files:\n"
 "\n"
@@ -3115,19 +3160,19 @@ msgid ""
 "*.png means any name ending in '.png'"
 msgstr ""
 
-#: minibuffer.c:367
+#: minibuffer.c:382
 msgid ""
 "Enter a pattern to match for files to be shown.  An empty filter turns the "
 "filter off."
 msgstr ""
 
-#: minibuffer.c:373
+#: minibuffer.c:388
 msgid ""
 "Enter a pattern to match for files to be shown and press Enter Key.\n"
 "It is active until the minibuffer is closed."
 msgstr ""
 
-#: minibuffer.c:1060
+#: minibuffer.c:1094
 msgid "Invalid Find condition"
 msgstr "Ogiltigt sökvillkor"
 
@@ -3183,7 +3228,7 @@ msgstr "Sparande av inställingar är avslaget i CHOICESPATH-variablen"
 msgid "Error saving %s: %s"
 msgstr "Fel vid sparande av %s: %s"
 
-#: options.c:1836
+#: options.c:1840
 msgid "Missing '='"
 msgstr "Saknas '='"
 
@@ -3429,22 +3474,50 @@ msgstr "Visa förhandsgransking av bilder (thumnails)"
 msgid "rox-thumb-manager not found — install fatdog thumbnailers package"
 msgstr ""
 
-#: remote.c:852
+#: remote.c:865
+#, fuzzy
+msgid "Unknown minibuffer type"
+msgstr "Okänd typ:"
+
+#: remote.c:872
+msgid "Shell submission is disabled"
+msgstr ""
+
+#: remote.c:879
+msgid "Text is required"
+msgstr ""
+
+#: remote.c:891
+#, fuzzy
+msgid "Unknown window ID"
+msgstr "Okänd"
+
+#: remote.c:892
+#, fuzzy
+msgid "No active filer window"
+msgstr "Stäng 'filer'-fönstret"
+
+#: remote.c:905
+#, fuzzy
+msgid "Empty shell command"
+msgstr "Skriv in ett shell-kommando:"
+
+#: remote.c:999
 #, fuzzy, c-format
 msgid "Unknown style '%s'"
 msgstr "Okänd typ:"
 
-#: remote.c:874
+#: remote.c:1021
 #, fuzzy, c-format
 msgid "Unknown details type '%s'"
 msgstr "Okänd typ:"
 
-#: remote.c:903
+#: remote.c:1050
 #, fuzzy, c-format
 msgid "Unknown sorting type '%s'"
 msgstr "Okänd typ:"
 
-#: remote.c:1460
+#: remote.c:1607
 #, c-format
 msgid ""
 "ROX-Filer is about to exit.\n"
@@ -3457,16 +3530,16 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: remote.c:1468
+#: remote.c:1615
 #, fuzzy
 msgid "Force close"
 msgstr "Tvinga"
 
-#: remote.c:1469
+#: remote.c:1616
 msgid "Keep running"
 msgstr ""
 
-#: remote.c:1670
+#: remote.c:1860
 #, c-format
 msgid "Attempt to invoke unknown SOAP method '%s'"
 msgstr "Försökte anropa okänd SOAP-metod '%s'"
@@ -3779,47 +3852,62 @@ msgstr "Inga objekt%s"
 msgid "%u selected (%s)"
 msgstr "%u valda (%s)"
 
-#: toolbar.c:570
+#: toolbar.c:575
 #, fuzzy
 msgid "Sort by name"
 msgstr "Sortera efter mann"
 
-#: toolbar.c:570
+#: toolbar.c:575
 #, fuzzy
 msgid "Sort by type"
 msgstr "Sortera efter typ"
 
-#: toolbar.c:570
+#: toolbar.c:575
 #, fuzzy
 msgid "Sort by date"
 msgstr "Sortera efter datum"
 
-#: toolbar.c:570
+#: toolbar.c:575
 #, fuzzy
 msgid "Sort by size"
 msgstr "Sortera efter storlek"
 
-#: toolbar.c:571
+#: toolbar.c:576
 #, fuzzy
 msgid "Sort by owner"
 msgstr "Sortera efter storlek"
 
-#: toolbar.c:571
+#: toolbar.c:576
 #, fuzzy
 msgid "Sort by group"
 msgstr "Sortera efter typ"
 
-#: toolbar.c:611
+#: toolbar.c:616
 #, fuzzy
 msgid "ascending"
 msgstr "Muse-funktioner"
 
-#: toolbar.c:611
+#: toolbar.c:616
 msgid "descending"
 msgstr ""
 
-#: toolbar.c:1025
+#: toolbar.c:1029
 msgid "_N_Items_"
+msgstr ""
+
+#: toolbar.c:1044
+msgid ""
+"File count and selection\n"
+"  Left: Open directory under cursor\n"
+"  Right: Go to parent directory\n"
+"  Middle: Unlink windows and reset view\n"
+"  Left drag: Move window\n"
+"  Right drag: Resize window\n"
+"Scroll on empty toolbar space:\n"
+"  Scroll: Move cursor to next or previous directory and open linked view "
+"window\n"
+"  Ctrl+Scroll: Scroll this view\n"
+"  Shift+Scroll: Scroll linked view"
 msgstr ""
 
 #: type.c:226
@@ -3973,12 +4061,12 @@ msgid ""
 "%s"
 msgstr "Mislykkedes i at skabe en børne-process"
 
-#: type.c:2050
+#: type.c:2060
 #, fuzzy
 msgid "Reset to defaults"
 msgstr "Samma som standardstorleken"
 
-#: type.c:2138
+#: type.c:2148
 #, fuzzy
 msgid "System Default"
 msgstr "Standardinställning:"
@@ -4237,7 +4325,7 @@ msgstr ""
 msgid "Largest window size:"
 msgstr "Sätt fönstertorlek:"
 
-#: tips:10 tips:13 tips:191 tips:343 ../Templates.ui.h:17
+#: tips:10 tips:13 tips:193 tips:345 ../Templates.ui.h:17
 #, no-c-format
 msgid "%"
 msgstr "%"
@@ -4337,7 +4425,7 @@ msgstr ""
 msgid "Single-click navigation"
 msgstr "Enkelklick för att öppna"
 
-#: tips:27 tips:199
+#: tips:27 tips:201
 msgid ""
 "Clicking on an item opens it with this on. Hold down Control to select the "
 "item instead. If off, clicking once selects an item; double click to open "
@@ -4410,7 +4498,7 @@ msgstr "Kataloger kommer alltid först"
 msgid "If on, the Sort by Dates are reversed."
 msgstr ""
 
-#: tips:39 tips:366
+#: tips:39 tips:368
 msgid "Tweaks"
 msgstr ""
 
@@ -4541,7 +4629,7 @@ msgstr ""
 msgid "Huge Icons size:"
 msgstr "Jättestora ikoner"
 
-#: tips:67 tips:86 tips:89 tips:94 tips:113 tips:376 tips:379
+#: tips:67 tips:86 tips:89 tips:94 tips:113 tips:378 tips:381
 msgid "pixels"
 msgstr "pixlar"
 
@@ -4554,15 +4642,15 @@ msgstr ""
 msgid "Default size:"
 msgstr "Standardinställning:"
 
-#: tips:72 tips:306
+#: tips:72 tips:308
 msgid "Huge Icons"
 msgstr "Jättestora ikoner"
 
-#: tips:73 tips:305
+#: tips:73 tips:307
 msgid "Large Icons"
 msgstr "Stora ikoner"
 
-#: tips:74 tips:304
+#: tips:74 tips:306
 msgid "Small Icons"
 msgstr "Små ikoner"
 
@@ -4867,137 +4955,147 @@ msgstr ""
 "las till."
 
 #: tips:153
-msgid "Stdout handler"
+msgid "Allow RPC shell submission"
 msgstr ""
 
 #: tips:154
 msgid ""
-"This will be run when Mini Shell puts out string to stdout. $1 is the string."
+"Allow the Minibuffer SOAP method, --mb-sh-submit and --mb-sh-run to submit "
+"shell commands. Disabled by default."
 msgstr ""
 
 #: tips:155
+msgid "Stdout handler"
+msgstr ""
+
+#: tips:156
+msgid ""
+"This will be run when Mini Shell puts out string to stdout. $1 is the string."
+msgstr ""
+
+#: tips:157
 #, fuzzy
 msgid "Errout handler"
 msgstr "Fel i behandlaren %s: %s"
 
-#: tips:156
+#: tips:158
 msgid ""
 "This will be run when Mini Shell puts out string to errout. $1 is the string."
 msgstr ""
 
-#: tips:159
+#: tips:161
 msgid ""
 "When thumbnails are turned on, each image file in a directory is loaded and "
 "a small thumbnail of it is shown."
 msgstr ""
 
-#: tips:160
+#: tips:162
 msgid "Show image thumbnails"
 msgstr "Visa förhandsgransking av bilder (thumnails)"
 
-#: tips:161
+#: tips:163
 msgid ""
 "This is the default setting for new windows. Use the Display menu to turn "
 "thumbnails on and off for individual windows."
 msgstr ""
 
-#: tips:162
+#: tips:164
 #, fuzzy
 msgid "Show image thumbnail for directory."
 msgstr "Visa förhandsgransking av bilder (thumnails)"
 
-#: tips:163
+#: tips:165
 msgid ""
 "When no items in a sub-directory have a thumbnail, this process tries to "
 "create a thumbnail. If you don't like the choice, visit the sub-directory "
 "and middle-click the scan button in the toolbar to choose the first item."
 msgstr ""
 
-#: tips:164
+#: tips:166
 #, fuzzy
 msgid "Thumbnailers"
 msgstr "Visa förhandsgranskningar"
 
-#: tips:165
+#: tips:167
 msgid ""
 "Thumbnailers for additional file types can be added to the ROX-Filer system "
 "and user 'MIME-thumb' configuration directories."
 msgstr ""
 
-#: tips:166
+#: tips:168
 #, fuzzy
 msgid "Thumbnails cache"
 msgstr "Visa förhandsgranskningar"
 
-#: tips:167
+#: tips:169
 msgid ""
 "To speed things up, the generated thumbnails are stored in the hidden ~/."
 "cache/thumbnails directory. Click here to remove all the cached thumbnails. "
 "They will be created again as needed."
 msgstr ""
 
-#: tips:168
+#: tips:170
 msgid "being left over "
 msgstr ""
 
-#: tips:169
+#: tips:171
 msgid "days"
 msgstr ""
 
-#: tips:170
+#: tips:172
 msgid "0 is all."
 msgstr ""
 
-#: tips:171
+#: tips:173
 #, fuzzy
 msgid "Thumb file size:"
 msgstr "Visa förhandsgranskningar"
 
-#: tips:172
+#: tips:174
 msgid "Small (64px)"
 msgstr ""
 
-#: tips:173
+#: tips:175
 msgid "Normal (128px)"
 msgstr ""
 
-#: tips:174
+#: tips:176
 msgid "Large (256px)"
 msgstr ""
 
-#: tips:175
+#: tips:177
 msgid "Huge (512px)"
 msgstr ""
 
-#: tips:176
+#: tips:178
 #, fuzzy
 msgid "Use JPEG for thumbnails"
 msgstr "Gem thumbnails"
 
-#: tips:177
+#: tips:179
 msgid ""
 "Small file size and about 4-6 times faster, but without alpha channel "
 "transparency."
 msgstr ""
 
-#: tips:178
+#: tips:180
 msgid "Purge Time for Memory Cache:"
 msgstr ""
 
-#: tips:179
+#: tips:181
 #, fuzzy
 msgid "sec"
 msgstr "Sekund"
 
-#: tips:180
+#: tips:182
 msgid "Purge Time for Memory cache. If you have an SSD, 0 is recommended"
 msgstr ""
 
-#: tips:181 tips:241
+#: tips:183 tips:243
 msgid "Pinboard"
 msgstr "Skrivbord"
 
-#: tips:182
+#: tips:184
 msgid ""
 "When using a pinboard, you can drag files and applications onto the desktop "
 "background to create shortcuts to them."
@@ -5005,119 +5103,119 @@ msgstr ""
 "När du använder ett skrivbord kan du dra filer och program till detta\n"
 "för att skapa genvägar till dem."
 
-#: tips:183 tips:301
+#: tips:185 tips:303
 #, fuzzy
 msgid "Appearance"
 msgstr "Utseende på verktygsfältet"
 
-#: tips:184
+#: tips:186
 #, fuzzy
 msgid "Foreground:"
 msgstr "Förgrund:"
 
-#: tips:185
+#: tips:187
 msgid "Text shadow:"
 msgstr ""
 
-#: tips:186
+#: tips:188
 msgid "No shadow"
 msgstr ""
 
-#: tips:187
+#: tips:189
 msgid "Thin"
 msgstr ""
 
-#: tips:188
+#: tips:190
 msgid "Thick"
 msgstr ""
 
-#: tips:189
+#: tips:191
 #, fuzzy
 msgid "Text background:"
 msgstr "Ingen baggrund"
 
-#: tips:190
+#: tips:192
 msgid "Transparency:"
 msgstr ""
 
-#: tips:192
+#: tips:194
 #, fuzzy
 msgid "Background:"
 msgstr "Bakgrund:"
 
-#: tips:193
+#: tips:195
 #, fuzzy
 msgid "Use custom font:"
 msgstr "Fjern specielt ikon"
 
-#: tips:194
+#: tips:196
 #, fuzzy
 msgid "The font used for the text displayed under the icons"
 msgstr "Texten som visas under ikonen är:"
 
-#: tips:195
+#: tips:197
 msgid "Fast scaling of images"
 msgstr ""
 
-#: tips:196
+#: tips:198
 msgid ""
 "Choose between the fast or slow method of scaling backdrop images.  The slow "
 "method can give better results."
 msgstr ""
 
-#: tips:197
+#: tips:199
 #, fuzzy
 msgid "Pinboard behaviour"
 msgstr "Skrivbordsbeteende"
 
-#: tips:198
+#: tips:200
 msgid "Single-click to open"
 msgstr "Enkelklick för att öppna"
 
-#: tips:200
+#: tips:202
 msgid "Keep icons within screen limits"
 msgstr "Håll ikoner inom skärmytan"
 
-#: tips:201
+#: tips:203
 msgid ""
 "If this is set, pinboard icons are always kept completely within screen "
 "limits, including the label."
 msgstr "Om detta är påslaget kommer ikoner alltid att visas inom skärmens yta."
 
-#: tips:202
+#: tips:204
 msgid "Icon grid step:"
 msgstr "Rutnätstäthet för ikoner:"
 
-#: tips:203
+#: tips:205
 msgid "Fine"
 msgstr "Fin"
 
-#: tips:204
+#: tips:206
 msgid "Use a 2-pixel grid for positioning icons on the desktop."
 msgstr "Använd ett 2-pixlarsnät för placering av ikoner på skrivbordet."
 
-#: tips:205
+#: tips:207
 msgid "Medium"
 msgstr "Medium"
 
-#: tips:206
+#: tips:208
 msgid "Use a 16-pixel grid for positioning icons on the desktop."
 msgstr "Använd ett 16-pixlarsnät för placering av ikoner på skrivbordet."
 
-#: tips:207
+#: tips:209
 msgid "Coarse"
 msgstr "Grovt"
 
-#: tips:208
+#: tips:210
 msgid "Use a 32-pixel grid for positioning icons on the desktop."
 msgstr "Använd ett 32-pixlarsnät för placering av ikoner på skrivbordet."
 
-#: tips:209 tips:211
+#: tips:211 tips:213
 #, fuzzy
 msgid "Iconified windows"
 msgstr "Minimerade fönster"
 
-#: tips:210
+#: tips:212
 #, fuzzy
 msgid ""
 "Most window managers provide a way to iconify (or 'minimise') windows, and "
@@ -5131,61 +5229,61 @@ msgstr ""
 "fönster. Om detta är påslaget visas varje minimerat katalogfönster som en\n"
 "liten knapp på skärmen. Kräver en kompatibel fönsterhanterare."
 
-#: tips:212
+#: tips:214
 #, fuzzy
 msgid "Show iconified windows"
 msgstr "Visa minimerade fönster"
 
-#: tips:213
+#: tips:215
 msgid ""
 "If this option is on, the filer will show each iconified window as a small "
 "button on the pinboard. Requires a compatible window manager, and the "
 "pinboard must be in use."
 msgstr ""
 
-#: tips:214
+#: tips:216
 msgid "Show per workspace"
 msgstr ""
 
-#: tips:215
+#: tips:217
 msgid ""
 "If this option is on, the filer will only show iconified windows associated "
 "with the current workspace."
 msgstr ""
 
-#: tips:216
+#: tips:218
 msgid "Iconify to the"
 msgstr "Minimera till"
 
-#: tips:217
+#: tips:219
 msgid "top-left"
 msgstr "övre vänstra hörnet"
 
-#: tips:218
+#: tips:220
 msgid "top-right"
 msgstr "övre högra hörnet"
 
-#: tips:219
+#: tips:221
 msgid "bottom-left"
 msgstr "undre vänstra hörnet"
 
-#: tips:220
+#: tips:222
 msgid "bottom-right"
 msgstr "undre högra hörnet"
 
-#: tips:221
+#: tips:223
 msgid ", going"
 msgstr ", sprid"
 
-#: tips:222
+#: tips:224
 msgid "horizontally"
 msgstr "horisontellt"
 
-#: tips:223
+#: tips:225
 msgid "vertically"
 msgstr "vertikalt"
 
-#: tips:224
+#: tips:226
 msgid ""
 "Sometimes the filer doesn't know about your desktop furniture and puts "
 "iconified windows under (for example) the Gnome panel. You can define a top "
@@ -5193,96 +5291,96 @@ msgid ""
 "about its own panel."
 msgstr ""
 
-#: tips:225
+#: tips:227
 msgid "Top margin"
 msgstr ""
 
-#: tips:226
+#: tips:228
 msgid "Height of no-go area at top of screen."
 msgstr ""
 
-#: tips:227
+#: tips:229
 msgid "Bottom margin"
 msgstr ""
 
-#: tips:228
+#: tips:230
 msgid "Height of no-go area at bottom of screen."
 msgstr ""
 
-#: tips:229
+#: tips:231
 msgid "Left margin"
 msgstr ""
 
-#: tips:230
+#: tips:232
 msgid "Width of no-go area at left of screen."
 msgstr ""
 
-#: tips:231
+#: tips:233
 msgid "Right margin"
 msgstr ""
 
-#: tips:232
+#: tips:234
 msgid "Width of no-go area at right of screen."
 msgstr ""
 
-#: tips:233
+#: tips:235
 msgid "Desktop"
 msgstr ""
 
-#: tips:234
+#: tips:236
 msgid ""
 "When run by a session manager program (such as ROX-Session) the filer can "
 "open up a panel and/or the pinboard.  Here you configure which."
 msgstr ""
 
-#: tips:235
+#: tips:237
 #, fuzzy
 msgid "Panel only"
 msgstr "Endast bilder"
 
-#: tips:236
+#: tips:238
 #, fuzzy
 msgid "Only a panel is shown."
 msgstr "Endast bilder visas."
 
-#: tips:237
+#: tips:239
 #, fuzzy
 msgid "Pinboard only"
 msgstr "Skrivbord"
 
-#: tips:238
+#: tips:240
 #, fuzzy
 msgid "Only the pinboard is shown."
 msgstr "Endast bilder visas."
 
-#: tips:239
+#: tips:241
 #, fuzzy
 msgid "Panel and pinboard"
 msgstr "Skrivbord"
 
-#: tips:240
+#: tips:242
 msgid "Both a panel and a pinboard are shown."
 msgstr ""
 
-#: tips:242
+#: tips:244
 msgid "Enter the name of the pinboard to show here."
 msgstr ""
 
-#: tips:243
+#: tips:245
 msgid "Changes here take effect the next time the filer is run."
 msgstr ""
 
-#: tips:244
+#: tips:246
 msgid ""
 "The session manager activates these options by\n"
 "using the -S or --rox-session argument to rox."
 msgstr ""
 
-#: tips:245
+#: tips:247
 msgid "Action windows"
 msgstr "Handlingsfönster"
 
-#: tips:246
+#: tips:248
 msgid ""
 "Action windows appear when you start a background\n"
 "operation, such as copying or deleting some files."
@@ -5290,117 +5388,117 @@ msgstr ""
 "Händelsefönster kommer upp när du startar en bakgrundshandling, tex.\n"
 "kopiering eller radering av filer. "
 
-#: tips:247
+#: tips:249
 #, fuzzy
 msgid "Auto-start (Quiet) these actions"
 msgstr "Starta dessa händelser automatiskt:"
 
-#: tips:249
+#: tips:251
 msgid "Copy files without confirming first."
 msgstr "Kopiera filer utan att fråga först."
 
-#: tips:251
+#: tips:253
 msgid "Move files without confirming first."
 msgstr "Flytta filer utan att fråga först."
 
-#: tips:253
+#: tips:255
 msgid "Create links to files without confirming first."
 msgstr "Skapa genvägar till filer utan att fråga först."
 
-#: tips:255
+#: tips:257
 msgid "Delete files without confirming first."
 msgstr "Radera filer utan att fråga först."
 
-#: tips:256
+#: tips:258
 msgid "Mount"
 msgstr "Montera"
 
-#: tips:257
+#: tips:259
 msgid "Mount and unmount filesystems without confirming first."
 msgstr "Montera och avmontera filsystem utan att fråga först."
 
-#: tips:258
+#: tips:260
 #, fuzzy
 msgid "Default settings"
 msgstr "Standardinställning:"
 
-#: tips:259
+#: tips:261
 #, fuzzy
 msgid "Force Del"
 msgstr "Tvinga"
 
-#: tips:260
+#: tips:262
 msgid "Don't confirm deletion of non-writeable items."
 msgstr "Fråga inte angående radering av icke-skrivbara objekt."
 
-#: tips:262
+#: tips:264
 msgid "Don't display so much information in the message area."
 msgstr "Visa inte så mycket information i meddelandeområdet."
 
-#: tips:264
+#: tips:266
 msgid "Also change contents of subdirectories."
 msgstr "Ändra även innehållet i underkataloger."
 
-#: tips:271
+#: tips:273
 #, fuzzy
 msgid "Mount commands"
 msgstr "Monteringspunkt"
 
-#: tips:272
+#: tips:274
 #, fuzzy
 msgid "Mount command"
 msgstr "Monteringspunkt"
 
-#: tips:273
+#: tips:275
 msgid "The command used to mount a filesystem. If unsure, use \"mount\"."
 msgstr ""
 
-#: tips:274
+#: tips:276
 #, fuzzy
 msgid "Unmount command"
 msgstr "Avmontera"
 
-#: tips:275
+#: tips:277
 msgid ""
 "The command used to unmount a filesystem. If unsure, use \"umount\" (yes, "
 "without the first \"n\")."
 msgstr ""
 
-#: tips:276
+#: tips:278
 #, fuzzy
 msgid "Eject command"
 msgstr "Kommando:"
 
-#: tips:277
+#: tips:279
 msgid "The command used to eject removable media. If unsure, use \"eject\"."
 msgstr ""
 
-#: tips:278
+#: tips:280
 msgid "Wink"
 msgstr ""
 
-#: tips:279
+#: tips:281
 msgid "Wink last move/copy/linked item"
 msgstr ""
 
-#: tips:280
+#: tips:282
 msgid "Briefly flash the target item."
 msgstr ""
 
-#: tips:281
+#: tips:283
 msgid "Drag and Drop"
 msgstr "Dra och släpp"
 
-#: tips:282
+#: tips:284
 #, fuzzy
 msgid "Dragging to icons"
 msgstr "Gemmer indstillinger"
 
-#: tips:283
+#: tips:285
 msgid "Allow dragging to icons in filer windows"
 msgstr "Tillåt att dra ikoner till 'filer'-fönster"
 
-#: tips:284
+#: tips:286
 msgid ""
 "When this is on you can drag a file over a sub-directory or program in a "
 "filer window. The item will highlight when you do this and dropping the file "
@@ -5410,11 +5508,11 @@ msgstr ""
 "ett fönster. Objektet kommer markeras och att släppa filen flyttar den till\n"
 "katalogen eller öppnar den med programmet."
 
-#: tips:285
+#: tips:287
 msgid "Directories spring open"
 msgstr "Kataloger öppnas automatiskt"
 
-#: tips:286
+#: tips:288
 msgid ""
 "This option, which requires the above option to be turned on too, causes the "
 "highlighted directory to 'spring open' after the file is held over it for a "
@@ -5424,16 +5522,16 @@ msgstr ""
 "markerade\n"
 "katalogen 'poppar upp' efter det att filen hållts över den en kort tid."
 
-#: tips:287
+#: tips:289
 #, fuzzy
 msgid "Spring delay:"
 msgstr "Väntetid för 'poppa upp':"
 
-#: tips:288
+#: tips:290
 msgid "ms"
 msgstr "ms"
 
-#: tips:289
+#: tips:291
 msgid ""
 "This option sets how long, in ms, you must hold a file over a directory "
 "before it will spring open. The above option must be turned on for this to "
@@ -5444,22 +5542,22 @@ msgstr ""
 "över en katalog för att katalogen ska öppnas. Föregående inställning måste\n"
 "vara påslagen för att detta ska ha någon effekt. "
 
-#: tips:290
+#: tips:292
 #, fuzzy
 msgid "When dragging files with the left mouse button"
 msgstr "Dra filer med mittersta musknappen"
 
-#: tips:291 tips:295
+#: tips:293 tips:297
 #, fuzzy
 msgid "Show a menu of possible actions"
 msgstr "... visar en meny med möjliga handlingar"
 
-#: tips:292
+#: tips:294
 #, fuzzy
 msgid "Copy the files"
 msgstr ".... flyttar filerna"
 
-#: tips:293
+#: tips:295
 #, fuzzy
 msgid ""
 "Note that you can still get the menu to appear, by dragging with Alt held "
@@ -5469,17 +5567,17 @@ msgstr ""
 "musknappen\n"
 "och hålla in Alt-tangenten"
 
-#: tips:294
+#: tips:296
 #, fuzzy
 msgid "When dragging files with the middle mouse button"
 msgstr "Dra filer med mittersta musknappen"
 
-#: tips:296
+#: tips:298
 #, fuzzy
 msgid "Move the files"
 msgstr ".... flyttar filerna"
 
-#: tips:297
+#: tips:299
 #, fuzzy
 msgid ""
 "Note that you can still get the menu to appear, by dragging with the left "
@@ -5489,11 +5587,11 @@ msgstr ""
 "musknappen\n"
 "och hålla in Alt-tangenten"
 
-#: tips:298
+#: tips:300
 msgid "Download handler"
 msgstr ""
 
-#: tips:299
+#: tips:301
 msgid ""
 "When you drag a file from a web browser or other remote source, this program "
 "will be run to download it. $1 is the URI dragged to the filer, and the "
@@ -5501,58 +5599,58 @@ msgid ""
 "xterm -e wget $1"
 msgstr ""
 
-#: tips:300
+#: tips:302
 msgid "Menus"
 msgstr "Menyer"
 
-#: tips:302
+#: tips:304
 #, fuzzy
 msgid "Size of icons in menus:"
 msgstr "Storlek på ikoner i menyer:"
 
-#: tips:303
+#: tips:305
 msgid "No Icons"
 msgstr "Inga ikoner"
 
-#: tips:307
+#: tips:309
 #, fuzzy
 msgid "Behaviour"
 msgstr "Fönsterbeteeende"
 
-#: tips:308
+#: tips:310
 msgid "File menu on right-click"
 msgstr ""
 
-#: tips:309
+#: tips:311
 msgid ""
 "Show the File menu instead of the main menu when right-clicking with files "
 "selected (the main menu can be accessed by holding down Control)."
 msgstr ""
 
-#: tips:310
+#: tips:312
 #, fuzzy
 msgid "Terminal emulator program"
 msgstr "Program för 'Terminalemulator här':"
 
-#: tips:311
+#: tips:313
 #, fuzzy
 msgid "The program to launch when you choose `Terminal Here' from the menu."
 msgstr "Programmet som körs när du väljer 'Terminalemulator här' från menyn."
 
-#: tips:312
+#: tips:314
 #, fuzzy
 msgid "Keyboard shortcuts"
 msgstr "Ställ in kortkommandon"
 
-#: tips:313
+#: tips:315
 msgid "Types"
 msgstr "Typer"
 
-#: tips:314
+#: tips:316
 msgid "MIME types"
 msgstr "MIME-typer"
 
-#: tips:315
+#: tips:317
 #, fuzzy
 msgid ""
 "The filer uses a set of rules to work out the correct MIME type for each "
@@ -5563,75 +5661,75 @@ msgstr ""
 "typen. Efter att ha ändrat filer, tryck på knappen 'läs om' nedan eller\n"
 "starta om filhanteraren."
 
-#: tips:316
+#: tips:318
 msgid "Edit MIME rules"
 msgstr ""
 
-#: tips:317
+#: tips:319
 #, fuzzy
 msgid "Themes"
 msgstr "Tider"
 
-#: tips:318
+#: tips:320
 #, fuzzy
 msgid "Icon theme"
 msgstr "Minimera till"
 
-#: tips:319
+#: tips:321
 msgid "Only themes that provide icons for MIME types are listed."
 msgstr ""
 
-#: tips:320
+#: tips:322
 msgid "Themes should be placed inside the ~/.icons directory."
 msgstr ""
 
-#: tips:321
+#: tips:323
 #, fuzzy
 msgid ""
 "Use the 'Set Icon...' dialog box to set the icon for each MIME type. Note "
 "that icons set this way override those from the selected theme."
 msgstr "Använd 'Sätt ikon...'-dialogrutan för att sätta ikonen för varje typ."
 
-#: tips:322
+#: tips:324
 #, fuzzy
 msgid "Colours"
 msgstr "Färger"
 
-#: tips:323
+#: tips:325
 #, fuzzy
 msgid "File type colours"
 msgstr "Färger för filtyper"
 
-#: tips:324
+#: tips:326
 msgid "Colour files based on their types"
 msgstr "Färg för filer baserat på deras typ"
 
-#: tips:325
+#: tips:327
 msgid "Filenames (and details) are coloured according to the file's type."
 msgstr "Filnamn (och detaljer) visas med olika färg beroende på filtyp."
 
-#: tips:326
+#: tips:328
 #, fuzzy
 msgid "Directory:"
 msgstr "Katalog:"
 
-#: tips:327
+#: tips:329
 #, fuzzy
 msgid "Regular file:"
 msgstr "Vanlig fil:"
 
-#: tips:328
+#: tips:330
 #, fuzzy
 msgid "Pipe:"
 msgstr "Rör:"
 
 # Socket:
-#: tips:329
+#: tips:331
 #, fuzzy
 msgid "Socket:"
 msgstr "Socket:"
 
-#: tips:331
+#: tips:333
 msgid ""
 "Error, such as a symlink which points to a non-existant file, or a file "
 "which the filer does not have permission to examine."
@@ -5640,97 +5738,97 @@ msgstr ""
 "eller\n"
 "en fil som filhanteraren inte har tillåtelse att granska."
 
-#: tips:332
+#: tips:334
 #, fuzzy
 msgid "Character device:"
 msgstr "Character device"
 
-#: tips:333
+#: tips:335
 #, fuzzy
 msgid "Block device:"
 msgstr "Block device"
 
-#: tips:334
+#: tips:336
 #, fuzzy
 msgid "Door:"
 msgstr "Dörr:"
 
-#: tips:335
+#: tips:337
 msgid ""
 "Door files are a bit like sockets or pipes, and have only been seen on "
 "Solaris."
 msgstr "Dörrar är likanande socket eller rör och har bara setts på Solaris."
 
-#: tips:336
+#: tips:338
 #, fuzzy
 msgid "Executable file:"
 msgstr "Körbar fil"
 
-#: tips:337
+#: tips:339
 #, fuzzy
 msgid "Application directory:"
 msgstr "Programkatalog"
 
-#: tips:338
+#: tips:340
 #, fuzzy
 msgid "Unknown type:"
 msgstr "Okänd typ:"
 
-#: tips:339
+#: tips:341
 #, fuzzy
 msgid "Background colour"
 msgstr "Bakgrund:"
 
-#: tips:340
+#: tips:342
 #, fuzzy
 msgid "Use custom background colour:"
 msgstr "Bakgrund:"
 
-#: tips:341 ../Templates.ui.h:14
+#: tips:343 ../Templates.ui.h:14
 #, fuzzy
 msgid "Transparency"
 msgstr "Översättning"
 
-#: tips:342
+#: tips:344
 #, fuzzy
 msgid "Icon View:"
 msgstr "Ikonstorlek"
 
-#: tips:344
+#: tips:346
 msgid ""
 "This depends on your environment. Basically if your windows have shadows, "
 "then they can also be transparent."
 msgstr ""
 
-#: tips:345
+#: tips:347
 msgid "Stylesheet"
 msgstr ""
 
-#: tips:346
+#: tips:348
 msgid "Reload stylesheet"
 msgstr ""
 
-#: tips:347
+#: tips:349
 msgid "Compatibility"
 msgstr ""
 
-#: tips:348
+#: tips:350
 msgid "Command line program"
 msgstr ""
 
-#: tips:349
+#: tips:351
 msgid "Make script"
 msgstr ""
 
-#: tips:350
+#: tips:352
 msgid "Window manager problems"
 msgstr ""
 
-#: tips:351
+#: tips:353
 msgid "Override window manager control of the pinboard and panels"
 msgstr ""
 
-#: tips:352
+#: tips:354
 msgid ""
 "Some window managers don't support the new Extended Window Manager Hints "
 "system, and so treat the pinboard and panels like normal windows. Turn this "
@@ -5739,12 +5837,12 @@ msgid ""
 "them appear in window-select lists."
 msgstr ""
 
-#: tips:353
+#: tips:355
 #, fuzzy
 msgid "Pass all backdrop mouse clicks to window manager"
 msgstr "Skicka klick med musknapp 3 till fönsterhanteraren"
 
-#: tips:354
+#: tips:356
 #, fuzzy
 msgid ""
 "Normally, right clicking on the desktop background will open the pinboard "
@@ -5756,11 +5854,11 @@ msgstr ""
 "Slå på dette för att låta din fönsterhanterare ta hand om dessa klick.\n"
 "Klick på ikoner kommer inte att skickas vidare."
 
-#: tips:355
+#: tips:357
 msgid "Blackbox root menus hack"
 msgstr ""
 
-#: tips:356
+#: tips:358
 msgid ""
 "Blackbox, Fluxbox and similar window managers do not yet work well with the "
 "ROX-Filer pinboard. This option enables some workarounds. These window "
@@ -5768,49 +5866,49 @@ msgid ""
 "isn't necessary."
 msgstr ""
 
-#: tips:357
+#: tips:359
 msgid "Panel is a 'dock'"
 msgstr ""
 
-#: tips:358
+#: tips:360
 msgid ""
 "Makes sure panels stay against screen edges. Disable this option if the "
 "panel stays above other windows against your wishes. Requires a restart to "
 "take effect."
 msgstr ""
 
-#: tips:359
+#: tips:361
 #, fuzzy
 msgid "Panel stays on top"
 msgstr "Panelutseende"
 
-#: tips:360
+#: tips:362
 msgid ""
 "Keeps the panel above other windows. Enable this option to make sure the "
 "dock option works correctly in some versions of compiz. May require a "
 "restart to take effect."
 msgstr ""
 
-#: tips:361
+#: tips:363
 msgid "Panel confined to work area"
 msgstr ""
 
-#: tips:362
+#: tips:364
 msgid ""
 "Keeps the panel confined to the work area specified by the Extended Window "
 "Manager Specification. Applies to new panels."
 msgstr ""
 
-#: tips:363
+#: tips:365
 #, fuzzy
 msgid "Drag and drop"
 msgstr "Dra och släpp"
 
-#: tips:364
+#: tips:366
 msgid "Don't use hostnames"
 msgstr "Använd inte maskinnamn"
 
-#: tips:365
+#: tips:367
 msgid ""
 "Some older applications don't support XDND fully and may need to have this "
 "option turned on. Use this if dragging files to an application shows a + "
@@ -5820,12 +5918,12 @@ msgstr ""
 "inställning påslagen. Använd detta om ett +-tecken visas som pekera när du\n"
 "drar filer till ett visst program, men det inte fungerar att släppa."
 
-#: tips:367
+#: tips:369
 #, fuzzy
 msgid "Don't use extended attributes"
 msgstr "Använd inte maskinnamn"
 
-#: tips:368
+#: tips:370
 msgid ""
 "This disables the use of extended attributes available in newer operating "
 "systems and file systems.  With this option set the 'Set Type' menu entry is "
@@ -5833,51 +5931,51 @@ msgid ""
 "the properties window does not report extended attributes."
 msgstr ""
 
-#: tips:369
+#: tips:371
 #, fuzzy
 msgid "Fast string width"
 msgstr "Sätt fönstertorlek:"
 
-#: tips:370
+#: tips:372
 msgid "Enable this to compute label sizes faster in small-icon mode."
 msgstr ""
 
-#: tips:371
+#: tips:373
 msgid "Purge Dir Cache"
 msgstr ""
 
-#: tips:372
+#: tips:374
 msgid "Don't check this if you haven't problems with RAM."
 msgstr ""
 
-#: tips:373
+#: tips:375
 msgid "Take control of window move on auto-resize"
 msgstr ""
 
-#: tips:374
+#: tips:376
 msgid ""
 "When this is on, rox rather than the window manager, handles window move. "
 "When this is off, pointer warp on auto-move is disabled."
 msgstr ""
 
-#: tips:375
+#: tips:377
 msgid "Bottom gap:"
 msgstr ""
 
-#: tips:377 tips:380
+#: tips:379 tips:382
 msgid ""
 "For the overridden auto-move in the auto-resize and the display settings."
 msgstr ""
 
-#: tips:378
+#: tips:380
 msgid "Right gap:"
 msgstr ""
 
-#: tips:381
+#: tips:383
 msgid "Disable pointer warp"
 msgstr ""
 
-#: tips:382
+#: tips:384
 msgid ""
 "Check this if you don't want your mouse pointer to be moved on window shrink/"
 "auto-move."
