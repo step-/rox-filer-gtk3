@@ -15,6 +15,9 @@
 ---
 
 **All together:**
+[New since release candidate 3] ·
+[Changed since release candidate 3] ·
+[Fixed since release candidate 3] ·
 [New since release candidate 2] ·
 [Changed since release candidate 2] ·
 [Fixed since release candidate 2] ·
@@ -75,6 +78,18 @@
 ---
 
 ## Unreleased
+
+* [New since release candidate 3]
+* [Changed since release candidate 3]
+* [Fixed since release candidate 3]
+
+Commit:
+
+### New since release candidate 3
+
+### Changed since release candidate 3
+
+### Fixed since release candidate 3
 
 ## Release candidate 3 2026-12-09
 
@@ -890,6 +905,9 @@ How to try: change the minibuffer colors via the [Instance stylesheet].
 [ROX-Filer2]: https://forum.puppylinux.com/viewtopic.php?t=17225
 
 [Unreleased]: #unreleased
+[New since release candidate 3]: #new-since-release-candidate-3
+[Changed since release candidate 3]: #changed-since-release-candidate-3
+[Fixed since release candidate 3]: #fixed-since-release-candidate-3
 [Release candidate 3 2026-12-09]: #release-candidate-3-2026-12-09
 [Release candidate 3]: #release-candidate-3
 [New since release candidate 2]: #new-since-release-candidate-2
