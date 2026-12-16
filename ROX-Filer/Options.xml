@@ -65,6 +65,8 @@
 		If this is on then files whose names start with a dot are shown too, otherwise they are hidden.</toggle>
 	<toggle name='enable_dot_hidden_file' label='Enable .hidden file'>
 		If this is on then, in addition to files whose names start with a dot, also items listed in ".hidden" file will be treated as hidden.</toggle>
+	<toggle name='display_auto_focus_item' label='Automatically focus an item'>
+		When this option is disabled, no item is automatically made current and focused when the window opens or the view changes. Pressing a motion key always establishes a current item and displays its keyboard focus highlight. The --show command-line flag also always makes the specified file the current and focused item, regardless of this option.</toggle>
 	<toggle name='view_show_focus_rect' label='Show keyboard focus indicator'>
 		Show a rectangle around the focused item when navigating with the keyboard. If the current theme already provides a focus indicator, this setting has no effect.</toggle>
 	<spacer/>

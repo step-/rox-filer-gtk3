@@ -69,6 +69,7 @@ Option o_small_width;
 Option o_max_length;
 Option o_display_show_hidden;
 Option o_enable_dot_hidden_file;
+Option o_display_auto_focus_item;
 Option o_display_show_thumbs;
 Option o_display_show_dir_thumbs;
 Option o_display_show_headers;
@@ -116,6 +117,7 @@ void display_init()
 	option_add_int(&o_display_sort_by, "display_sort_by", SORT_NAME);
 	option_add_int(&o_display_show_hidden, "display_show_hidden", FALSE);
 	option_add_int(&o_enable_dot_hidden_file, "enable_dot_hidden_file", FALSE);
+	option_add_int(&o_display_auto_focus_item, "display_auto_focus_item", FALSE);
 	option_add_int(&o_xattr_show, "xattr_show", TRUE);
 	option_add_string(&o_time_format, "time_format", COMPACT_TIME_FORMAT);
 	option_add_int(&o_huge_size, "huge_size", HUGE_SIZE);

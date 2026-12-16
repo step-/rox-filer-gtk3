@@ -1933,6 +1933,11 @@ static void view_details_show_cursor(ViewIface *view)
 	ViewDetails *view_details = (ViewDetails *) view;
 	ViewIter iter;
 
+	/* [20261213130001] */
+	if (!o_display_auto_focus_item.int_value &&
+	    !view_details->filer_window->wink_after_select)
+		return;
+
 	if (view_details->items->len == 0)
 		return;
 

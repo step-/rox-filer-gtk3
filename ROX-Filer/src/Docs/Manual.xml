@@ -3235,7 +3235,8 @@ See also the <option>-z</option> option.
       </para></listitem></varlistentry>
 
       <varlistentry><term><option>-s</option></term><term><option>--show=FILE</option></term>
-       <listitem><para>open a directory showing FILE.
+       <listitem><para>open a directory showing FILE,
+which becomes the current item and receives keyboard focus. The "Automatically focus an item" user option does not affect this behavior.
       </para></listitem></varlistentry>
 
       <varlistentry><term><option>-S</option></term><term><option>--rox-session</option></term>

@@ -1852,6 +1852,11 @@ static void view_collection_show_cursor(ViewIface *view)
 	ViewCollection	*view_collection = VIEW_COLLECTION(view);
 	Collection	*collection = view_collection->collection;
 
+	/* [20261213130001] */
+	if (!o_display_auto_focus_item.int_value &&
+	    !view_collection->filer_window->wink_after_select)
+		return;
+
 	/* Don't reset an existing cursor: a prior autoselect (e.g. -s) may
 	 * already have placed the keyboard cursor on a specific item, and
 	 * collection_move_cursor(0,0) would re-clamp it into the visible

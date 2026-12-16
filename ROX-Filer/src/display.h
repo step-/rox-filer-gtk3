@@ -32,6 +32,7 @@ extern Option o_display_dirs_first;
 extern Option o_display_inherit_options, o_display_sort_by;
 extern Option o_display_size, o_display_details, o_display_show_hidden;
 extern Option o_enable_dot_hidden_file;
+extern Option o_display_auto_focus_item;
 extern Option o_display_show_headers, o_display_show_full_type;
 extern Option o_display_show_thumbs;
 extern Option o_display_show_dir_thumbs;

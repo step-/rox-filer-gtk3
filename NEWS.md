@@ -89,6 +89,18 @@ Commit:
 
 ### Changed since release candidate 3
 
+* The "Automatically focus an item" option (disabled by default) must be
+  enabled to restore the pre-release keyboard focus behavior. By default,
+  the filer now uses the classic ROX-Filer manual keyboard focus behavior:
+  no item is automatically made current when the window opens or the view
+  changes. When automatic focusing is enabled, an item is made current and
+  receives keyboard focus in these situations. When disabled, pressing a
+  motion key establishes a current item and displays its keyboard focus
+  highlight, just as when the option is enabled. The option does not affect
+  keyboard navigation or the `--show` command-line flag, which always makes
+  the specified file the current, focused item. This ensures that automation
+  scripts can rely on `--show` to establish a predictable target item.
+
 ### Fixed since release candidate 3
 
 ## Release candidate 3 2026-12-09
