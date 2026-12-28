@@ -2574,7 +2574,7 @@ msgstr "Сортувати за розміром"
 
 #: menu.c:1081 toolbar.c:576
 #, fuzzy
-msgid "Sort by permissions"
+msgid "Sort by Permissions"
 msgstr "Права"
 
 #: menu.c:1082
@@ -2636,8 +2636,8 @@ msgstr "Зберегти стандартні налаштування..."
 
 #: menu.c:1106
 #, fuzzy
-msgid "Save Display Settings to parent ..."
-msgstr "Зберегти стандартні налаштування..."
+msgid "Save Display Settings to Parent..."
+msgstr "Зберегти стандартні налаштування у батьківській теці..."
 
 #: menu.c:1130
 #, fuzzy
@@ -2679,7 +2679,7 @@ msgid "_New"
 msgstr "Новий"
 
 #: menu.c:1150
-msgid "Blank file"
+msgid "Blank File"
 msgstr "Чистий файл"
 
 #: menu.c:1151
@@ -3875,7 +3875,7 @@ msgstr "Новий"
 #: toolbar.c:193
 msgid ""
 "Left: New Directory\n"
-"Middle: New Blank file\n"
+"Middle: New blank file\n"
 "Right: Menu"
 msgstr ""
 

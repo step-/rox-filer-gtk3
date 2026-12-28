@@ -2563,7 +2563,7 @@ msgstr "Sắp xếp theo Kích Cỡ"
 
 #: menu.c:1081 toolbar.c:576
 #, fuzzy
-msgid "Sort by permissions"
+msgid "Sort by Permissions"
 msgstr "Quyền hạn"
 
 #: menu.c:1082
@@ -2625,8 +2625,8 @@ msgstr "Lưu Thiết đặt Hiển thị Hiện tại..."
 
 #: menu.c:1106
 #, fuzzy
-msgid "Save Display Settings to parent ..."
-msgstr "Lưu Thiết đặt Hiển thị Hiện tại..."
+msgid "Save Display Settings to Parent..."
+msgstr "Lưu Thiết đặt Hiển thị Hiện tại vào Thư mục mẹ..."
 
 #: menu.c:1130
 #, fuzzy
@@ -2668,7 +2668,7 @@ msgid "_New"
 msgstr "Tạo"
 
 #: menu.c:1150
-msgid "Blank file"
+msgid "Blank File"
 msgstr "Tập tin trống"
 
 #: menu.c:1151
@@ -3853,7 +3853,7 @@ msgstr "Tạo"
 #: toolbar.c:193
 msgid ""
 "Left: New Directory\n"
-"Middle: New Blank file\n"
+"Middle: New blank file\n"
 "Right: Menu"
 msgstr ""
 

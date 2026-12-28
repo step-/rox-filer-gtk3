@@ -2606,7 +2606,7 @@ msgstr "Sorteer op grootte"
 
 #: menu.c:1081 toolbar.c:576
 #, fuzzy
-msgid "Sort by permissions"
+msgid "Sort by Permissions"
 msgstr "Toegangsrechten"
 
 #: menu.c:1082
@@ -2667,8 +2667,8 @@ msgstr "Bewaar Weergave Instellingen..."
 
 #: menu.c:1106
 #, fuzzy
-msgid "Save Display Settings to parent ..."
-msgstr "Bewaar Weergave Instellingen..."
+msgid "Save Display Settings to Parent..."
+msgstr "Bewaar Weergave Instellingen in de bovenliggende map..."
 
 #: menu.c:1130
 #, fuzzy
@@ -2710,7 +2710,7 @@ msgid "_New"
 msgstr "Nieuw"
 
 #: menu.c:1150
-msgid "Blank file"
+msgid "Blank File"
 msgstr "Leeg bestand"
 
 #: menu.c:1151
@@ -3913,7 +3913,7 @@ msgstr "Nieuw"
 #: toolbar.c:193
 msgid ""
 "Left: New Directory\n"
-"Middle: New Blank file\n"
+"Middle: New blank file\n"
 "Right: Menu"
 msgstr ""
 

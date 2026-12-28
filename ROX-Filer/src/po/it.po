@@ -2596,7 +2596,7 @@ msgstr "Ordina per dimensione"
 
 #: menu.c:1081 toolbar.c:576
 #, fuzzy
-msgid "Sort by permissions"
+msgid "Sort by Permissions"
 msgstr "Permessi"
 
 #: menu.c:1082
@@ -2658,8 +2658,8 @@ msgstr "Salva le attuali impostazioni di visualizzazione..."
 
 #: menu.c:1106
 #, fuzzy
-msgid "Save Display Settings to parent ..."
-msgstr "Salva le attuali impostazioni di visualizzazione..."
+msgid "Save Display Settings to Parent..."
+msgstr "Salva le attuali impostazioni di visualizzazione nella cartella superiore..."
 
 #: menu.c:1130
 #, fuzzy
@@ -2701,7 +2701,7 @@ msgid "_New"
 msgstr "Nuovo"
 
 #: menu.c:1150
-msgid "Blank file"
+msgid "Blank File"
 msgstr "File vuoto"
 
 #: menu.c:1151
@@ -3901,7 +3901,7 @@ msgstr "Nuovo"
 #: toolbar.c:193
 msgid ""
 "Left: New Directory\n"
-"Middle: New Blank file\n"
+"Middle: New blank file\n"
 "Right: Menu"
 msgstr ""
 

@@ -191,7 +191,7 @@ static Tool all_tools[] = {
 	 FALSE},
 
 	{N_("New"), "rox-add-new", N_("Left: New Directory\n"
-					"Middle: New Blank file\n"
+					"Middle: New blank file\n"
 					"Right: Menu"),
 	 toolbar_new_clicked, DROP_NONE, FALSE,
 	 FALSE},

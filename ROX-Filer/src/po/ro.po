@@ -2571,7 +2571,7 @@ msgstr "Sorteaza dupa dimensiune"
 
 #: menu.c:1081 toolbar.c:576
 #, fuzzy
-msgid "Sort by permissions"
+msgid "Sort by Permissions"
 msgstr "Drepturi"
 
 #: menu.c:1082
@@ -2632,8 +2632,8 @@ msgstr "Salveaza setarile afişajului..."
 
 #: menu.c:1106
 #, fuzzy
-msgid "Save Display Settings to parent ..."
-msgstr "Salveaza setarile afişajului..."
+msgid "Save Display Settings to Parent..."
+msgstr "Salveaza setarile afişajului in directorul parinte..."
 
 #: menu.c:1130
 #, fuzzy
@@ -2675,7 +2675,7 @@ msgid "_New"
 msgstr "Nou"
 
 #: menu.c:1150
-msgid "Blank file"
+msgid "Blank File"
 msgstr "Fişier gol"
 
 #: menu.c:1151
@@ -3864,7 +3864,7 @@ msgstr "Nou"
 #: toolbar.c:193
 msgid ""
 "Left: New Directory\n"
-"Middle: New Blank file\n"
+"Middle: New blank file\n"
 "Right: Menu"
 msgstr ""
 

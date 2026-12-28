@@ -2622,7 +2622,7 @@ msgstr "サイズでソート"
 
 #: menu.c:1081 toolbar.c:576
 #, fuzzy
-msgid "Sort by permissions"
+msgid "Sort by Permissions"
 msgstr "パーミッション"
 
 #: menu.c:1082
@@ -2684,8 +2684,8 @@ msgstr "現在の表示設定を保存"
 
 #: menu.c:1106
 #, fuzzy
-msgid "Save Display Settings to parent ..."
-msgstr "現在の表示設定を保存"
+msgid "Save Display Settings to Parent..."
+msgstr "現在の表示設定を親フォルダーに保存"
 
 #: menu.c:1130
 #, fuzzy
@@ -2727,7 +2727,7 @@ msgid "_New"
 msgstr "新規作成"
 
 #: menu.c:1150
-msgid "Blank file"
+msgid "Blank File"
 msgstr "空のファイル"
 
 #: menu.c:1151
@@ -3939,7 +3939,7 @@ msgstr "新規作成"
 #: toolbar.c:193
 msgid ""
 "Left: New Directory\n"
-"Middle: New Blank file\n"
+"Middle: New blank file\n"
 "Right: Menu"
 msgstr ""
 

@@ -2570,7 +2570,7 @@ msgstr "Sorteeri suuruse järgi"
 
 #: menu.c:1081 toolbar.c:576
 #, fuzzy
-msgid "Sort by permissions"
+msgid "Sort by Permissions"
 msgstr "Õigused"
 
 #: menu.c:1082
@@ -2631,8 +2631,8 @@ msgstr "Salvesta ekraaniasetused..."
 
 #: menu.c:1106
 #, fuzzy
-msgid "Save Display Settings to parent ..."
-msgstr "Salvesta ekraaniasetused..."
+msgid "Save Display Settings to Parent..."
+msgstr "Salvesta ekraaniasetused ülemkataloogi..."
 
 #: menu.c:1130
 #, fuzzy
@@ -2674,7 +2674,7 @@ msgid "_New"
 msgstr "Uus"
 
 #: menu.c:1150
-msgid "Blank file"
+msgid "Blank File"
 msgstr "Tühi fail"
 
 #: menu.c:1151
@@ -3863,7 +3863,7 @@ msgstr "Uus"
 #: toolbar.c:193
 msgid ""
 "Left: New Directory\n"
-"Middle: New Blank file\n"
+"Middle: New blank file\n"
 "Right: Menu"
 msgstr ""
 

@@ -2595,7 +2595,7 @@ msgstr "Tamainaz Sailkatu"
 
 #: menu.c:1081 toolbar.c:576
 #, fuzzy
-msgid "Sort by permissions"
+msgid "Sort by Permissions"
 msgstr "Baimenak"
 
 #: menu.c:1082
@@ -2656,8 +2656,8 @@ msgstr "Pantaila ezarpenak gorde..."
 
 #: menu.c:1106
 #, fuzzy
-msgid "Save Display Settings to parent ..."
-msgstr "Pantaila ezarpenak gorde..."
+msgid "Save Display Settings to Parent..."
+msgstr "Gorde pantaila ezarpenak guraso karpetan..."
 
 #: menu.c:1130
 #, fuzzy
@@ -2699,7 +2699,7 @@ msgid "_New"
 msgstr "Berria"
 
 #: menu.c:1150
-msgid "Blank file"
+msgid "Blank File"
 msgstr "Fitxategi hutsa"
 
 #: menu.c:1151
@@ -3894,7 +3894,7 @@ msgstr "Berria"
 #: toolbar.c:193
 msgid ""
 "Left: New Directory\n"
-"Middle: New Blank file\n"
+"Middle: New blank file\n"
 "Right: Menu"
 msgstr ""
 

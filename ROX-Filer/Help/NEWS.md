@@ -107,6 +107,10 @@ Commit:
 
 * The toolbar overflow arrow stays visible and no longer overlaps a button.
 
+* Corrected the "Save Display Settings to Parent..." menu translation in
+  23 languages, which repeated the text of "Save Display Settings...".
+  Also corrected the Norwegian and Swedish translation of the latter.
+
 ## Release candidate 3 2026-12-09
 
 *Contents*

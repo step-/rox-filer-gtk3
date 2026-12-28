@@ -2525,7 +2525,7 @@ msgstr "Sortér etter Størrelse"
 
 #: menu.c:1081 toolbar.c:576
 #, fuzzy
-msgid "Sort by permissions"
+msgid "Sort by Permissions"
 msgstr "Tillatelser"
 
 #: menu.c:1082
@@ -2587,12 +2587,12 @@ msgstr "Oppdater"
 #: menu.c:1104
 #, fuzzy
 msgid "Save Display Settings..."
-msgstr "Vis meddelelser i..."
+msgstr "Lagre visningsinnstillinger..."
 
 #: menu.c:1106
 #, fuzzy
-msgid "Save Display Settings to parent ..."
-msgstr "Vis meddelelser i..."
+msgid "Save Display Settings to Parent..."
+msgstr "Lagre visningsinnstillinger i overordnet mappe..."
 
 #: menu.c:1130
 #, fuzzy
@@ -2635,7 +2635,7 @@ msgid "_New"
 msgstr "Ny"
 
 #: menu.c:1150
-msgid "Blank file"
+msgid "Blank File"
 msgstr "Tom fil"
 
 #: menu.c:1151
@@ -3797,7 +3797,7 @@ msgstr "Ny"
 #: toolbar.c:193
 msgid ""
 "Left: New Directory\n"
-"Middle: New Blank file\n"
+"Middle: New blank file\n"
 "Right: Menu"
 msgstr ""
 

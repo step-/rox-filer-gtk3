@@ -1077,7 +1077,7 @@ gboolean ensure_filer_menu(void)
 	sg = adr(display_menu, N_("Sort by Date (ctime)"), set_sort, SORT_DATEC, sg, &filer_sort_date_c_menu);
 	sg = adr(display_menu, N_("Sort by Date (mtime)"), set_sort, SORT_DATEM, sg, &filer_sort_date_m_menu);
 	sg = adr(display_menu, N_("Sort by Size"        ), set_sort, SORT_SIZE , sg, &filer_sort_size_menu  );
-	sg = adr(display_menu, N_("Sort by permissions" ), set_sort, SORT_PERM , sg, &filer_sort_perm_menu  );
+	sg = adr(display_menu, N_("Sort by Permissions" ), set_sort, SORT_PERM , sg, &filer_sort_perm_menu  );
 	sg = adr(display_menu, N_("Sort by Owner"       ), set_sort, SORT_OWNER, sg, &filer_sort_owner_menu );
 	     adr(display_menu, N_("Sort by Group"       ), set_sort, SORT_GROUP, sg, &filer_sort_group_menu );
 
@@ -1102,7 +1102,7 @@ gboolean ensure_filer_menu(void)
 
 	ads(display_menu, N_("Save Display Settings..."     ), save_settings, 0,
 			"rox-save-display");
-	ads(display_menu, N_("Save Display Settings to parent ..."),
+	ads(display_menu, N_("Save Display Settings to Parent..."),
 			save_settings_parent, 0, "rox-save-display");
 
 
@@ -1146,7 +1146,7 @@ gboolean ensure_filer_menu(void)
 	filer_new_menu = start_menu(N_("_New"), filer_menu, NULL);
 
 	ads(filer_new_menu, N_("Directory"        ), new_directory, 0, "folder");
-	ads(filer_new_menu, N_("Blank file"       ), new_file     , 0, "document-new");
+	ads(filer_new_menu, N_("Blank File"       ), new_file     , 0, "document-new");
 	adi(filer_new_menu, N_("Customise Menu..."), customise_new, 0);
 
 

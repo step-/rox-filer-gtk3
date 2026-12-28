@@ -2568,7 +2568,7 @@ msgstr "Třídit podle velikosti"
 
 #: menu.c:1081 toolbar.c:576
 #, fuzzy
-msgid "Sort by permissions"
+msgid "Sort by Permissions"
 msgstr "Přístupová práva"
 
 #: menu.c:1082
@@ -2628,7 +2628,7 @@ msgid "Save Display Settings..."
 msgstr ""
 
 #: menu.c:1106
-msgid "Save Display Settings to parent ..."
+msgid "Save Display Settings to Parent..."
 msgstr ""
 
 #: menu.c:1130
@@ -2672,7 +2672,7 @@ msgid "_New"
 msgstr "Nový"
 
 #: menu.c:1150
-msgid "Blank file"
+msgid "Blank File"
 msgstr "Prázdný soubor"
 
 #: menu.c:1151
@@ -3838,7 +3838,7 @@ msgstr "Nový"
 #: toolbar.c:193
 msgid ""
 "Left: New Directory\n"
-"Middle: New Blank file\n"
+"Middle: New blank file\n"
 "Right: Menu"
 msgstr ""
 

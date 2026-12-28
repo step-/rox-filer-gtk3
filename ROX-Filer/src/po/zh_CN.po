@@ -2504,7 +2504,7 @@ msgstr "以大小排序"
 
 #: menu.c:1081 toolbar.c:576
 #, fuzzy
-msgid "Sort by permissions"
+msgid "Sort by Permissions"
 msgstr "权限"
 
 #: menu.c:1082
@@ -2566,8 +2566,8 @@ msgstr "储存当前设定..."
 
 #: menu.c:1106
 #, fuzzy
-msgid "Save Display Settings to parent ..."
-msgstr "储存当前设定..."
+msgid "Save Display Settings to Parent..."
+msgstr "储存当前设定至上层目录..."
 
 #: menu.c:1130
 #, fuzzy
@@ -2609,7 +2609,7 @@ msgid "_New"
 msgstr "新增"
 
 #: menu.c:1150
-msgid "Blank file"
+msgid "Blank File"
 msgstr "空文件"
 
 #: menu.c:1151
@@ -3763,7 +3763,7 @@ msgstr "新增"
 #: toolbar.c:193
 msgid ""
 "Left: New Directory\n"
-"Middle: New Blank file\n"
+"Middle: New blank file\n"
 "Right: Menu"
 msgstr ""
 
