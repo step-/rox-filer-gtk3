@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ro\n"
 "Report-Msgid-Bugs-To: <https://github.com/step-/rox-filer-gtk3/issues>\n"
-"POT-Creation-Date: 2026-12-09 09:41+0100\n"
+"POT-Creation-Date: 2026-12-27 22:27+0100\n"
 "PO-Revision-Date: 2004-07-03 16:03+0300\n"
 "Last-Translator: Florin Cosma <cosma_florin@yahoo.com>\n"
 "Language-Team: Romanian <cosma_florin@yahoo.com>\n"
@@ -19,7 +19,7 @@ msgstr ""
 msgid "<src>"
 msgstr ""
 
-#: abox.c:212 bulk_rename.c:81 filer.c:5091 gtksavebox.c:300 gui_support.c:196
+#: abox.c:212 bulk_rename.c:81 filer.c:5092 gtksavebox.c:300 gui_support.c:196
 #: icon.c:923
 #, fuzzy
 msgid "_Cancel"
@@ -29,7 +29,7 @@ msgstr "Anuleaza"
 msgid "Cancel remaining operations"
 msgstr ""
 
-#: abox.c:216 bookmarks.c:249 gui_support.c:200 infobox.c:142 menu.c:3816
+#: abox.c:216 bookmarks.c:249 gui_support.c:200 infobox.c:142 menu.c:3835
 #: pinboard.c:850 type.c:1273 usericons.c:506 xtypes.c:873
 #, fuzzy
 msgid "_Close"
@@ -99,11 +99,11 @@ msgstr "Eroare la crearea '%s' : %s"
 msgid "Export results"
 msgstr ""
 
-#: abox.c:782 infobox.c:882 tips:54 tips:116
+#: abox.c:782 infobox.c:882 tips:54 tips:119
 msgid "Name"
 msgstr "Nume"
 
-#: abox.c:788 menu.c:1149
+#: abox.c:788 menu.c:1165
 msgid "Directory"
 msgstr "Director"
 
@@ -651,7 +651,7 @@ msgid "You need to select some items to search through"
 msgstr ""
 "Este nevoie sa selectezi anumite elemente între care sa se faca cautarea"
 
-#: action.c:2380 menu.c:1040
+#: action.c:2380 menu.c:1055
 msgid "Find"
 msgstr "Cauta"
 
@@ -673,7 +673,7 @@ msgstr ""
 "Managerul de fişiere ROX nu suporta montarea în sistemul tau de operare. "
 "Scuze."
 
-#: action.c:2493 menu.c:1005 tips:256
+#: action.c:2493 menu.c:1020 tips:259
 msgid "Delete"
 msgstr "Sterge"
 
@@ -686,7 +686,7 @@ msgid "Don't confirm deletion of non-writeable items"
 msgstr "Nu confirma ştergerea obictelor protejate la scriere"
 
 #: action.c:2510 action.c:2572 action.c:2638 action.c:2729 action.c:2787
-#: tips:263
+#: tips:266
 msgid "Brief"
 msgstr "Rezumat"
 
@@ -718,7 +718,7 @@ msgstr "go-rwx (Acces privat - are acces numai proprietarul)"
 msgid "go=u-w (Public access, not write)"
 msgstr "go=u-w (Acces public, fara scriere)"
 
-#: action.c:2557 menu.c:1035 tips:79 tips:122
+#: action.c:2557 menu.c:1050 tips:82 tips:125
 msgid "Permissions"
 msgstr "Drepturi"
 
@@ -726,7 +726,7 @@ msgstr "Drepturi"
 msgid "Don't list processed files"
 msgstr "Nu lista fişierele procesate"
 
-#: action.c:2575 action.c:2641 tips:265
+#: action.c:2575 action.c:2641 tips:268
 msgid "Recurse"
 msgstr "Recursiv"
 
@@ -754,7 +754,7 @@ msgstr "Schimba conţinutul subdirectoarelor"
 msgid "Type:"
 msgstr "Tip:"
 
-#: action.c:2696 dnd.c:1201 menu.c:991 tips:250
+#: action.c:2696 dnd.c:1201 menu.c:1006 tips:253
 msgid "Copy"
 msgstr "Copiaza"
 
@@ -763,29 +763,29 @@ msgstr "Copiaza"
 msgid "Don't confirm over-write."
 msgstr "Nu confirma toate operaţiile"
 
-#: action.c:2717 action.c:2775 tips:271
+#: action.c:2717 action.c:2775 tips:274
 msgid "Ignore Older"
 msgstr ""
 
-#: action.c:2718 action.c:2776 tips:272
+#: action.c:2718 action.c:2776 tips:275
 #, fuzzy
 msgid "Silently ignore if source is older than destination."
 msgstr "Scrie peste doar atunci cand sursa este mai noua decat destinaţia."
 
-#: action.c:2721 action.c:2779 tips:269
+#: action.c:2721 action.c:2779 tips:272
 msgid "Newer"
 msgstr "Mai recent"
 
-#: action.c:2722 action.c:2780 tips:270
+#: action.c:2722 action.c:2780 tips:273
 #, fuzzy
 msgid "Always over-write if source is newer than destination."
 msgstr "Scrie peste doar atunci cand sursa este mai noua decat destinaţia."
 
-#: action.c:2725 action.c:2783 tips:267
+#: action.c:2725 action.c:2783 tips:270
 msgid "Merge"
 msgstr ""
 
-#: action.c:2726 action.c:2784 tips:268
+#: action.c:2726 action.c:2784 tips:271
 #, fuzzy
 msgid "Always merge directories."
 msgstr "directoare"
@@ -795,7 +795,7 @@ msgstr "directoare"
 msgid "Only log directories as they are copied"
 msgstr "Numai directoarele log vor fi şterse"
 
-#: action.c:2754 dnd.c:1202 tips:252
+#: action.c:2754 dnd.c:1202 tips:255
 msgid "Move"
 msgstr "Muta"
 
@@ -803,11 +803,11 @@ msgstr "Muta"
 msgid "Don't log each file as it is moved"
 msgstr ""
 
-#: action.c:2811 tips:254
+#: action.c:2811 tips:257
 msgid "Link"
 msgstr "Leaga"
 
-#: action.c:2837 appmenu.c:175 appmenu.c:247 filer.c:994 infobox.c:1166
+#: action.c:2837 appmenu.c:175 appmenu.c:247 filer.c:995 infobox.c:1166
 msgid "Eject"
 msgstr "Scoate"
 
@@ -839,7 +839,7 @@ msgstr ""
 " vor fi afectate anumite elemente din scurtaturi şi panouri - chiar vrei să "
 "le ştergeţi ?"
 
-#: appmenu.c:162 menu.c:989
+#: appmenu.c:162 menu.c:1004
 #, fuzzy
 msgid "_Send To..."
 msgstr "Trimite la..."
@@ -848,7 +848,7 @@ msgstr "Trimite la..."
 msgid "<missing label>"
 msgstr "<eticheta lipsă>"
 
-#: appmenu.c:517 menu.c:3101
+#: appmenu.c:517 menu.c:3120
 #, fuzzy
 msgid "Customise..."
 msgstr "Personalizeaza"
@@ -871,7 +871,7 @@ msgstr "Titlu"
 msgid "Path"
 msgstr "Cale"
 
-#: bookmarks.c:373 filer.c:5096 gui_support.c:198 usericons.c:359
+#: bookmarks.c:373 filer.c:5097 gui_support.c:198 usericons.c:359
 #, fuzzy
 msgid "_Delete"
 msgstr "Sterge"
@@ -1097,35 +1097,35 @@ msgstr "Nu se poate afla starea directorului: %s"
 msgid "Can't open directory: %s"
 msgstr "Nu pot deschide directorul: %s"
 
-#: display.c:696 tips:59 tips:120
+#: display.c:726 tips:60 tips:123
 msgid "Size"
 msgstr "Dimensiune"
 
-#: display.c:697
+#: display.c:727
 msgid "┤"
 msgstr ""
 
-#: display.c:698
+#: display.c:728
 msgid "┐"
 msgstr ""
 
-#: display.c:699
+#: display.c:729
 msgid "┘"
 msgstr ""
 
-#: display.c:701
+#: display.c:731
 msgid "├"
 msgstr ""
 
-#: display.c:701
+#: display.c:731
 msgid "┌"
 msgstr ""
 
-#: display.c:702
+#: display.c:732
 msgid "┼"
 msgstr ""
 
-#: display.c:983
+#: display.c:1013
 #, c-format
 msgid "lstat(2) failed: %s"
 msgstr "lstat(2) a eşuat: %s"
@@ -1210,13 +1210,13 @@ msgstr ""
 "Imposibil de obţinut date de la maşina îndepartata (aplicaţia/şirul de "
 "acteţi nedisponibil)"
 
-#: dnd.c:1111 menu.c:4022
+#: dnd.c:1111 menu.c:4041
 msgid ""
 "Some of these files are on a different machine - they will be ignored - sorry"
 msgstr ""
 "Câteva din aceste fişiere sunt pe o alta maşina - vor fi ignorate - scuze"
 
-#: dnd.c:1120 menu.c:4030
+#: dnd.c:1120 menu.c:4049
 msgid ""
 "None of these files are on the local machine - I can't operate on multiple "
 "remote files - sorry."
@@ -1228,7 +1228,7 @@ msgstr ""
 msgid "Unknown action requested"
 msgstr "Acţiune solicitata necunoscuta"
 
-#: dnd.c:1145 menu.c:4048
+#: dnd.c:1145 menu.c:4067
 #, c-format
 msgid "Error getting file list: %s"
 msgstr "Eroare în obţinerea listei de fişiere: %s"
@@ -1292,7 +1292,7 @@ msgstr ""
 "Nu pot accesa '%s' :\n"
 "%s"
 
-#: filer.c:804
+#: filer.c:805
 #, c-format
 msgid ""
 "Error scanning '%s':\n"
@@ -1301,7 +1301,7 @@ msgstr ""
 "Eroare la scanarea '%s' :\n"
 "%s\n"
 
-#: filer.c:968
+#: filer.c:969
 msgid ""
 "Do you want to unmount this device?\n"
 "\n"
@@ -1311,20 +1311,20 @@ msgstr ""
 "\n"
 "Demontarea unui dispozitiv face sigura scoaterea discului."
 
-#: filer.c:972 filer.c:987 infobox.c:1164 menu.c:1699
+#: filer.c:973 filer.c:988 infobox.c:1164 menu.c:1718
 msgid "Unmount"
 msgstr "Demonteaza"
 
-#: filer.c:974
+#: filer.c:975
 msgid "Perform the same action in future for this mount point"
 msgstr ""
 
-#: filer.c:981
+#: filer.c:982
 #, fuzzy
 msgid "No change"
 msgstr "Nimic"
 
-#: filer.c:1612
+#: filer.c:1613
 #, fuzzy, c-format
 msgid ""
 "Group %s is not set. Select some files and press Ctrl+%s to set the group. "
@@ -1336,7 +1336,7 @@ msgstr ""
 "tarziu.\n"
 "Asigura-te ca NumLock este activ daca utilizezi o tastatura."
 
-#: filer.c:1618
+#: filer.c:1619
 #, fuzzy, c-format
 msgid ""
 "Group %s is not set. Select some files and press Ctrl+%s to set the group. "
@@ -1348,149 +1348,149 @@ msgstr ""
 "tarziu.\n"
 "Asigura-te ca NumLock este activ daca utilizezi o tastatura."
 
-#: filer.c:3020
+#: filer.c:3021
 msgid "A"
 msgstr "T"
 
-#: filer.c:3021 filer.c:3033
+#: filer.c:3022 filer.c:3034
 msgid "!"
 msgstr ""
 
-#: filer.c:3024 find.c:924
+#: filer.c:3025 find.c:924
 msgid "G"
 msgstr ""
 
-#: filer.c:3029
+#: filer.c:3030
 msgid "S"
 msgstr "L"
 
-#: filer.c:3034
+#: filer.c:3035
 msgid "T"
 msgstr "I"
 
-#: filer.c:3035
+#: filer.c:3036
 msgid "D"
 msgstr ""
 
-#: filer.c:3036
+#: filer.c:3037
 msgid "F"
 msgstr ""
 
-#: filer.c:3046
+#: filer.c:3047
 msgid "ALL, "
 msgstr ""
 
-#: filer.c:3046
+#: filer.c:3047
 msgid "Not ALL, "
 msgstr ""
 
-#: filer.c:3051
+#: filer.c:3052
 #, c-format
 msgid "Glob (%s), "
 msgstr ""
 
-#: filer.c:3059
+#: filer.c:3060
 msgid "Scanning, "
 msgstr "Scanând, "
 
-#: filer.c:3062
+#: filer.c:3063
 msgid "Thumbs, "
 msgstr "Monstre, "
 
-#: filer.c:3062
+#: filer.c:3063
 #, fuzzy
 msgid "Not Thumbs, "
 msgstr "Monstre, "
 
-#: filer.c:3063
+#: filer.c:3064
 msgid "Dirs only, "
 msgstr ""
 
-#: filer.c:3064
+#: filer.c:3065
 msgid "Files only, "
 msgstr ""
 
-#: filer.c:3534
+#: filer.c:3535
 msgid "Symbolic link to "
 msgstr "Legatura simbolica la "
 
-#: filer.c:3587
+#: filer.c:3588
 msgid "This filename is not valid UTF-8. You should rename it.\n"
 msgstr "Numele fişierului nu este UTF-8 valid. Redenumeşte-l\n"
 
-#: filer.c:4018 menu.c:4209
+#: filer.c:4019 menu.c:4228
 msgid "Item no longer exists!"
 msgstr "Obiectul nu mai exista!"
 
-#: filer.c:4850
+#: filer.c:4851
 msgid "▼"
 msgstr ""
 
-#: filer.c:4850
+#: filer.c:4851
 msgid "▽"
 msgstr ""
 
-#: filer.c:4861
+#: filer.c:4862
 msgid "▷"
 msgstr ""
 
-#: filer.c:4861
+#: filer.c:4862
 msgid "▶"
 msgstr ""
 
-#: filer.c:5100 icon.c:925 options.c:975
+#: filer.c:5101 icon.c:925 options.c:975
 msgid "_OK"
 msgstr ""
 
-#: filer.c:5109
+#: filer.c:5110
 msgid "Select display properties to save"
 msgstr "Selecteaza proprietaţile afişajului pentru a fi salvate"
 
-#: filer.c:5114
+#: filer.c:5115
 msgid "<b>Save display settings for parent directory/*</b>"
 msgstr ""
 
-#: filer.c:5115
+#: filer.c:5116
 msgid "<b>Save display settings for directory</b>"
 msgstr ""
 
-#: filer.c:5122
+#: filer.c:5123
 #, fuzzy
 msgid "Select settings to save"
 msgstr "Selecteaza proprietaţile afişajului pentru a fi salvate"
 
-#: filer.c:5129
+#: filer.c:5130
 msgid "Position"
 msgstr "Poziţie"
 
-#: filer.c:5134
+#: filer.c:5135
 #, fuzzy
 msgid "Window size"
 msgstr "Fereastra"
 
-#: filer.c:5139
+#: filer.c:5140
 msgid "Show hidden"
 msgstr "Arata fisierele ascunse"
 
-#: filer.c:5145
+#: filer.c:5146
 #, fuzzy
 msgid "Display style (Icon size)"
 msgstr "Afişeaza stilul"
 
-#: filer.c:5151
+#: filer.c:5152
 #, fuzzy
 msgid "Sort type and order"
 msgstr "Sorteaza dupa tip si ordoneaza"
 
-#: filer.c:5156
+#: filer.c:5157
 msgid "Details"
 msgstr "Detalii"
 
-#: filer.c:5161 tips:159 tips:160
+#: filer.c:5162 tips:162 tips:163
 msgid "Thumbnails"
 msgstr "Monstre"
 
-#: filer.c:5167
+#: filer.c:5168
 msgid "Filter"
 msgstr "Filtru"
 
@@ -1802,7 +1802,7 @@ msgstr ""
 msgid "(click to set)"
 msgstr "(apasa pentru a seta)"
 
-#: icon.c:298 log.c:111 menu.c:1519
+#: icon.c:298 log.c:111 menu.c:1538
 #, c-format
 msgid "%s '%s'"
 msgstr "%s '%s'"
@@ -1832,7 +1832,7 @@ msgstr ""
 msgid "You must open the menu over an item"
 msgstr "Trebuie sa deschizi un meniu deasupra unui element"
 
-#: icon.c:696 menu.c:2212
+#: icon.c:696 menu.c:2231
 msgid "You can only set the run action for a regular file"
 msgstr "Poţi selecta doar acţiunea de execuţie a unui fişier normal"
 
@@ -1878,23 +1878,23 @@ msgstr ""
 msgid "_ROX-Filer"
 msgstr "ROX-Filer"
 
-#: icon.c:1404 menu.c:1198
+#: icon.c:1404 menu.c:1215
 msgid "About ROX-Filer..."
 msgstr "Despre ROX-Filer..."
 
-#: icon.c:1405 menu.c:1200
+#: icon.c:1405 menu.c:1217
 msgid "Show Help Files"
 msgstr "Arata fişierele documentaţie"
 
-#: icon.c:1406 menu.c:1203
+#: icon.c:1406 menu.c:1220
 msgid "Manual"
 msgstr "Manual"
 
-#: icon.c:1408 menu.c:1143
+#: icon.c:1408 menu.c:1159
 msgid "Options..."
 msgstr "Opţiuni..."
 
-#: icon.c:1409 menu.c:1160
+#: icon.c:1409 menu.c:1176
 msgid "Home Directory"
 msgstr "Directorul acasa"
 
@@ -1902,19 +1902,19 @@ msgstr "Directorul acasa"
 msgid "File"
 msgstr "Fişier"
 
-#: icon.c:1413 menu.c:1010 menu.c:1715
+#: icon.c:1413 menu.c:1025 menu.c:1734
 msgid "Shift Open"
 msgstr "Shift deschide"
 
-#: icon.c:1414 menu.c:1027
+#: icon.c:1414 menu.c:1042
 msgid "Properties"
 msgstr "Proprietaţi"
 
-#: icon.c:1415 menu.c:1017
+#: icon.c:1415 menu.c:1032
 msgid "Set Run Action..."
 msgstr "Seteaza acţiunea de execuţie..."
 
-#: icon.c:1416 menu.c:1020
+#: icon.c:1416 menu.c:1035
 msgid "Set Icon..."
 msgstr "Seteaza icoana..."
 
@@ -1935,7 +1935,7 @@ msgstr "Eşti sigur ca vrei sa deschizi fereastra %d ?"
 msgid "Show Info"
 msgstr "Arata fereastra cu informaţii"
 
-#: infobox.c:139 menu.c:1524
+#: infobox.c:139 menu.c:1543
 msgid "(bad utf-8)"
 msgstr "(utf-8 incorect)"
 
@@ -2000,7 +2000,7 @@ msgstr ""
 "%s\n"
 "(nota: vechea legatura a fost ştearsa)"
 
-#: infobox.c:620 tips:332
+#: infobox.c:620 tips:335
 msgid "Error:"
 msgstr "Eroare:"
 
@@ -2099,11 +2099,11 @@ msgstr "file(1) zice... %s"
 msgid "Could not change permissions: %s"
 msgstr "Nu pot schimba drepturile: %s"
 
-#: infobox.c:1058 tips:124
+#: infobox.c:1058 tips:127
 msgid "Owner"
 msgstr "Proprietar"
 
-#: infobox.c:1060 tips:126
+#: infobox.c:1060 tips:129
 msgid "Group"
 msgstr "Grup"
 
@@ -2435,7 +2435,7 @@ msgid ""
 "Right-click for a list of versions."
 msgstr ""
 
-#: main.c:1497 menu.c:2341 menu.c:2461 menu.c:2467
+#: main.c:1497 menu.c:2360 menu.c:2480 menu.c:2486
 #, c-format
 msgid "Error creating '%s': %s"
 msgstr "Eroare la crearea '%s' : %s"
@@ -2463,333 +2463,338 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: see also the "App dir" msgid => "App..."
-#: menu.c:983
+#: menu.c:998
 msgid "_App..."
 msgstr ""
 
-#: menu.c:994
+#: menu.c:1009
 #, fuzzy
 msgid "Cut"
 msgstr "Numara"
 
-#: menu.c:997
+#: menu.c:1012
 msgid "Duplicate..."
 msgstr ""
 
-#: menu.c:1000
+#: menu.c:1015
 msgid "Rename..."
 msgstr "Redenumeşte..."
 
-#: menu.c:1003
+#: menu.c:1018
 msgid "Link..."
 msgstr "Leaga..."
 
-#: menu.c:1024
+#: menu.c:1039
 #, fuzzy
 msgid "Extended attributes..."
 msgstr "Nu utiliza numele gazdei"
 
-#: menu.c:1030
+#: menu.c:1045
 msgid "Count"
 msgstr "Numara"
 
-#: menu.c:1033
+#: menu.c:1048
 msgid "Set Type..."
 msgstr "Seteaza tipul..."
 
-#: menu.c:1051
+#: menu.c:1066
 #, fuzzy
 msgid "_Display"
 msgstr "Afişaj"
 
-#: menu.c:1054
+#: menu.c:1069
 msgid "Icons View"
 msgstr "Sub forma de icoane"
 
-#: menu.c:1055
+#: menu.c:1070
 #, fuzzy
 msgid "Icons With Sizes"
 msgstr "Icoane, cu..."
 
-#: menu.c:1056
+#: menu.c:1071
 #, fuzzy
 msgid "Icons With Times"
 msgstr "Tema icoanelor"
 
-#: menu.c:1057
+#: menu.c:1072
 #, fuzzy
 msgid "Icons With Permissions"
 msgstr "Drepturi"
 
-#: menu.c:1058
+#: menu.c:1073
 #, fuzzy
 msgid "Icons With Types"
 msgstr "Icoane, cu..."
 
-#: menu.c:1060 tips:52 tips:102 tips:103
+#: menu.c:1075 tips:52 tips:105 tips:106
 msgid "List View"
 msgstr "Sub forma de lista"
 
-#: menu.c:1064
+#: menu.c:1079
 msgid "Bigger Icons"
 msgstr "Icoane mari"
 
-#: menu.c:1066
+#: menu.c:1081
 msgid "Smaller Icons"
 msgstr "Icoane mici"
 
-#: menu.c:1068 tips:75
+#: menu.c:1083 tips:78
 msgid "Automatic"
 msgstr "Automatic"
 
-#: menu.c:1075
+#: menu.c:1090
 msgid "Sort by Name"
 msgstr "Sorteaza dupa nume"
 
-#: menu.c:1076
+#: menu.c:1091
+#, fuzzy
+msgid "Sort by Name (lexicographic)"
+msgstr "Sorteaza dupa data"
+
+#: menu.c:1092
 msgid "Sort by Type"
 msgstr "Sorteaza dupa tip"
 
-#: menu.c:1077
+#: menu.c:1093
 #, fuzzy
 msgid "Sort by Date (atime)"
 msgstr "Sorteaza dupa data"
 
-#: menu.c:1078
+#: menu.c:1094
 #, fuzzy
 msgid "Sort by Date (ctime)"
 msgstr "Sorteaza dupa data"
 
-#: menu.c:1079
+#: menu.c:1095
 #, fuzzy
 msgid "Sort by Date (mtime)"
 msgstr "Sorteaza dupa data"
 
-#: menu.c:1080
+#: menu.c:1096
 msgid "Sort by Size"
 msgstr "Sorteaza dupa dimensiune"
 
-#: menu.c:1081 toolbar.c:576
+#: menu.c:1097
 #, fuzzy
 msgid "Sort by Permissions"
 msgstr "Drepturi"
 
-#: menu.c:1082
+#: menu.c:1098
 msgid "Sort by Owner"
 msgstr "Sorteaza dupa proprietar"
 
-#: menu.c:1083
+#: menu.c:1099
 msgid "Sort by Group"
 msgstr "Sorteaza dupa grup"
 
-#: menu.c:1085
+#: menu.c:1101
 msgid "Reversed"
 msgstr "Invers"
 
-#: menu.c:1089
+#: menu.c:1105
 msgid "Show Hidden"
 msgstr "Arata fişierele ascunse"
 
-#: menu.c:1091
+#: menu.c:1107
 #, fuzzy
 msgid "Show Only Files"
 msgstr "Arata fişierele documentaţie"
 
-#: menu.c:1092
+#: menu.c:1108
 #, fuzzy
 msgid "Show Only Directories"
 msgstr "nu exista directoarele)\n"
 
-#: menu.c:1093
+#: menu.c:1109
 msgid "Filter Files..."
 msgstr "Filtreaza fişierele..."
 
-#: menu.c:1094
+#: menu.c:1110
 #, fuzzy
 msgid "Temp Filter..."
 msgstr "Filtreaza fişierele..."
 
-#: menu.c:1095
+#: menu.c:1111
 msgid "Filter Directories With Files"
 msgstr ""
 
-#: menu.c:1097
+#: menu.c:1113
 msgid "Show Thumbnails"
 msgstr "Arata monstre din fişiere imagine"
 
-#: menu.c:1099
+#: menu.c:1115
 msgid "Refresh"
 msgstr "Actualizeaza"
 
-#: menu.c:1101
+#: menu.c:1117
 #, fuzzy
 msgid "Refresh Thumbs"
 msgstr "Actualizeaza"
 
-#: menu.c:1104
+#: menu.c:1120
 msgid "Save Display Settings..."
 msgstr "Salveaza setarile afişajului..."
 
-#: menu.c:1106
+#: menu.c:1122
 #, fuzzy
 msgid "Save Display Settings to Parent..."
 msgstr "Salveaza setarile afişajului in directorul parinte..."
 
-#: menu.c:1130
+#: menu.c:1146
 #, fuzzy
 msgid "_Select"
 msgstr "Selecteaza"
 
-#: menu.c:1132
+#: menu.c:1148
 msgid "Select All"
 msgstr "Selecteaza tot"
 
-#: menu.c:1134
+#: menu.c:1150
 msgid "Clear Selection"
 msgstr "Sterge selecţia"
 
-#: menu.c:1135
+#: menu.c:1151
 msgid "Invert Selection"
 msgstr "Inverseaza selecţia"
 
-#: menu.c:1136
+#: menu.c:1152
 msgid "Select by Name..."
 msgstr "Selectaza dupa nume..."
 
-#: menu.c:1138
+#: menu.c:1154
 #, fuzzy
 msgid "Reg Select..."
 msgstr "Selecteaza daca..."
 
-#: menu.c:1140
+#: menu.c:1156
 msgid "Select If..."
 msgstr "Selecteaza daca..."
 
-#: menu.c:1144
+#: menu.c:1160
 msgid "Paste"
 msgstr ""
 
-#: menu.c:1147
+#: menu.c:1163
 #, fuzzy
 msgid "_New"
 msgstr "Nou"
 
-#: menu.c:1150
+#: menu.c:1166
 msgid "Blank File"
 msgstr "Fişier gol"
 
-#: menu.c:1151
+#: menu.c:1167
 msgid "Customise Menu..."
 msgstr "Personalizează meniul..."
 
-#: menu.c:1154
+#: menu.c:1170
 #, fuzzy
 msgid "_Window"
 msgstr "Fereastra"
 
-#: menu.c:1156
+#: menu.c:1172
 msgid "Parent, New Window"
 msgstr "Parinte, fereastra noua"
 
-#: menu.c:1157
+#: menu.c:1173
 msgid "Parent, Same Window"
 msgstr "Parinte, aceaşi fereastra"
 
-#: menu.c:1159 tips:46
+#: menu.c:1175 tips:46
 msgid "New Window"
 msgstr "Fereastra noua"
 
-#: menu.c:1163
+#: menu.c:1179
 msgid "Show Bookmarks"
 msgstr "Arata semnele"
 
-#: menu.c:1166
+#: menu.c:1182
 #, fuzzy
 msgid "Show Log"
 msgstr "Arata fereastra cu informaţii"
 
-#: menu.c:1169
+#: menu.c:1185
 msgid "Follow Symbolic Links"
 msgstr "Urmareşte legatura simbolica"
 
-#: menu.c:1171
+#: menu.c:1187
 msgid "Resize Window"
 msgstr "Redimensioneaza fereastra"
 
-#: menu.c:1173
+#: menu.c:1189
 msgid "Close Window"
 msgstr "Inchide fereastra"
 
-#: menu.c:1179
+#: menu.c:1195
 msgid "Enter Path..."
 msgstr "Introdu calea..."
 
-#: menu.c:1181
+#: menu.c:1197
 msgid "Shell Command..."
 msgstr "Comanda shell..."
 
-#: menu.c:1183
+#: menu.c:1199
 #, fuzzy
 msgid "Terminal Here"
 msgstr "Xterm aici"
 
-#: menu.c:1185
+#: menu.c:1201
 #, fuzzy
 msgid "Switch to Terminal"
 msgstr "Comuta pe xterm"
 
-#: menu.c:1187
+#: menu.c:1203
 #, fuzzy
 msgid "_Pinboard"
 msgstr "Scurtaturi"
 
-#: menu.c:1189 pinboard.c:2469
+#: menu.c:1205 pinboard.c:2469
 msgid "Backdrop..."
 msgstr "Imagine de fond..."
 
-#: menu.c:1192 pinboard.c:2473
+#: menu.c:1209 pinboard.c:2473
 #, fuzzy
 msgid "Add _Panel"
 msgstr "Panouri"
 
-#: menu.c:1196
+#: menu.c:1213
 #, fuzzy
 msgid "_Help"
 msgstr "Ajutor"
 
-#: menu.c:1206
+#: menu.c:1223
 #, fuzzy
 msgid "Customise Dir Menu..."
 msgstr "Personalizează meniul..."
 
 #. TRANSLATORS: underscore (_) marks the mnemonic
-#: menu.c:1508
+#: menu.c:1527
 #, fuzzy
 msgid "Next _Click"
 msgstr "Urmatorul click"
 
-#: menu.c:1531
+#: menu.c:1550
 #, c-format
 msgid "%d items"
 msgstr "%d obiecte"
 
-#: menu.c:1701
+#: menu.c:1720
 msgid "Open unmounted"
 msgstr "Deschide nemontat"
 
-#: menu.c:1704
+#: menu.c:1723
 msgid "Show Target"
 msgstr "Arata destinaţia"
 
-#: menu.c:1706
+#: menu.c:1725
 msgid "Look Inside"
 msgstr "Priveşte în interior"
 
-#: menu.c:1708
+#: menu.c:1727
 msgid "Open As Text"
 msgstr "Deschide ca text"
 
-#: menu.c:1936
+#: menu.c:1955
 msgid ""
 "Extended attributes, used to store types, are not supported for this file or "
 "files.\n"
@@ -2798,15 +2803,15 @@ msgid ""
 "mount option ('user_xattr' on Linux)."
 msgstr ""
 
-#: menu.c:1942
+#: menu.c:1961
 msgid "Setting type not supported for some of these files"
 msgstr ""
 
-#: menu.c:1980
+#: menu.c:1999
 msgid "_Relative link"
 msgstr "_Legatura relativa"
 
-#: menu.c:1986
+#: menu.c:2005
 msgid ""
 "If on, the symlink will store the path from the symlink to the target file. "
 "Use this if the symlink and the target will be moved together.\n"
@@ -2819,56 +2824,56 @@ msgstr ""
 "Daca este inactiva, va fi pastrata calea de la directorul radacina - "
 "utilizeaza aceasta daca legatura poate fi mutata dar destinaţia nu."
 
-#: menu.c:1998
+#: menu.c:2017
 msgid "_Sym path"
 msgstr ""
 
-#: menu.c:2004
+#: menu.c:2023
 msgid "If on, the symlink will use target path as Sym path."
 msgstr ""
 
-#: menu.c:2082
+#: menu.c:2101
 msgid "New pathname is not absolute"
 msgstr "Calea noua nu este absoluta"
 
-#: menu.c:2162
+#: menu.c:2181
 #, c-format
 msgid "Symlink from '%s' already exists. Replace it with a link to '%s'?"
 msgstr ""
 "Legatura simbolica de la '%s' exista deja. Inlocuieşte-o cu o legatura la "
 "'%s' ?"
 
-#: menu.c:2166 menu.c:4229
+#: menu.c:2185 menu.c:4248
 msgid "Symlink"
 msgstr "Legatura simbolica"
 
-#: menu.c:2172
+#: menu.c:2191
 msgid "_Replace"
 msgstr "_Inlocuieşte"
 
-#: menu.c:2317
+#: menu.c:2336
 #, fuzzy, c-format
 msgid "'%s' already exists"
 msgstr "?'%s' exista deja - %s ?"
 
-#: menu.c:2442
+#: menu.c:2461
 msgid "NewDir"
 msgstr "DirectorNou"
 
-#: menu.c:2444 menu.c:2495 menu.c:2565
+#: menu.c:2463 menu.c:2514 menu.c:2584
 msgid "Create"
 msgstr "Creaza"
 
-#: menu.c:2493
+#: menu.c:2512
 msgid "NewFile"
 msgstr "FişierNou"
 
-#: menu.c:2517
+#: menu.c:2536
 #, c-format
 msgid "Error creating file: could not find the template for %s"
 msgstr "Eroare în crearea fişierului : nu pot gasi modelul pentru %s"
 
-#: menu.c:2692
+#: menu.c:2711
 #, c-format
 msgid ""
 "Customising `Send To' menu for files of type %s/%s.\n"
@@ -2877,7 +2882,7 @@ msgid ""
 "\n"
 msgstr ""
 
-#: menu.c:2700
+#: menu.c:2719
 #, c-format
 msgid ""
 "Customising `Send To' menu for %s files.\n"
@@ -2886,7 +2891,7 @@ msgid ""
 "\n"
 msgstr ""
 
-#: menu.c:2708
+#: menu.c:2727
 #, fuzzy, c-format
 msgid ""
 "The `Send To' menu provides a quick way to send some files to an "
@@ -2916,7 +2921,7 @@ msgstr ""
 "vor fi afişate numai pentru fişiere de acest tip. '.group' este afişat numai "
 "când sun selectate mai multe fişiere."
 
-#: menu.c:2720
+#: menu.c:2739
 msgid ""
 "I'll show you your SendTo directory now; you should symlink (Ctrl+Shift "
 "drag) any applications you want into it."
@@ -2924,15 +2929,15 @@ msgstr ""
 "I-ţi voi arata directorul TrimiteLa; trebuie sa legi (Ctrl+Shift trage) "
 "orice aplicaţie vrei în el."
 
-#: menu.c:2723 menu.c:2943
+#: menu.c:2742 menu.c:2962
 msgid "Your CHOICESPATH variable setting prevents customisations - sorry."
 msgstr "Setarea variabilei CHOICESPATH nu permite modificari - scuze."
 
-#: menu.c:2739 menu.c:2851 menu.c:2897 toolbar.c:124
+#: menu.c:2758 menu.c:2870 menu.c:2916 toolbar.c:124
 msgid "Close"
 msgstr "Inchide"
 
-#: menu.c:2777
+#: menu.c:2796
 #, fuzzy
 msgid ""
 "Symlink any programs you want into this directory. \n"
@@ -2942,17 +2947,17 @@ msgstr ""
 "Leagă orice program vrei in acest director. Vor apărea în meniu pentru toate "
 "elementele de acest tip (%s/%s)."
 
-#: menu.c:2851 menu.c:2897
+#: menu.c:2870 menu.c:2916
 #, fuzzy
 msgid "Open"
 msgstr "Deschide AVFS"
 
-#: menu.c:2890
+#: menu.c:2909
 #, fuzzy
 msgid "Customise `Send To' Menu"
 msgstr "Personalizează meniul..."
 
-#: menu.c:2936
+#: menu.c:2955
 #, c-format
 msgid ""
 "Any files placed in your Templates directories will appear on the `New' "
@@ -2964,7 +2969,7 @@ msgid ""
 "%s\n"
 msgstr ""
 
-#: menu.c:2941
+#: menu.c:2960
 #, fuzzy
 msgid ""
 "I'll show you your Templates directory now; you should place any template "
@@ -2973,16 +2978,16 @@ msgstr ""
 "I-ţi voi arata directorul TrimiteLa; trebuie sa legi (Ctrl+Shift trage) "
 "orice aplicaţie vrei în el."
 
-#: menu.c:3128
+#: menu.c:3147
 #, fuzzy
 msgid "Customise Dir menu..."
 msgstr "Personalizează meniul..."
 
-#: menu.c:3182
+#: menu.c:3201
 msgid "This is already the canonical name for this directory."
 msgstr "Acesta este deja un nume canonic pentru acest director."
 
-#: menu.c:3213
+#: menu.c:3232
 msgid ""
 "You can't open a second view onto this directory because the `Unique "
 "Windows' option is turned on in the Options window."
@@ -2990,16 +2995,16 @@ msgstr ""
 "Nu poţi deschide a doua fereastra a acestui director deoarece a fost "
 "selectata opţiunea 'Fereastra unica' în ferestra opţiuni."
 
-#: menu.c:3493
+#: menu.c:3512
 msgid "Shift Open (dynamic action)"
 msgstr ""
 
-#: menu.c:3718
+#: menu.c:3737
 #, fuzzy
 msgid "Keyboard Shortcuts"
 msgstr "Scurtaturi pentru tastatura"
 
-#: menu.c:3733
+#: menu.c:3752
 msgid ""
 "<b>Custom Shortcut Editor</b>\n"
 "\n"
@@ -3013,112 +3018,112 @@ msgid ""
 "<b>Reset to Defaults</b> erases all user customizations."
 msgstr ""
 
-#: menu.c:3772
+#: menu.c:3791
 #, fuzzy
 msgid "Menu Item"
 msgstr "Editeaza elementul"
 
-#: menu.c:3791
+#: menu.c:3810
 msgid "Shortcut"
 msgstr ""
 
-#: menu.c:3806 options.c:964
+#: menu.c:3825 options.c:964
 msgid "_Revert"
 msgstr "_Revenire"
 
-#: menu.c:3811
+#: menu.c:3830
 msgid "Reset to _Defaults"
 msgstr ""
 
-#: menu.c:3964
+#: menu.c:3983
 msgid "The clipboard is empty."
 msgstr ""
 
-#: menu.c:4000
+#: menu.c:4019
 #, fuzzy, c-format
 msgid "Copy of %s"
 msgstr "?Copiaza %s ca %s ?"
 
-#: menu.c:4006
+#: menu.c:4025
 #, fuzzy, c-format
 msgid "Copy(%d) of %s"
 msgstr "?Copiaza %s ca %s ?"
 
-#: menu.c:4072
+#: menu.c:4091
 msgid "Duplicate ... ?"
 msgstr ""
 
-#: menu.c:4075
+#: menu.c:4094
 msgid "Rename ... ?"
 msgstr "Redenumeşte ... ?"
 
-#: menu.c:4078
+#: menu.c:4097
 msgid "Symlink ... ?"
 msgstr "Legatura simbolica ... ?"
 
-#: menu.c:4081
+#: menu.c:4100
 msgid "Shift Open ... ?"
 msgstr "Shift deschide ... ?"
 
-#: menu.c:4084
+#: menu.c:4103
 msgid "Properties of ... ?"
 msgstr "Proprietaţile ... ?"
 
-#: menu.c:4088
+#: menu.c:4107
 #, fuzzy
 msgid "Extended attributes of ... ?"
 msgstr "Nu utiliza numele gazdei"
 
-#: menu.c:4092
+#: menu.c:4111
 msgid "Set type of ... ?"
 msgstr "Seteaza tipul la ... ?"
 
-#: menu.c:4095
+#: menu.c:4114
 msgid "Set run action for ... ?"
 msgstr "Seteaza acţiunea de execuţie pentru ... ?"
 
-#: menu.c:4098
+#: menu.c:4117
 msgid "Set icon for ... ?"
 msgstr "Seteaza icoana pentru ... ?"
 
-#: menu.c:4101
+#: menu.c:4120
 msgid "DELETE ... ?"
 msgstr "STERGE ... ?"
 
-#: menu.c:4104
+#: menu.c:4123
 msgid "Count the size of ... ?"
 msgstr "Calculeaza dimensiunea pentru ... ?"
 
-#: menu.c:4107
+#: menu.c:4126
 msgid "Set permissions on ... ?"
 msgstr "Seteaza drepturile ... ?"
 
-#: menu.c:4110
+#: menu.c:4129
 msgid "Search inside ... ?"
 msgstr "Cauta în interior ... ?"
 
-#: menu.c:4113
+#: menu.c:4132
 #, fuzzy
 msgid "Copy ... to clipboard ?"
 msgstr "Copiaza ... ?"
 
-#: menu.c:4116
+#: menu.c:4135
 msgid "Cut ... to clipboard ?"
 msgstr ""
 
-#: menu.c:4192
+#: menu.c:4211
 msgid "You cannot do this to more than one item at a time"
 msgstr "Nu poţi face asta de mai multe ori în acelaşi timp"
 
-#: menu.c:4219
+#: menu.c:4238
 msgid "Duplicate"
 msgstr ""
 
-#: menu.c:4224
+#: menu.c:4243
 msgid "Rename"
 msgstr "Redenumeşte"
 
-#: menu.c:4260
+#: menu.c:4279
 msgid "Set keyboard shortcuts"
 msgstr "Seteaza scurtaturile pentru tastatura"
 
@@ -3564,12 +3569,12 @@ msgstr "Stil necunoscut '%s'"
 msgid "Unknown details type '%s'"
 msgstr "Tip de detalii necunoscut '%s'"
 
-#: remote.c:1050
+#: remote.c:1052
 #, c-format
 msgid "Unknown sorting type '%s'"
 msgstr "Tip de sortare necunoscut '%s'"
 
-#: remote.c:1607
+#: remote.c:1609
 #, c-format
 msgid ""
 "ROX-Filer is about to exit.\n"
@@ -3582,16 +3587,16 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: remote.c:1615
+#: remote.c:1617
 #, fuzzy
 msgid "Force close"
 msgstr "Forţeaza"
 
-#: remote.c:1616
+#: remote.c:1618
 msgid "Keep running"
 msgstr ""
 
-#: remote.c:1860
+#: remote.c:1862
 #, c-format
 msgid "Attempt to invoke unknown SOAP method '%s'"
 msgstr "Tentativa de invocare aunei metode SOAP necunoscute '%s'"
@@ -3889,7 +3894,7 @@ msgstr "Arata documentaţia ROX-Filer"
 msgid " (%u hidden)"
 msgstr " (%u ascuns(e))"
 
-#: toolbar.c:281 tips:83
+#: toolbar.c:281 tips:86
 msgid "items"
 msgstr "obiecte"
 
@@ -3907,43 +3912,48 @@ msgstr "Nu exista obiecte%s"
 msgid "%u selected (%s)"
 msgstr "%u selectat(e) (%s)"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by name"
 msgstr "Sortat dupa nume"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by type"
 msgstr "Sortat dupa tip"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by date"
 msgstr "Sortat dupa data"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by size"
 msgstr "Sortat dupa dimensiune"
 
-#: toolbar.c:576
+#: toolbar.c:597
+#, fuzzy
+msgid "Sort by permissions"
+msgstr "Drepturi"
+
+#: toolbar.c:597
 msgid "Sort by owner"
 msgstr "Sortat dupa proprietar"
 
-#: toolbar.c:576
+#: toolbar.c:597
 msgid "Sort by group"
 msgstr "Sortat dupa grup"
 
-#: toolbar.c:616
+#: toolbar.c:629
 msgid "ascending"
 msgstr "ascendent"
 
-#: toolbar.c:616
+#: toolbar.c:629
 msgid "descending"
 msgstr "descendent"
 
-#: toolbar.c:1029
+#: toolbar.c:1157
 msgid "_N_Items_"
 msgstr ""
 
-#: toolbar.c:1044
+#: toolbar.c:1172
 msgid ""
 "File count and selection\n"
 "  Left: Open directory under cursor\n"
@@ -4260,47 +4270,47 @@ msgstr ""
 msgid "- Double click here to close these windows"
 msgstr ""
 
-#: view_details.c:1212
+#: view_details.c:1219
 msgid "Mono font"
 msgstr ""
 
-#: view_details.c:1213
+#: view_details.c:1220
 msgid "Font for displaying mono-spaced text"
 msgstr ""
 
-#: view_details.c:1485
+#: view_details.c:1492
 msgid "_Name"
 msgstr "_Nume"
 
-#: view_details.c:1488
+#: view_details.c:1495
 msgid "_Type"
 msgstr "_Tip"
 
-#: view_details.c:1490
+#: view_details.c:1497
 msgid "_Size"
 msgstr "_Dimensiune"
 
-#: view_details.c:1496
+#: view_details.c:1503
 msgid "_Permissions"
 msgstr "_Drepturi"
 
-#: view_details.c:1502
+#: view_details.c:1509
 msgid "_Owner"
 msgstr "_Proprietar"
 
-#: view_details.c:1504
+#: view_details.c:1511
 msgid "_Group"
 msgstr "_Grup"
 
-#: view_details.c:1506
+#: view_details.c:1513
 msgid "Last _Modified"
 msgstr "Ultima _modificare"
 
-#: view_details.c:1512
+#: view_details.c:1519
 msgid "Last _Changed"
 msgstr ""
 
-#: view_details.c:1518
+#: view_details.c:1525
 msgid "Last _Accessed"
 msgstr ""
 
@@ -4370,7 +4380,7 @@ msgstr ""
 msgid "Largest window size:"
 msgstr "Fereastra cu dimensiunea cea mai mare:"
 
-#: tips:10 tips:13 tips:193 tips:345 ../Templates.ui.h:17
+#: tips:10 tips:13 tips:196 tips:348 ../Templates.ui.h:17
 #, no-c-format
 msgid "%"
 msgstr "%"
@@ -4466,7 +4476,7 @@ msgstr ""
 msgid "Single-click navigation"
 msgstr "Navigare cu un singur click"
 
-#: tips:27 tips:201
+#: tips:27 tips:204
 msgid ""
 "Clicking on an item opens it with this on. Hold down Control to select the "
 "item instead. If off, clicking once selects an item; double click to open "
@@ -4540,7 +4550,7 @@ msgstr "Directoarele sunt afişate primele (sortate dupa nume)"
 msgid "If on, the Sort by Dates are reversed."
 msgstr ""
 
-#: tips:39 tips:368
+#: tips:39 tips:371
 msgid "Tweaks"
 msgstr ""
 
@@ -4594,7 +4604,7 @@ msgstr ""
 msgid "View type:"
 msgstr "Tipul de afişaj:"
 
-#: tips:51 tips:69 tips:70
+#: tips:51 tips:72 tips:73
 msgid "Icon View"
 msgstr "Afişeaza sub forma de icoane"
 
@@ -4602,30 +4612,34 @@ msgstr "Afişeaza sub forma de icoane"
 msgid "Sort by:"
 msgstr "Sorteaza dupa:"
 
-#: tips:55 tips:80 tips:118
+#: tips:55
+msgid "Name (lexicographic)"
+msgstr ""
+
+#: tips:56 tips:83 tips:121
 msgid "Type"
 msgstr "Tip"
 
-#: tips:56
+#: tips:57
 #, fuzzy
 msgid "Date (m)"
 msgstr "Data"
 
-#: tips:57
+#: tips:58
 #, fuzzy
 msgid "Date (c)"
 msgstr "Data"
 
-#: tips:58
+#: tips:59
 #, fuzzy
 msgid "Date (a)"
 msgstr "Data"
 
-#: tips:60
+#: tips:61
 msgid "Show hidden files"
 msgstr "Arata fişierele ascunse"
 
-#: tips:61
+#: tips:62
 msgid ""
 "If this is on then files whose names start with a dot are shown too, "
 "otherwise they are hidden."
@@ -4633,12 +4647,12 @@ msgstr ""
 "Daca aceasta opţiune este activa atunci toate fişierele al caror nume începe "
 "cu punct vor fi afişte, altfel nu."
 
-#: tips:62
+#: tips:63
 #, fuzzy
 msgid "Enable .hidden file"
 msgstr "Arata fişierele ascunse"
 
-#: tips:63
+#: tips:64
 #, fuzzy
 msgid ""
 "If this is on then, in addition to files whose names start with a dot, also "
@@ -4647,69 +4661,83 @@ msgstr ""
 "Daca aceasta opţiune este activa atunci toate fişierele al caror nume începe "
 "cu punct vor fi afişte, altfel nu."
 
-#: tips:64
+#: tips:65
+#, fuzzy
+msgid "Automatically focus an item"
+msgstr "Icoane mici automate:"
+
+#: tips:66
+msgid ""
+"When this option is disabled, no item is automatically made current and "
+"focused when the window opens or the view changes. Pressing a motion key "
+"always establishes a current item and displays its keyboard focus highlight. "
+"The --show command-line flag also always makes the specified file the "
+"current and focused item, regardless of this option."
+msgstr ""
+
+#: tips:67
 #, fuzzy
 msgid "Show keyboard focus indicator"
 msgstr "Nu utiliza numele gazdei"
 
-#: tips:65
+#: tips:68
 msgid ""
 "Show a rectangle around the focused item when navigating with the keyboard. "
 "If the current theme already provides a focus indicator, this setting has no "
 "effect."
 msgstr ""
 
-#: tips:66
+#: tips:69
 #, fuzzy
 msgid "Huge Icons size:"
 msgstr "Icoane imense"
 
-#: tips:67 tips:86 tips:89 tips:94 tips:113 tips:378 tips:381
+#: tips:70 tips:89 tips:92 tips:97 tips:116 tips:381 tips:384
 msgid "pixels"
 msgstr "pixeli"
 
-#: tips:68
+#: tips:71
 msgid "Resolution depends on 'Thumbnails->Cache File Size'."
 msgstr ""
 
-#: tips:71
+#: tips:74
 msgid "Default size:"
 msgstr "Dimensiune implicita:"
 
-#: tips:72 tips:308
+#: tips:75 tips:311
 msgid "Huge Icons"
 msgstr "Icoane imense"
 
-#: tips:73 tips:307
+#: tips:76 tips:310
 msgid "Large Icons"
 msgstr "Icoane mari"
 
-#: tips:74 tips:306
+#: tips:77 tips:309
 msgid "Small Icons"
 msgstr "Icoane mici"
 
-#: tips:76
+#: tips:79
 msgid "Default details:"
 msgstr "Detalii implicite:"
 
-#: tips:77
+#: tips:80
 msgid "No details"
 msgstr "Fara detalii"
 
-#: tips:78
+#: tips:81
 msgid "Sizes"
 msgstr "Dimensiuni"
 
-#: tips:81
+#: tips:84
 msgid "Times"
 msgstr "Data & timp"
 
-#: tips:82
+#: tips:85
 #, fuzzy
 msgid "Automatic small icons: Change at:"
 msgstr "Icoane mici automate:"
 
-#: tips:84
+#: tips:87
 msgid ""
 "When automatic icon sizing is selected: If the directory contains this many "
 "items then it will be shown using Small Icons, otherwise Large Icons will be "
@@ -4719,239 +4747,239 @@ msgstr ""
 "directorul conţine multe icoane se vor folosi Icoane mici, altfel se vor "
 "folosi Icoane Mari."
 
-#: tips:85
+#: tips:88
 #, fuzzy
 msgid "Large Icons: (Max width):"
 msgstr "Icoane mari"
 
-#: tips:87
+#: tips:90
 #, fuzzy
 msgid "Text wider than this is broken onto two lines in Large Icons mode."
 msgstr ""
 "Textul mai lat de atât va fi spart în doua linii în modul Icoane mari. In "
 "modul Icoane uriaşe, textul este împarţit la 50% din dimensiune."
 
-#: tips:88
+#: tips:91
 msgid "(Wrapped, Details):"
 msgstr ""
 
-#: tips:90
+#: tips:93
 msgid ""
 "Maximum length for Large Icons mode and Details. This can be changed "
 "temporarily by right dragging of the toolbar."
 msgstr ""
 
-#: tips:91
+#: tips:94
 msgid "Wrap by characters"
 msgstr ""
 
-#: tips:92
+#: tips:95
 msgid ""
 "If this option is on, file names will wrap by characters instead of words."
 msgstr ""
 
-#: tips:93
+#: tips:96
 #, fuzzy
 msgid "Small Icons (Max width):"
 msgstr "(Icoane mici):"
 
-#: tips:95
+#: tips:98
 msgid "Maximum width for the text beside a Small Icon."
 msgstr "Laţime maxima pentru textul de sub icoanele mici."
 
-#: tips:96
+#: tips:99
 msgid "Order small icons vertically"
 msgstr ""
 
-#: tips:97
+#: tips:100
 msgid ""
 "If this option is on, then small icons are arranged in columns, not rows."
 msgstr ""
 
-#: tips:98
+#: tips:101
 msgid "Order large icons vertically"
 msgstr ""
 
-#: tips:99
+#: tips:102
 msgid ""
 "If this option is on, then large icons are arranged in columns, not rows."
 msgstr ""
 
-#: tips:100
+#: tips:103
 msgid "Scroll speed: 1/"
 msgstr ""
 
-#: tips:101
+#: tips:104
 msgid "view"
 msgstr ""
 
-#: tips:104
+#: tips:107
 msgid "Show column headings"
 msgstr "Arata capul coloanelor"
 
-#: tips:105
+#: tips:108
 msgid "If this is on then column headings will be shown in the list view."
 msgstr ""
 "Daca aceasta opţiune este activa atunci capul coloanelor va fi afişat "
 "înmodul de afişare sub forma de lista."
 
-#: tips:106
+#: tips:109
 #, fuzzy
 msgid "Show full type"
 msgstr "Sortat dupa tip"
 
-#: tips:107
+#: tips:110
 msgid ""
 "If this is on then the full description of each object's type will be show "
 "rather than a short summary of its basic type."
 msgstr ""
 
-#: tips:108
+#: tips:111
 msgid "Only icons and names are clickable"
 msgstr ""
 
-#: tips:109
+#: tips:112
 msgid "For lasso."
 msgstr ""
 
-#: tips:110
+#: tips:113
 msgid "Save column order"
 msgstr ""
 
-#: tips:111
+#: tips:114
 msgid "If this is on reordering columns is saved"
 msgstr ""
 
-#: tips:112
+#: tips:115
 #, fuzzy
 msgid "Width of Name column:"
 msgstr "Laţime maxima pentru textul de sub icoanele mici."
 
-#: tips:114
+#: tips:117
 #, fuzzy
 msgid "Maximum width of the Name column."
 msgstr "Laţime maxima pentru textul de sub icoanele mici."
 
-#: tips:115
+#: tips:118
 #, fuzzy
 msgid "Show Columns"
 msgstr "Arata capul coloanelor"
 
-#: tips:117
+#: tips:120
 #, fuzzy
 msgid "If this is on then Name column will be shown in the list view."
 msgstr ""
 "Daca aceasta opţiune este activa atunci capul coloanelor va fi afişat "
 "înmodul de afişare sub forma de lista."
 
-#: tips:119
+#: tips:122
 #, fuzzy
 msgid "If this is on then Type column will be shown in the list view."
 msgstr ""
 "Daca aceasta opţiune este activa atunci capul coloanelor va fi afişat "
 "înmodul de afişare sub forma de lista."
 
-#: tips:121
+#: tips:124
 #, fuzzy
 msgid "If this is on then Size column will be shown in the list view."
 msgstr ""
 "Daca aceasta opţiune este activa atunci capul coloanelor va fi afişat "
 "înmodul de afişare sub forma de lista."
 
-#: tips:123
+#: tips:126
 #, fuzzy
 msgid "If this is on then Permissions column will be shown in the list view."
 msgstr ""
 "Daca aceasta opţiune este activa atunci capul coloanelor va fi afişat "
 "înmodul de afişare sub forma de lista."
 
-#: tips:125
+#: tips:128
 #, fuzzy
 msgid "If this is on then Owner column will be shown in the list view."
 msgstr ""
 "Daca aceasta opţiune este activa atunci capul coloanelor va fi afişat "
 "înmodul de afişare sub forma de lista."
 
-#: tips:127
+#: tips:130
 #, fuzzy
 msgid "If this is on then Group column will be shown in the list view."
 msgstr ""
 "Daca aceasta opţiune este activa atunci capul coloanelor va fi afişat "
 "înmodul de afişare sub forma de lista."
 
-#: tips:128
+#: tips:131
 #, fuzzy
 msgid "Last Modified"
 msgstr "Ultima _modificare"
 
-#: tips:129
+#: tips:132
 #, fuzzy
 msgid "If this is on then Last Modified column will be shown in the list view."
 msgstr ""
 "Daca aceasta opţiune este activa atunci capul coloanelor va fi afişat "
 "înmodul de afişare sub forma de lista."
 
-#: tips:130
+#: tips:133
 msgid "Last Changed"
 msgstr ""
 
-#: tips:131
+#: tips:134
 #, fuzzy
 msgid "If this is on then Last Changed column will be shown in the list view."
 msgstr ""
 "Daca aceasta opţiune este activa atunci capul coloanelor va fi afişat "
 "înmodul de afişare sub forma de lista."
 
-#: tips:132
+#: tips:135
 msgid "Last Accessed"
 msgstr ""
 
-#: tips:133
+#: tips:136
 #, fuzzy
 msgid "If this is on then Last Accessed column will be shown in the list view."
 msgstr ""
 "Daca aceasta opţiune este activa atunci capul coloanelor va fi afişat "
 "înmodul de afişare sub forma de lista."
 
-#: tips:134
+#: tips:137
 msgid "Tools/Minibuffer"
 msgstr "Unelte/minibuffer"
 
-#: tips:135
+#: tips:138
 msgid "Toolbar"
 msgstr "Bara de unelte"
 
-#: tips:136
+#: tips:139
 msgid "Toolbar type:"
 msgstr "Tipul barii de unelte:"
 
-#: tips:137
+#: tips:140
 #, fuzzy
 msgid "No toolbar"
 msgstr "Bara de unelte"
 
-#: tips:138
+#: tips:141
 msgid "Icons only"
 msgstr "Numai icoane"
 
-#: tips:139
+#: tips:142
 msgid "Text under icons"
 msgstr "Text sub icoane"
 
-#: tips:140
+#: tips:143
 msgid "Text beside icons"
 msgstr "Text lânga icoane"
 
-#: tips:141
+#: tips:144
 #, fuzzy
 msgid "Text only"
 msgstr "Numai imagine"
 
-#: tips:142
+#: tips:145
 msgid "Show totals of items"
 msgstr "Arata totalul obictelor"
 
-#: tips:143
+#: tips:146
 msgid ""
 "Show the number of items displayed in a filer window, as well as the number "
 "of hidden items (if any). When there's a selection, show the number of "
@@ -4961,34 +4989,34 @@ msgstr ""
 "fel numarul fişierelor ascunse (daca sunt). Când este o selecţie, arata "
 "numarul elementelor selectate şi dimensiunea totala."
 
-#: tips:144
+#: tips:147
 msgid "Select the buttons you want on the bar:"
 msgstr "Selecteaza butoanele pe care le vrei în bara:"
 
-#: tips:145
+#: tips:148
 msgid "Auto-resize shows at least"
 msgstr ""
 
-#: tips:146
+#: tips:149
 msgid "buttons"
 msgstr ""
 
-#: tips:147
+#: tips:150
 msgid ""
 "When an icon view auto-resizes, keep the window wide enough to show this "
 "many toolbar buttons; buttons that do not fit move into the overflow "
 "pulldown. Manual resizing is not affected. 0 lets the filer decide."
 msgstr ""
 
-#: tips:148
+#: tips:151
 msgid "Minibuffer"
 msgstr "Minibuffer"
 
-#: tips:149
+#: tips:152
 msgid "Beep if Tab-completion fails"
 msgstr "Avertizeaza sonor daca la apasarea tastei Tab nu se întâmpla nimic"
 
-#: tips:150
+#: tips:153
 msgid ""
 "When using the `Enter Path...' minibuffer and Tab is pressed, beep if "
 "nothing happens (eg, because there are several possibilities and the next "
@@ -4997,11 +5025,11 @@ msgstr ""
 "Când se utilizeaza 'Introdu calea...' în minibuffer şi se apasa tasta Tab, "
 "avertizeaza sonor daca nu se întâmpla nimic (din cauza mai multor motive)."
 
-#: tips:151
+#: tips:154
 msgid "Beep if there are several matches"
 msgstr "Avertizeaza sonor daca daca s-au înregistrat potriviri la cautare"
 
-#: tips:152
+#: tips:155
 msgid ""
 "When using the `Enter Path...' minibuffer and Tab is pressed, beep if there "
 "is more than one matching file, even though some more letters were added."
@@ -5010,37 +5038,37 @@ msgstr ""
 "avertizeaza sonor daca s-au inregistrat potriviri în numele a cel puţin unui "
 "fişier."
 
-#: tips:153
+#: tips:156
 msgid "Allow RPC shell submission"
 msgstr ""
 
-#: tips:154
+#: tips:157
 msgid ""
 "Allow the Minibuffer SOAP method, --mb-sh-submit and --mb-sh-run to submit "
 "shell commands. Disabled by default."
 msgstr ""
 
-#: tips:155
+#: tips:158
 #, fuzzy
 msgid "Stdout handler"
 msgstr "Gestionarul de descarcari web"
 
-#: tips:156
+#: tips:159
 msgid ""
 "This will be run when Mini Shell puts out string to stdout. $1 is the string."
 msgstr ""
 
-#: tips:157
+#: tips:160
 #, fuzzy
 msgid "Errout handler"
 msgstr "Eroare în gestionarul %s : %s"
 
-#: tips:158
+#: tips:161
 msgid ""
 "This will be run when Mini Shell puts out string to errout. $1 is the string."
 msgstr ""
 
-#: tips:161
+#: tips:164
 msgid ""
 "When thumbnails are turned on, each image file in a directory is loaded and "
 "a small thumbnail of it is shown."
@@ -5048,11 +5076,11 @@ msgstr ""
 "Când este activata opţiunea Monstre, fiecare fişier imagine este încarcat şi "
 "o mica monstra din el este afişta."
 
-#: tips:162
+#: tips:165
 msgid "Show image thumbnails"
 msgstr "Arata monstre din fişere imagine"
 
-#: tips:163
+#: tips:166
 msgid ""
 "This is the default setting for new windows. Use the Display menu to turn "
 "thumbnails on and off for individual windows."
@@ -5061,34 +5089,34 @@ msgstr ""
 "Afişaj pentru a activa/dezactiva aceasta opţiune pentru fiecare feresatra în "
 "parte."
 
-#: tips:164
+#: tips:167
 #, fuzzy
 msgid "Show image thumbnail for directory."
 msgstr "Arata monstre din fişere imagine"
 
-#: tips:165
+#: tips:168
 msgid ""
 "When no items in a sub-directory have a thumbnail, this process tries to "
 "create a thumbnail. If you don't like the choice, visit the sub-directory "
 "and middle-click the scan button in the toolbar to choose the first item."
 msgstr ""
 
-#: tips:166
+#: tips:169
 #, fuzzy
 msgid "Thumbnailers"
 msgstr "Monstre"
 
-#: tips:167
+#: tips:170
 msgid ""
 "Thumbnailers for additional file types can be added to the ROX-Filer system "
 "and user 'MIME-thumb' configuration directories."
 msgstr ""
 
-#: tips:168
+#: tips:171
 msgid "Thumbnails cache"
 msgstr "Depoziteaza monstrele fişierelor imagine"
 
-#: tips:169
+#: tips:172
 #, fuzzy
 msgid ""
 "To speed things up, the generated thumbnails are stored in the hidden ~/."
@@ -5099,68 +5127,68 @@ msgstr ""
 "directorul ascuns ~/.thumbnails. Apasa aici pentru a şterge aceste depozite. "
 "Ele vor fi generate când este nevoie."
 
-#: tips:170
+#: tips:173
 msgid "being left over "
 msgstr ""
 
-#: tips:171
+#: tips:174
 msgid "days"
 msgstr ""
 
-#: tips:172
+#: tips:175
 msgid "0 is all."
 msgstr ""
 
-#: tips:173
+#: tips:176
 #, fuzzy
 msgid "Thumb file size:"
 msgstr "Monstre"
 
-#: tips:174
+#: tips:177
 msgid "Small (64px)"
 msgstr ""
 
-#: tips:175
+#: tips:178
 msgid "Normal (128px)"
 msgstr ""
 
-#: tips:176
+#: tips:179
 msgid "Large (256px)"
 msgstr ""
 
-#: tips:177
+#: tips:180
 msgid "Huge (512px)"
 msgstr ""
 
-#: tips:178
+#: tips:181
 #, fuzzy
 msgid "Use JPEG for thumbnails"
 msgstr "Arata monstre din fişiere imagine"
 
-#: tips:179
+#: tips:182
 msgid ""
 "Small file size and about 4-6 times faster, but without alpha channel "
 "transparency."
 msgstr ""
 
-#: tips:180
+#: tips:183
 msgid "Purge Time for Memory Cache:"
 msgstr ""
 
-#: tips:181
+#: tips:184
 #, fuzzy
 msgid "sec"
 msgstr "Secunda"
 
-#: tips:182
+#: tips:185
 msgid "Purge Time for Memory cache. If you have an SSD, 0 is recommended"
 msgstr ""
 
-#: tips:183 tips:243
+#: tips:186 tips:246
 msgid "Pinboard"
 msgstr "Scurtaturi"
 
-#: tips:184
+#: tips:187
 msgid ""
 "When using a pinboard, you can drag files and applications onto the desktop "
 "background to create shortcuts to them."
@@ -5168,75 +5196,75 @@ msgstr ""
 "Când utilizezi scurtaturi, poţi sa tragi fişiere şi aplicaţii pe spaţiul de "
 "lucru pentru a crea scurtaturi catre ele."
 
-#: tips:185 tips:303
+#: tips:188 tips:306
 msgid "Appearance"
 msgstr "Decoraţii"
 
-#: tips:186
+#: tips:189
 msgid "Foreground:"
 msgstr "Prim plan:"
 
-#: tips:187
+#: tips:190
 msgid "Text shadow:"
 msgstr "Umbra textului:"
 
-#: tips:188
+#: tips:191
 #, fuzzy
 msgid "No shadow"
 msgstr "Umbra textului:"
 
-#: tips:189
+#: tips:192
 msgid "Thin"
 msgstr "Subţire"
 
-#: tips:190
+#: tips:193
 msgid "Thick"
 msgstr "Gros"
 
-#: tips:191
+#: tips:194
 #, fuzzy
 msgid "Text background:"
 msgstr "Fond:"
 
-#: tips:192
+#: tips:195
 msgid "Transparency:"
 msgstr ""
 
-#: tips:194
+#: tips:197
 msgid "Background:"
 msgstr "Fond:"
 
-#: tips:195
+#: tips:198
 msgid "Use custom font:"
 msgstr "Utilizeaza fontul:"
 
-#: tips:196
+#: tips:199
 msgid "The font used for the text displayed under the icons"
 msgstr "Tipul de caracter utilizat pentru textul de sub icoane"
 
-#: tips:197
+#: tips:200
 msgid "Fast scaling of images"
 msgstr ""
 
-#: tips:198
+#: tips:201
 msgid ""
 "Choose between the fast or slow method of scaling backdrop images.  The slow "
 "method can give better results."
 msgstr ""
 
-#: tips:199
+#: tips:202
 msgid "Pinboard behaviour"
 msgstr "Comportarea scurtaturilor"
 
-#: tips:200
+#: tips:203
 msgid "Single-click to open"
 msgstr "Simplu click pentru a deschide"
 
-#: tips:202
+#: tips:205
 msgid "Keep icons within screen limits"
 msgstr "Tine icoanele în limita spaţiului ecranului"
 
-#: tips:203
+#: tips:206
 msgid ""
 "If this is set, pinboard icons are always kept completely within screen "
 "limits, including the label."
@@ -5244,45 +5272,45 @@ msgstr ""
 "Când aceasta opţiune este activa, icoanele scurtaturilor sunt ţinute în "
 "limita spaţiului ecranului, incluzând şi textul de sub icoana."
 
-#: tips:204
+#: tips:207
 msgid "Icon grid step:"
 msgstr "Pasul de poziţionare al icoanelor:"
 
-#: tips:205
+#: tips:208
 msgid "Fine"
 msgstr "Fin"
 
-#: tips:206
+#: tips:209
 msgid "Use a 2-pixel grid for positioning icons on the desktop."
 msgstr ""
 "Utilizeaza un caroiaj de 2 pixeli pentru a poziţiona icoanele în apţiul de "
 "lucru."
 
-#: tips:207
+#: tips:210
 msgid "Medium"
 msgstr "Mediu"
 
-#: tips:208
+#: tips:211
 msgid "Use a 16-pixel grid for positioning icons on the desktop."
 msgstr ""
 "Utilizeaza un caroiaj de 16 pixeli pentru a poziţiona icoanele în apţiul de "
 "lucru."
 
-#: tips:209
+#: tips:212
 msgid "Coarse"
 msgstr "Larg"
 
-#: tips:210
+#: tips:213
 msgid "Use a 32-pixel grid for positioning icons on the desktop."
 msgstr ""
 "Utilizeaza un caroiaj de 32 pixeli pentru a poziţiona icoanele în apţiul de "
 "lucru."
 
-#: tips:211 tips:213
+#: tips:214 tips:216
 msgid "Iconified windows"
 msgstr "Iconificarea ferestrelor"
 
-#: tips:212
+#: tips:215
 msgid ""
 "Most window managers provide a way to iconify (or 'minimise') windows, and "
 "various programs, including ROX-Filer, can be used to display the iconified "
@@ -5292,11 +5320,11 @@ msgstr ""
 "minimiza) o ferestra, şi diferite programe, incluzând şi ROX, pot fi "
 "folosite pentru a afişa o fereastra iconificata."
 
-#: tips:214
+#: tips:217
 msgid "Show iconified windows"
 msgstr "Arata ferestrele iconificate"
 
-#: tips:215
+#: tips:218
 msgid ""
 "If this option is on, the filer will show each iconified window as a small "
 "button on the pinboard. Requires a compatible window manager, and the "
@@ -5307,11 +5335,11 @@ msgstr ""
 "aplicaţii. Este necesar un manager de ferestre compatibil şi sa fie activata "
 "barele de fişiere şi aplicaţii."
 
-#: tips:216
+#: tips:219
 msgid "Show per workspace"
 msgstr ""
 
-#: tips:217
+#: tips:220
 #, fuzzy
 msgid ""
 "If this option is on, the filer will only show iconified windows associated "
@@ -5322,39 +5350,39 @@ msgstr ""
 "aplicaţii. Este necesar un manager de ferestre compatibil şi sa fie activata "
 "barele de fişiere şi aplicaţii."
 
-#: tips:218
+#: tips:221
 msgid "Iconify to the"
 msgstr "Iconifica pe"
 
-#: tips:219
+#: tips:222
 msgid "top-left"
 msgstr "sus-stânga"
 
-#: tips:220
+#: tips:223
 msgid "top-right"
 msgstr "sus-dreapta"
 
-#: tips:221
+#: tips:224
 msgid "bottom-left"
 msgstr "jos-stânga"
 
-#: tips:222
+#: tips:225
 msgid "bottom-right"
 msgstr "jos-dreapta"
 
-#: tips:223
+#: tips:226
 msgid ", going"
 msgstr ", se duce"
 
-#: tips:224
+#: tips:227
 msgid "horizontally"
 msgstr "orizontal"
 
-#: tips:225
+#: tips:228
 msgid "vertically"
 msgstr "vertical"
 
-#: tips:226
+#: tips:229
 msgid ""
 "Sometimes the filer doesn't know about your desktop furniture and puts "
 "iconified windows under (for example) the Gnome panel. You can define a top "
@@ -5366,100 +5394,100 @@ msgstr ""
 "defini marginea superioara sau inferioara unde icoanele sa fie plasate. "
 "Managerul de fişiere ştie despre panoul propriu."
 
-#: tips:227
+#: tips:230
 msgid "Top margin"
 msgstr "Marginea superioara"
 
-#: tips:228
+#: tips:231
 msgid "Height of no-go area at top of screen."
 msgstr "Laţimea zonei superioare de excluziune."
 
-#: tips:229
+#: tips:232
 msgid "Bottom margin"
 msgstr "Marginea inferioara"
 
-#: tips:230
+#: tips:233
 msgid "Height of no-go area at bottom of screen."
 msgstr "Laţimea zonei inferioare de excluziune."
 
-#: tips:231
+#: tips:234
 #, fuzzy
 msgid "Left margin"
 msgstr "Marginea superioara"
 
-#: tips:232
+#: tips:235
 #, fuzzy
 msgid "Width of no-go area at left of screen."
 msgstr "Laţimea zonei superioare de excluziune."
 
-#: tips:233
+#: tips:236
 #, fuzzy
 msgid "Right margin"
 msgstr "Marginea inferioara"
 
-#: tips:234
+#: tips:237
 #, fuzzy
 msgid "Width of no-go area at right of screen."
 msgstr "Laţimea zonei superioare de excluziune."
 
-#: tips:235
+#: tips:238
 msgid "Desktop"
 msgstr ""
 
-#: tips:236
+#: tips:239
 msgid ""
 "When run by a session manager program (such as ROX-Session) the filer can "
 "open up a panel and/or the pinboard.  Here you configure which."
 msgstr ""
 
-#: tips:237
+#: tips:240
 #, fuzzy
 msgid "Panel only"
 msgstr "Numai imagine"
 
-#: tips:238
+#: tips:241
 #, fuzzy
 msgid "Only a panel is shown."
 msgstr "Este reprezentata numai imaginea."
 
-#: tips:239
+#: tips:242
 #, fuzzy
 msgid "Pinboard only"
 msgstr "Scurtaturi"
 
-#: tips:240
+#: tips:243
 #, fuzzy
 msgid "Only the pinboard is shown."
 msgstr "Este reprezentata numai imaginea."
 
-#: tips:241
+#: tips:244
 #, fuzzy
 msgid "Panel and pinboard"
 msgstr "Scurtaturi"
 
-#: tips:242
+#: tips:245
 msgid "Both a panel and a pinboard are shown."
 msgstr ""
 
-#: tips:244
+#: tips:247
 msgid "Enter the name of the pinboard to show here."
 msgstr ""
 
-#: tips:245
+#: tips:248
 msgid "Changes here take effect the next time the filer is run."
 msgstr ""
 
-#: tips:246
+#: tips:249
 msgid ""
 "The session manager activates these options by\n"
 "using the -S or --rox-session argument to rox."
 msgstr ""
 
-#: tips:247
+#: tips:250
 msgid "Action windows"
 msgstr "Ferestrele de acţiune"
 
-#: tips:248
+#: tips:251
 msgid ""
 "Action windows appear when you start a background\n"
 "operation, such as copying or deleting some files."
@@ -5467,115 +5495,115 @@ msgstr ""
 "Ferestrele de acţiune apar când se lanseaza o operaţie\n"
 "în fundal, ca de exemplu copierea sau ştergerea fişierelor."
 
-#: tips:249
+#: tips:252
 msgid "Auto-start (Quiet) these actions"
 msgstr "Arata fara dialoguri aceste ferestre"
 
-#: tips:251
+#: tips:254
 msgid "Copy files without confirming first."
 msgstr "Copiaza fişierele fara a confirma la început."
 
-#: tips:253
+#: tips:256
 msgid "Move files without confirming first."
 msgstr "Muta fişierele fara a confirma la început."
 
-#: tips:255
+#: tips:258
 msgid "Create links to files without confirming first."
 msgstr "Creaza legaturi între fişiere fara a confirma la început."
 
-#: tips:257
+#: tips:260
 msgid "Delete files without confirming first."
 msgstr "Sterge fişierele fara a confirma la început."
 
-#: tips:258
+#: tips:261
 msgid "Mount"
 msgstr "Monteaza"
 
-#: tips:259
+#: tips:262
 msgid "Mount and unmount filesystems without confirming first."
 msgstr ""
 "Monteaza şi demonteaza sistemele de fişiere fara a confirma la început."
 
-#: tips:260
+#: tips:263
 msgid "Default settings"
 msgstr "Opţiuni implicite"
 
-#: tips:261
+#: tips:264
 #, fuzzy
 msgid "Force Del"
 msgstr "Forţeaza"
 
-#: tips:262
+#: tips:265
 msgid "Don't confirm deletion of non-writeable items."
 msgstr "Nu confirma ştergerea elementelor care nu se pot scrie."
 
-#: tips:264
+#: tips:267
 msgid "Don't display so much information in the message area."
 msgstr "Afişeaza informaţii minime în aria de mesaje."
 
-#: tips:266
+#: tips:269
 msgid "Also change contents of subdirectories."
 msgstr "Schimba şi conţinutul subdirectoarelor."
 
-#: tips:273
+#: tips:276
 #, fuzzy
 msgid "Mount commands"
 msgstr "Punct de montare"
 
-#: tips:274
+#: tips:277
 #, fuzzy
 msgid "Mount command"
 msgstr "Punct de montare"
 
-#: tips:275
+#: tips:278
 msgid "The command used to mount a filesystem. If unsure, use \"mount\"."
 msgstr ""
 
-#: tips:276
+#: tips:279
 #, fuzzy
 msgid "Unmount command"
 msgstr "Demonteaza"
 
-#: tips:277
+#: tips:280
 msgid ""
 "The command used to unmount a filesystem. If unsure, use \"umount\" (yes, "
 "without the first \"n\")."
 msgstr ""
 
-#: tips:278
+#: tips:281
 #, fuzzy
 msgid "Eject command"
 msgstr "Comanda:"
 
-#: tips:279
+#: tips:282
 msgid "The command used to eject removable media. If unsure, use \"eject\"."
 msgstr ""
 
-#: tips:280
+#: tips:283
 msgid "Wink"
 msgstr ""
 
-#: tips:281
+#: tips:284
 msgid "Wink last move/copy/linked item"
 msgstr ""
 
-#: tips:282
+#: tips:285
 msgid "Briefly flash the target item."
 msgstr ""
 
-#: tips:283
+#: tips:286
 msgid "Drag and Drop"
 msgstr "Trage şi elibereaza"
 
-#: tips:284
+#: tips:287
 msgid "Dragging to icons"
 msgstr "Trage pe icoane"
 
-#: tips:285
+#: tips:288
 msgid "Allow dragging to icons in filer windows"
 msgstr "Permite tragerea pe icoane în managerul de fişiere"
 
-#: tips:286
+#: tips:289
 msgid ""
 "When this is on you can drag a file over a sub-directory or program in a "
 "filer window. The item will highlight when you do this and dropping the file "
@@ -5586,11 +5614,11 @@ msgstr ""
 "când faci asta şi şi eliberând-ul el vafi pus în director, ori încarcat în "
 "program."
 
-#: tips:287
+#: tips:290
 msgid "Directories spring open"
 msgstr "Directoarele simuleaza o selectare"
 
-#: tips:288
+#: tips:291
 msgid ""
 "This option, which requires the above option to be turned on too, causes the "
 "highlighted directory to 'spring open' after the file is held over it for a "
@@ -5600,15 +5628,15 @@ msgstr ""
 "directorelor sa simuleze o selectare când fişierul este ţinut peste ele o "
 "scurta perioada de timp."
 
-#: tips:289
+#: tips:292
 msgid "Spring delay:"
 msgstr "Intârzierea la simulare:"
 
-#: tips:290
+#: tips:293
 msgid "ms"
 msgstr "ms"
 
-#: tips:291
+#: tips:294
 msgid ""
 "This option sets how long, in ms, you must hold a file over a directory "
 "before it will spring open. The above option must be turned on for this to "
@@ -5617,33 +5645,33 @@ msgstr ""
 "Aceasta opţiune seteaza cât timp, în ms, trebuie ţinut un fişier deasupra "
 "unui director înainte ca acesta sa simuleze o selecţie."
 
-#: tips:292
+#: tips:295
 msgid "When dragging files with the left mouse button"
 msgstr "Când trageţi fişierele cu butonul din stânga al mouse-ului"
 
-#: tips:293 tips:297
+#: tips:296 tips:300
 msgid "Show a menu of possible actions"
 msgstr "Arata un meniu al posibilelor acţiuni"
 
-#: tips:294
+#: tips:297
 msgid "Copy the files"
 msgstr "Copiaza fişierele"
 
-#: tips:295
+#: tips:298
 msgid ""
 "Note that you can still get the menu to appear, by dragging with Alt held "
 "down."
 msgstr "Se poate face ca meniul sa apara, tragând cu tasta Alt ţinuta apasata."
 
-#: tips:296
+#: tips:299
 msgid "When dragging files with the middle mouse button"
 msgstr "Când trageţi fişierele cu butonul din mijloc al mouse-ului"
 
-#: tips:298
+#: tips:301
 msgid "Move the files"
 msgstr "Muta fişierele"
 
-#: tips:299
+#: tips:302
 msgid ""
 "Note that you can still get the menu to appear, by dragging with the left "
 "button and holding down the Alt key."
@@ -5651,11 +5679,11 @@ msgstr ""
 "Se poate face ca meniul sa apara, tragând cu butonul din stânga al mouse-"
 "ului şi cu tasta Alt ţinuta apasata. "
 
-#: tips:300
+#: tips:303
 msgid "Download handler"
 msgstr "Gestionarul de descarcari web"
 
-#: tips:301
+#: tips:304
 msgid ""
 "When you drag a file from a web browser or other remote source, this program "
 "will be run to download it. $1 is the URI dragged to the filer, and the "
@@ -5663,27 +5691,27 @@ msgid ""
 "xterm -e wget $1"
 msgstr ""
 
-#: tips:302
+#: tips:305
 msgid "Menus"
 msgstr "Meniu"
 
-#: tips:304
+#: tips:307
 msgid "Size of icons in menus:"
 msgstr "Dimensiunea icoanelor în meniu:"
 
-#: tips:305
+#: tips:308
 msgid "No Icons"
 msgstr "Fara icoane"
 
-#: tips:309
+#: tips:312
 msgid "Behaviour"
 msgstr "Comportament"
 
-#: tips:310
+#: tips:313
 msgid "File menu on right-click"
 msgstr "Meniul Fişier la click cu butonul din dreapta"
 
-#: tips:311
+#: tips:314
 msgid ""
 "Show the File menu instead of the main menu when right-clicking with files "
 "selected (the main menu can be accessed by holding down Control)."
@@ -5692,30 +5720,30 @@ msgstr ""
 "din dreapta pe un fişier selectat (meniul principal poate fi accesat ţinând "
 "tasta Ctrl apasata)."
 
-#: tips:312
+#: tips:315
 #, fuzzy
 msgid "Terminal emulator program"
 msgstr "Programul pentru Ť Xterm aici ť"
 
-#: tips:313
+#: tips:316
 #, fuzzy
 msgid "The program to launch when you choose `Terminal Here' from the menu."
 msgstr ""
 "Programul care va fi lansat când se alega opţiunea Ť Xterm aici ť din meniu."
 
-#: tips:314
+#: tips:317
 msgid "Keyboard shortcuts"
 msgstr "Scurtaturi pentru tastatura"
 
-#: tips:315
+#: tips:318
 msgid "Types"
 msgstr "Tipuri"
 
-#: tips:316
+#: tips:319
 msgid "MIME types"
 msgstr "Tipul MIME"
 
-#: tips:317
+#: tips:320
 #, fuzzy
 msgid ""
 "The filer uses a set of rules to work out the correct MIME type for each "
@@ -5728,28 +5756,28 @@ msgstr ""
 "\n"
 "http://rox.sourceforge.net/mime_editor.html"
 
-#: tips:318
+#: tips:321
 msgid "Edit MIME rules"
 msgstr ""
 
-#: tips:319
+#: tips:322
 #, fuzzy
 msgid "Themes"
 msgstr "Data & timp"
 
-#: tips:320
+#: tips:323
 msgid "Icon theme"
 msgstr "Tema icoanelor"
 
-#: tips:321
+#: tips:324
 msgid "Only themes that provide icons for MIME types are listed."
 msgstr ""
 
-#: tips:322
+#: tips:325
 msgid "Themes should be placed inside the ~/.icons directory."
 msgstr "Temele trebuie plasate în directorul ~/.icons."
 
-#: tips:323
+#: tips:326
 msgid ""
 "Use the 'Set Icon...' dialog box to set the icon for each MIME type. Note "
 "that icons set this way override those from the selected theme."
@@ -5757,40 +5785,40 @@ msgstr ""
 "Utilizeaza ferestra de dialog 'Seteaza icoana...'pentru a seta icoana pentru "
 "fiecare tip MIME. Aceste setari vor suprascrie setarile din tema selectata."
 
-#: tips:324
+#: tips:327
 msgid "Colours"
 msgstr "Culori"
 
-#: tips:325
+#: tips:328
 msgid "File type colours"
 msgstr "Tipul fişierelor prin culori"
 
-#: tips:326
+#: tips:329
 msgid "Colour files based on their types"
 msgstr "Coloreaza fişierele dupa tipul lor"
 
-#: tips:327
+#: tips:330
 msgid "Filenames (and details) are coloured according to the file's type."
 msgstr ""
 "Numele fişierelor (şi detaliile) sunt colorate în concordanţa cu tipul lor"
 
-#: tips:328
+#: tips:331
 msgid "Directory:"
 msgstr "Director:"
 
-#: tips:329
+#: tips:332
 msgid "Regular file:"
 msgstr "Fişier normal:"
 
-#: tips:330
+#: tips:333
 msgid "Pipe:"
 msgstr "Fişier ţeava:"
 
-#: tips:331
+#: tips:334
 msgid "Socket:"
 msgstr "Socket:"
 
-#: tips:333
+#: tips:336
 msgid ""
 "Error, such as a symlink which points to a non-existant file, or a file "
 "which the filer does not have permission to examine."
@@ -5798,19 +5826,19 @@ msgstr ""
 "Eroare, posibil o legatura care are ca destinaţie un fişier neexistent, ori "
 "un fişier pe care managerul de fişiere nu are permisiunea sa-l examineze."
 
-#: tips:334
+#: tips:337
 msgid "Character device:"
 msgstr "Dispozitiv caracter:"
 
-#: tips:335
+#: tips:338
 msgid "Block device:"
 msgstr "Dispozitiv bloc:"
 
-#: tips:336
+#: tips:339
 msgid "Door:"
 msgstr "Fişier poarta:"
 
-#: tips:337
+#: tips:340
 msgid ""
 "Door files are a bit like sockets or pipes, and have only been seen on "
 "Solaris."
@@ -5818,75 +5846,75 @@ msgstr ""
 "Fişierele poarta seamana puţin cu socket-urile sau fişierele ţeava, "
 "darexista numai în sistemul de operare Solaris."
 
-#: tips:338
+#: tips:341
 msgid "Executable file:"
 msgstr "Fişier executabil:"
 
-#: tips:339
+#: tips:342
 msgid "Application directory:"
 msgstr "Directorul aplicaţie:"
 
-#: tips:340
+#: tips:343
 msgid "Unknown type:"
 msgstr "Tip necunoscut:"
 
-#: tips:341
+#: tips:344
 #, fuzzy
 msgid "Background colour"
 msgstr "Fond:"
 
-#: tips:342
+#: tips:345
 #, fuzzy
 msgid "Use custom background colour:"
 msgstr "Utilizeaza fontul:"
 
-#: tips:343 ../Templates.ui.h:14
+#: tips:346 ../Templates.ui.h:14
 #, fuzzy
 msgid "Transparency"
 msgstr "Traducere"
 
-#: tips:344
+#: tips:347
 #, fuzzy
 msgid "Icon View:"
 msgstr "Afişeaza sub forma de icoane"
 
-#: tips:346
+#: tips:349
 msgid ""
 "This depends on your environment. Basically if your windows have shadows, "
 "then they can also be transparent."
 msgstr ""
 
-#: tips:347
+#: tips:350
 msgid "Stylesheet"
 msgstr ""
 
-#: tips:348
+#: tips:351
 msgid "Reload stylesheet"
 msgstr ""
 
-#: tips:349
+#: tips:352
 msgid "Compatibility"
 msgstr "Compatibilitate"
 
-#: tips:350
+#: tips:353
 msgid "Command line program"
 msgstr ""
 
-#: tips:351
+#: tips:354
 msgid "Make script"
 msgstr ""
 
-#: tips:352
+#: tips:355
 msgid "Window manager problems"
 msgstr "Probleme ale managerului de ferestre"
 
-#: tips:353
+#: tips:356
 msgid "Override window manager control of the pinboard and panels"
 msgstr ""
 "Intareste controlul managerului de fişiere asupra scurtaturilor şi a "
 "panourilor de fişiere şi aplicaţii"
 
-#: tips:354
+#: tips:357
 msgid ""
 "Some window managers don't support the new Extended Window Manager Hints "
 "system, and so treat the pinboard and panels like normal windows. Turn this "
@@ -5901,13 +5929,13 @@ msgstr ""
 "bara de titlu sau alte decoraţiuni în jurul ferestrei sau apare în lista de "
 "ferestre."
 
-#: tips:355
+#: tips:358
 msgid "Pass all backdrop mouse clicks to window manager"
 msgstr ""
 "Redirecţioneaza toate click-urile de fundal ale mouse-ului catre managerul "
 "de fişiere"
 
-#: tips:356
+#: tips:359
 msgid ""
 "Normally, right clicking on the desktop background will open the pinboard "
 "menu and left clicking will clear the selection. Turn this on to forward the "
@@ -5918,11 +5946,11 @@ msgstr ""
 "selecţia. Activeaza aceasta opţiune pentru a redirecţiona mesajele catre "
 "managerul de fişiere. Click-urile pe icoane nu vor fi redirecţionate."
 
-#: tips:357
+#: tips:360
 msgid "Blackbox root menus hack"
 msgstr "Inbunataţiri ale meniului radacina Blackbox"
 
-#: tips:358
+#: tips:361
 msgid ""
 "Blackbox, Fluxbox and similar window managers do not yet work well with the "
 "ROX-Filer pinboard. This option enables some workarounds. These window "
@@ -5935,48 +5963,48 @@ msgstr ""
 "comportamentul în versiunile ulterioare, aşa ca aceasta opţiune nu va mai fi "
 "necesara."
 
-#: tips:359
+#: tips:362
 msgid "Panel is a 'dock'"
 msgstr ""
 
-#: tips:360
+#: tips:363
 msgid ""
 "Makes sure panels stay against screen edges. Disable this option if the "
 "panel stays above other windows against your wishes. Requires a restart to "
 "take effect."
 msgstr ""
 
-#: tips:361
+#: tips:364
 #, fuzzy
 msgid "Panel stays on top"
 msgstr "Stilul panoului"
 
-#: tips:362
+#: tips:365
 msgid ""
 "Keeps the panel above other windows. Enable this option to make sure the "
 "dock option works correctly in some versions of compiz. May require a "
 "restart to take effect."
 msgstr ""
 
-#: tips:363
+#: tips:366
 msgid "Panel confined to work area"
 msgstr ""
 
-#: tips:364
+#: tips:367
 msgid ""
 "Keeps the panel confined to the work area specified by the Extended Window "
 "Manager Specification. Applies to new panels."
 msgstr ""
 
-#: tips:365
+#: tips:368
 msgid "Drag and drop"
 msgstr "Trage şi elibereaza"
 
-#: tips:366
+#: tips:369
 msgid "Don't use hostnames"
 msgstr "Nu utiliza numele gazdei"
 
-#: tips:367
+#: tips:370
 msgid ""
 "Some older applications don't support XDND fully and may need to have this "
 "option turned on. Use this if dragging files to an application shows a + "
@@ -5987,12 +6015,12 @@ msgstr ""
 "fişier intr-o aplicaţie, apare semnul + langa indicatorului mouse-ului, dar "
 "acţiunea nu \"produce\" nimic."
 
-#: tips:369
+#: tips:372
 #, fuzzy
 msgid "Don't use extended attributes"
 msgstr "Nu utiliza numele gazdei"
 
-#: tips:370
+#: tips:373
 msgid ""
 "This disables the use of extended attributes available in newer operating "
 "systems and file systems.  With this option set the 'Set Type' menu entry is "
@@ -6000,52 +6028,52 @@ msgid ""
 "the properties window does not report extended attributes."
 msgstr ""
 
-#: tips:371
+#: tips:374
 #, fuzzy
 msgid "Fast string width"
 msgstr "Fereastra cu dimensiunea cea mai mare:"
 
-#: tips:372
+#: tips:375
 msgid "Enable this to compute label sizes faster in small-icon mode."
 msgstr ""
 
-#: tips:373
+#: tips:376
 msgid "Purge Dir Cache"
 msgstr ""
 
-#: tips:374
+#: tips:377
 msgid "Don't check this if you haven't problems with RAM."
 msgstr ""
 
-#: tips:375
+#: tips:378
 msgid "Take control of window move on auto-resize"
 msgstr ""
 
-#: tips:376
+#: tips:379
 msgid ""
 "When this is on, rox rather than the window manager, handles window move. "
 "When this is off, pointer warp on auto-move is disabled."
 msgstr ""
 
-#: tips:377
+#: tips:380
 #, fuzzy
 msgid "Bottom gap:"
 msgstr "Marginea inferioara"
 
-#: tips:379 tips:382
+#: tips:382 tips:385
 msgid ""
 "For the overridden auto-move in the auto-resize and the display settings."
 msgstr ""
 
-#: tips:380
+#: tips:383
 msgid "Right gap:"
 msgstr ""
 
-#: tips:383
+#: tips:386
 msgid "Disable pointer warp"
 msgstr ""
 
-#: tips:384
+#: tips:387
 msgid ""
 "Check this if you don't want your mouse pointer to be moved on window shrink/"
 "auto-move."

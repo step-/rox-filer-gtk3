@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ROX-Filer 2.1.5\n"
 "Report-Msgid-Bugs-To: <https://github.com/step-/rox-filer-gtk3/issues>\n"
-"POT-Creation-Date: 2026-12-09 09:41+0100\n"
+"POT-Creation-Date: 2026-12-27 22:27+0100\n"
 "PO-Revision-Date: 2005-02-23 17:11+0100\n"
 "Last-Translator: Christan D. Storgaard <dannieglitter@gmail.com>\n"
 "Language-Team: Danish <dansk@klid.dk>\n"
@@ -20,7 +20,7 @@ msgstr ""
 msgid "<src>"
 msgstr ""
 
-#: abox.c:212 bulk_rename.c:81 filer.c:5091 gtksavebox.c:300 gui_support.c:196
+#: abox.c:212 bulk_rename.c:81 filer.c:5092 gtksavebox.c:300 gui_support.c:196
 #: icon.c:923
 #, fuzzy
 msgid "_Cancel"
@@ -30,7 +30,7 @@ msgstr "Fortryd"
 msgid "Cancel remaining operations"
 msgstr ""
 
-#: abox.c:216 bookmarks.c:249 gui_support.c:200 infobox.c:142 menu.c:3816
+#: abox.c:216 bookmarks.c:249 gui_support.c:200 infobox.c:142 menu.c:3835
 #: pinboard.c:850 type.c:1273 usericons.c:506 xtypes.c:873
 #, fuzzy
 msgid "_Close"
@@ -100,11 +100,11 @@ msgstr "Fejl under skabning af: '%s': %s"
 msgid "Export results"
 msgstr ""
 
-#: abox.c:782 infobox.c:882 tips:54 tips:116
+#: abox.c:782 infobox.c:882 tips:54 tips:119
 msgid "Name"
 msgstr "Navn"
 
-#: abox.c:788 menu.c:1149
+#: abox.c:788 menu.c:1165
 msgid "Directory"
 msgstr "Mappe"
 
@@ -652,7 +652,7 @@ msgstr "!'%s' er en symbolsk lænke\n"
 msgid "You need to select some items to search through"
 msgstr "Du skal vælge nogle ting at gennemsøge"
 
-#: action.c:2380 menu.c:1040
+#: action.c:2380 menu.c:1055
 msgid "Find"
 msgstr "Find"
 
@@ -674,7 +674,7 @@ msgstr ""
 "ROX-Filer understøtter desværre endnu ikke monterings-punkter under dit "
 "system."
 
-#: action.c:2493 menu.c:1005 tips:256
+#: action.c:2493 menu.c:1020 tips:259
 msgid "Delete"
 msgstr "Slet"
 
@@ -687,7 +687,7 @@ msgid "Don't confirm deletion of non-writeable items"
 msgstr "Spørg ikke igen omkring sletning af ikke-skrivbare objekter."
 
 #: action.c:2510 action.c:2572 action.c:2638 action.c:2729 action.c:2787
-#: tips:263
+#: tips:266
 msgid "Brief"
 msgstr "Kort"
 
@@ -719,7 +719,7 @@ msgstr "go-rwx (Privat - kun ejer adgang)"
 msgid "go=u-w (Public access, not write)"
 msgstr "go=u-w (Offentlig adgang, ikke skrivbar)"
 
-#: action.c:2557 menu.c:1035 tips:79 tips:122
+#: action.c:2557 menu.c:1050 tips:82 tips:125
 msgid "Permissions"
 msgstr "Tilladdelser"
 
@@ -727,7 +727,7 @@ msgstr "Tilladdelser"
 msgid "Don't list processed files"
 msgstr "Oprems ikke bearbejdede filer "
 
-#: action.c:2575 action.c:2641 tips:265
+#: action.c:2575 action.c:2641 tips:268
 msgid "Recurse"
 msgstr "Rekursivt"
 
@@ -755,7 +755,7 @@ msgstr "Ændr indholdet af undermapper"
 msgid "Type:"
 msgstr "Type:"
 
-#: action.c:2696 dnd.c:1201 menu.c:991 tips:250
+#: action.c:2696 dnd.c:1201 menu.c:1006 tips:253
 msgid "Copy"
 msgstr "Kopier"
 
@@ -764,29 +764,29 @@ msgstr "Kopier"
 msgid "Don't confirm over-write."
 msgstr "Kræv ikke bekræftelse for hver handling"
 
-#: action.c:2717 action.c:2775 tips:271
+#: action.c:2717 action.c:2775 tips:274
 msgid "Ignore Older"
 msgstr ""
 
-#: action.c:2718 action.c:2776 tips:272
+#: action.c:2718 action.c:2776 tips:275
 #, fuzzy
 msgid "Silently ignore if source is older than destination."
 msgstr "Overskriv kun hvis kilden er nyere end destinationen."
 
-#: action.c:2721 action.c:2779 tips:269
+#: action.c:2721 action.c:2779 tips:272
 msgid "Newer"
 msgstr "Nyere"
 
-#: action.c:2722 action.c:2780 tips:270
+#: action.c:2722 action.c:2780 tips:273
 #, fuzzy
 msgid "Always over-write if source is newer than destination."
 msgstr "Overskriv kun hvis kilden er nyere end destinationen."
 
-#: action.c:2725 action.c:2783 tips:267
+#: action.c:2725 action.c:2783 tips:270
 msgid "Merge"
 msgstr ""
 
-#: action.c:2726 action.c:2784 tips:268
+#: action.c:2726 action.c:2784 tips:271
 #, fuzzy
 msgid "Always merge directories."
 msgstr "mapper"
@@ -795,7 +795,7 @@ msgstr "mapper"
 msgid "Only log directories as they are copied"
 msgstr "Lav kun log over mapper efterhånden som de bliver kopieret"
 
-#: action.c:2754 dnd.c:1202 tips:252
+#: action.c:2754 dnd.c:1202 tips:255
 msgid "Move"
 msgstr "Flyt"
 
@@ -803,11 +803,11 @@ msgstr "Flyt"
 msgid "Don't log each file as it is moved"
 msgstr "Lav ikke log over filer der bliver flyttet"
 
-#: action.c:2811 tips:254
+#: action.c:2811 tips:257
 msgid "Link"
 msgstr "Lav Lænke"
 
-#: action.c:2837 appmenu.c:175 appmenu.c:247 filer.c:994 infobox.c:1166
+#: action.c:2837 appmenu.c:175 appmenu.c:247 filer.c:995 infobox.c:1166
 msgid "Eject"
 msgstr "Skub ud"
 
@@ -839,7 +839,7 @@ msgstr ""
 " vil påvirke nogle objekter på opslagstavlen eller panelet - virkelig slette "
 "dem?"
 
-#: appmenu.c:162 menu.c:989
+#: appmenu.c:162 menu.c:1004
 #, fuzzy
 msgid "_Send To..."
 msgstr "Send til..."
@@ -848,7 +848,7 @@ msgstr "Send til..."
 msgid "<missing label>"
 msgstr "<manglende titel>"
 
-#: appmenu.c:517 menu.c:3101
+#: appmenu.c:517 menu.c:3120
 #, fuzzy
 msgid "Customise..."
 msgstr "Indstil"
@@ -871,7 +871,7 @@ msgstr "Tittel"
 msgid "Path"
 msgstr "Sti"
 
-#: bookmarks.c:373 filer.c:5096 gui_support.c:198 usericons.c:359
+#: bookmarks.c:373 filer.c:5097 gui_support.c:198 usericons.c:359
 #, fuzzy
 msgid "_Delete"
 msgstr "Slet"
@@ -1098,35 +1098,35 @@ msgstr "Kan ikke få info om mappen: %s"
 msgid "Can't open directory: %s"
 msgstr "Kan ikke åbne mappen: %s"
 
-#: display.c:696 tips:59 tips:120
+#: display.c:726 tips:60 tips:123
 msgid "Size"
 msgstr "Størrelse"
 
-#: display.c:697
+#: display.c:727
 msgid "┤"
 msgstr ""
 
-#: display.c:698
+#: display.c:728
 msgid "┐"
 msgstr ""
 
-#: display.c:699
+#: display.c:729
 msgid "┘"
 msgstr ""
 
-#: display.c:701
+#: display.c:731
 msgid "├"
 msgstr ""
 
-#: display.c:701
+#: display.c:731
 msgid "┌"
 msgstr ""
 
-#: display.c:702
+#: display.c:732
 msgid "┼"
 msgstr ""
 
-#: display.c:983
+#: display.c:1013
 #, c-format
 msgid "lstat(2) failed: %s"
 msgstr "lstat(2) mislykkedes: %s"
@@ -1214,14 +1214,14 @@ msgid ""
 msgstr ""
 "Kan ikke få dataen fra anden maskine (application/octet-stream ikke givet)"
 
-#: dnd.c:1111 menu.c:4022
+#: dnd.c:1111 menu.c:4041
 msgid ""
 "Some of these files are on a different machine - they will be ignored - sorry"
 msgstr ""
 "Nogle af disse filer er på en anden maskine - de vil blive ignoreret - "
 "desværre"
 
-#: dnd.c:1120 menu.c:4030
+#: dnd.c:1120 menu.c:4049
 msgid ""
 "None of these files are on the local machine - I can't operate on multiple "
 "remote files - sorry."
@@ -1233,7 +1233,7 @@ msgstr ""
 msgid "Unknown action requested"
 msgstr "Ukendt handling anmodet"
 
-#: dnd.c:1145 menu.c:4048
+#: dnd.c:1145 menu.c:4067
 #, c-format
 msgid "Error getting file list: %s"
 msgstr "Fejl uder hentning af fil-liste: %s"
@@ -1297,7 +1297,7 @@ msgstr ""
 "Kan ikke få adgang til '%s':\n"
 "%s"
 
-#: filer.c:804
+#: filer.c:805
 #, c-format
 msgid ""
 "Error scanning '%s':\n"
@@ -1306,7 +1306,7 @@ msgstr ""
 "Fejl under scanning af '%s':\n"
 "%s\n"
 
-#: filer.c:968
+#: filer.c:969
 msgid ""
 "Do you want to unmount this device?\n"
 "\n"
@@ -1316,20 +1316,20 @@ msgstr ""
 "\n"
 "Ved at afmontere en enhed er det sikkert at fjerne disken."
 
-#: filer.c:972 filer.c:987 infobox.c:1164 menu.c:1699
+#: filer.c:973 filer.c:988 infobox.c:1164 menu.c:1718
 msgid "Unmount"
 msgstr "Afmontér"
 
-#: filer.c:974
+#: filer.c:975
 msgid "Perform the same action in future for this mount point"
 msgstr ""
 
-#: filer.c:981
+#: filer.c:982
 #, fuzzy
 msgid "No change"
 msgstr "Intet"
 
-#: filer.c:1612
+#: filer.c:1613
 #, fuzzy, c-format
 msgid ""
 "Group %s is not set. Select some files and press Ctrl+%s to set the group. "
@@ -1339,7 +1339,7 @@ msgstr ""
 "Gruppen %s er ikke sat. Vælg nogle filer og tryk Ctrl+%s for at huske "
 "gruppen. Tryk %s alene for at genvælge filerne senere."
 
-#: filer.c:1618
+#: filer.c:1619
 #, fuzzy, c-format
 msgid ""
 "Group %s is not set. Select some files and press Ctrl+%s to set the group. "
@@ -1349,149 +1349,149 @@ msgstr ""
 "Gruppen %s er ikke sat. Vælg nogle filer og tryk Ctrl+%s for at huske "
 "gruppen. Tryk %s alene for at genvælge filerne senere."
 
-#: filer.c:3020
+#: filer.c:3021
 msgid "A"
 msgstr ""
 
-#: filer.c:3021 filer.c:3033
+#: filer.c:3022 filer.c:3034
 msgid "!"
 msgstr ""
 
-#: filer.c:3024 find.c:924
+#: filer.c:3025 find.c:924
 msgid "G"
 msgstr ""
 
-#: filer.c:3029
+#: filer.c:3030
 msgid "S"
 msgstr "K"
 
-#: filer.c:3034
+#: filer.c:3035
 msgid "T"
 msgstr "M"
 
-#: filer.c:3035
+#: filer.c:3036
 msgid "D"
 msgstr ""
 
-#: filer.c:3036
+#: filer.c:3037
 msgid "F"
 msgstr ""
 
-#: filer.c:3046
+#: filer.c:3047
 msgid "ALL, "
 msgstr ""
 
-#: filer.c:3046
+#: filer.c:3047
 msgid "Not ALL, "
 msgstr ""
 
-#: filer.c:3051
+#: filer.c:3052
 #, c-format
 msgid "Glob (%s), "
 msgstr ""
 
-#: filer.c:3059
+#: filer.c:3060
 msgid "Scanning, "
 msgstr "Scanner, "
 
-#: filer.c:3062
+#: filer.c:3063
 msgid "Thumbs, "
 msgstr "Thumbs, "
 
-#: filer.c:3062
+#: filer.c:3063
 #, fuzzy
 msgid "Not Thumbs, "
 msgstr "Thumbs, "
 
-#: filer.c:3063
+#: filer.c:3064
 msgid "Dirs only, "
 msgstr ""
 
-#: filer.c:3064
+#: filer.c:3065
 msgid "Files only, "
 msgstr ""
 
-#: filer.c:3534
+#: filer.c:3535
 msgid "Symbolic link to "
 msgstr "Symbolsk lænke til "
 
-#: filer.c:3587
+#: filer.c:3588
 msgid "This filename is not valid UTF-8. You should rename it.\n"
 msgstr "Dette filnavn er ikke i korrekt UTF-8. Du bør omdøbe den.\n"
 
-#: filer.c:4018 menu.c:4209
+#: filer.c:4019 menu.c:4228
 msgid "Item no longer exists!"
 msgstr "Objektet eksisterer ikke længere!"
 
-#: filer.c:4850
+#: filer.c:4851
 msgid "▼"
 msgstr ""
 
-#: filer.c:4850
+#: filer.c:4851
 msgid "▽"
 msgstr ""
 
-#: filer.c:4861
+#: filer.c:4862
 msgid "▷"
 msgstr ""
 
-#: filer.c:4861
+#: filer.c:4862
 msgid "▶"
 msgstr ""
 
-#: filer.c:5100 icon.c:925 options.c:975
+#: filer.c:5101 icon.c:925 options.c:975
 #, fuzzy
 msgid "_OK"
 msgstr "OK"
 
-#: filer.c:5109
+#: filer.c:5110
 msgid "Select display properties to save"
 msgstr "Vælg hvilke visnings-indstillinger der skal gemmes"
 
-#: filer.c:5114
+#: filer.c:5115
 msgid "<b>Save display settings for parent directory/*</b>"
 msgstr ""
 
-#: filer.c:5115
+#: filer.c:5116
 msgid "<b>Save display settings for directory</b>"
 msgstr ""
 
-#: filer.c:5122
+#: filer.c:5123
 #, fuzzy
 msgid "Select settings to save"
 msgstr "Vælg hvilke visnings-indstillinger der skal gemmes"
 
-#: filer.c:5129
+#: filer.c:5130
 msgid "Position"
 msgstr "Position"
 
-#: filer.c:5134
+#: filer.c:5135
 #, fuzzy
 msgid "Window size"
 msgstr "Vindues-størrelse grænse"
 
-#: filer.c:5139
+#: filer.c:5140
 msgid "Show hidden"
 msgstr "Vis skjulte"
 
-#: filer.c:5145
+#: filer.c:5146
 #, fuzzy
 msgid "Display style (Icon size)"
 msgstr "Visnings-stil"
 
-#: filer.c:5151
+#: filer.c:5152
 msgid "Sort type and order"
 msgstr "Sorterings-type og rækkefølge"
 
-#: filer.c:5156
+#: filer.c:5157
 msgid "Details"
 msgstr "Detaljer"
 
-#: filer.c:5161 tips:159 tips:160
+#: filer.c:5162 tips:162 tips:163
 msgid "Thumbnails"
 msgstr "Miniature"
 
-#: filer.c:5167
+#: filer.c:5168
 msgid "Filter"
 msgstr "Filter"
 
@@ -1804,7 +1804,7 @@ msgstr ""
 msgid "(click to set)"
 msgstr "(klik for at sætte)"
 
-#: icon.c:298 log.c:111 menu.c:1519
+#: icon.c:298 log.c:111 menu.c:1538
 #, c-format
 msgid "%s '%s'"
 msgstr "%s-'%s'"
@@ -1834,7 +1834,7 @@ msgstr ""
 msgid "You must open the menu over an item"
 msgstr "Du skal åbne menuen over et objekt"
 
-#: icon.c:696 menu.c:2212
+#: icon.c:696 menu.c:2231
 msgid "You can only set the run action for a regular file"
 msgstr "Du kan kun sætte kør hændelsen for en normal fil"
 
@@ -1880,23 +1880,23 @@ msgstr ""
 msgid "_ROX-Filer"
 msgstr "ROX-Filer"
 
-#: icon.c:1404 menu.c:1198
+#: icon.c:1404 menu.c:1215
 msgid "About ROX-Filer..."
 msgstr "Om ROX-Filer..."
 
-#: icon.c:1405 menu.c:1200
+#: icon.c:1405 menu.c:1217
 msgid "Show Help Files"
 msgstr "Vis Hjælpe-filer"
 
-#: icon.c:1406 menu.c:1203
+#: icon.c:1406 menu.c:1220
 msgid "Manual"
 msgstr "Manual"
 
-#: icon.c:1408 menu.c:1143
+#: icon.c:1408 menu.c:1159
 msgid "Options..."
 msgstr "Indstillinger..."
 
-#: icon.c:1409 menu.c:1160
+#: icon.c:1409 menu.c:1176
 msgid "Home Directory"
 msgstr "Hjemme-mappen"
 
@@ -1904,19 +1904,19 @@ msgstr "Hjemme-mappen"
 msgid "File"
 msgstr "Fil"
 
-#: icon.c:1413 menu.c:1010 menu.c:1715
+#: icon.c:1413 menu.c:1025 menu.c:1734
 msgid "Shift Open"
 msgstr "Shift Åben"
 
-#: icon.c:1414 menu.c:1027
+#: icon.c:1414 menu.c:1042
 msgid "Properties"
 msgstr "Egenskaber"
 
-#: icon.c:1415 menu.c:1017
+#: icon.c:1415 menu.c:1032
 msgid "Set Run Action..."
 msgstr "Sæt Kør Hændelse..."
 
-#: icon.c:1416 menu.c:1020
+#: icon.c:1416 menu.c:1035
 msgid "Set Icon..."
 msgstr "Definer Ikon..."
 
@@ -1937,7 +1937,7 @@ msgstr "Er du sikker på at du vil åbne %d vinduer?"
 msgid "Show Info"
 msgstr "Vis Info"
 
-#: infobox.c:139 menu.c:1524
+#: infobox.c:139 menu.c:1543
 msgid "(bad utf-8)"
 msgstr "(ukorrekt uft-8)"
 
@@ -2001,7 +2001,7 @@ msgstr ""
 "%s\n"
 "(bemærk: den gamle lænke er blevet fjernet)"
 
-#: infobox.c:620 tips:332
+#: infobox.c:620 tips:335
 msgid "Error:"
 msgstr "Fejl:"
 
@@ -2100,11 +2100,11 @@ msgstr "file(1) siger... %s"
 msgid "Could not change permissions: %s"
 msgstr "Kunne ikke ændre indstillingerne: %s"
 
-#: infobox.c:1058 tips:124
+#: infobox.c:1058 tips:127
 msgid "Owner"
 msgstr "Ejer"
 
-#: infobox.c:1060 tips:126
+#: infobox.c:1060 tips:129
 msgid "Group"
 msgstr "Gruppe"
 
@@ -2437,7 +2437,7 @@ msgid ""
 "Right-click for a list of versions."
 msgstr ""
 
-#: main.c:1497 menu.c:2341 menu.c:2461 menu.c:2467
+#: main.c:1497 menu.c:2360 menu.c:2480 menu.c:2486
 #, c-format
 msgid "Error creating '%s': %s"
 msgstr "Fejl under skabning af: '%s': %s"
@@ -2465,333 +2465,338 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: see also the "App dir" msgid => "App..."
-#: menu.c:983
+#: menu.c:998
 msgid "_App..."
 msgstr ""
 
-#: menu.c:994
+#: menu.c:1009
 #, fuzzy
 msgid "Cut"
 msgstr "Tæl"
 
-#: menu.c:997
+#: menu.c:1012
 msgid "Duplicate..."
 msgstr ""
 
-#: menu.c:1000
+#: menu.c:1015
 msgid "Rename..."
 msgstr "Omdøb..."
 
-#: menu.c:1003
+#: menu.c:1018
 msgid "Link..."
 msgstr "Lav Lænke..."
 
-#: menu.c:1024
+#: menu.c:1039
 #, fuzzy
 msgid "Extended attributes..."
 msgstr "Bug ikke værtsnavn"
 
-#: menu.c:1030
+#: menu.c:1045
 msgid "Count"
 msgstr "Tæl"
 
-#: menu.c:1033
+#: menu.c:1048
 msgid "Set Type..."
 msgstr "Sæt Type..."
 
-#: menu.c:1051
+#: menu.c:1066
 #, fuzzy
 msgid "_Display"
 msgstr "Vis"
 
-#: menu.c:1054
+#: menu.c:1069
 msgid "Icons View"
 msgstr "Ikon-visning"
 
-#: menu.c:1055
+#: menu.c:1070
 #, fuzzy
 msgid "Icons With Sizes"
 msgstr "Ikoner, Med..."
 
-#: menu.c:1056
+#: menu.c:1071
 #, fuzzy
 msgid "Icons With Times"
 msgstr "Ikon-tema"
 
-#: menu.c:1057
+#: menu.c:1072
 #, fuzzy
 msgid "Icons With Permissions"
 msgstr "Tilladdelser"
 
-#: menu.c:1058
+#: menu.c:1073
 #, fuzzy
 msgid "Icons With Types"
 msgstr "Ikoner, Med..."
 
-#: menu.c:1060 tips:52 tips:102 tips:103
+#: menu.c:1075 tips:52 tips:105 tips:106
 msgid "List View"
 msgstr "Liste-visning"
 
-#: menu.c:1064
+#: menu.c:1079
 msgid "Bigger Icons"
 msgstr "Størrere Ikoner"
 
-#: menu.c:1066
+#: menu.c:1081
 msgid "Smaller Icons"
 msgstr "Mindre Ikoner"
 
-#: menu.c:1068 tips:75
+#: menu.c:1083 tips:78
 msgid "Automatic"
 msgstr "Automatisk"
 
-#: menu.c:1075
+#: menu.c:1090
 msgid "Sort by Name"
 msgstr "Sortér efter Navn"
 
-#: menu.c:1076
+#: menu.c:1091
+#, fuzzy
+msgid "Sort by Name (lexicographic)"
+msgstr "Sortér efter Dato"
+
+#: menu.c:1092
 msgid "Sort by Type"
 msgstr "Sortér efter Type"
 
-#: menu.c:1077
+#: menu.c:1093
 #, fuzzy
 msgid "Sort by Date (atime)"
 msgstr "Sortér efter Dato"
 
-#: menu.c:1078
+#: menu.c:1094
 #, fuzzy
 msgid "Sort by Date (ctime)"
 msgstr "Sortér efter Dato"
 
-#: menu.c:1079
+#: menu.c:1095
 #, fuzzy
 msgid "Sort by Date (mtime)"
 msgstr "Sortér efter Dato"
 
-#: menu.c:1080
+#: menu.c:1096
 msgid "Sort by Size"
 msgstr "Sortér efter Størrelse"
 
-#: menu.c:1081 toolbar.c:576
+#: menu.c:1097
 #, fuzzy
 msgid "Sort by Permissions"
 msgstr "Tilladdelser"
 
-#: menu.c:1082
+#: menu.c:1098
 msgid "Sort by Owner"
 msgstr "Sortér efter Ejer"
 
-#: menu.c:1083
+#: menu.c:1099
 msgid "Sort by Group"
 msgstr "Sortér efter Gruppe"
 
-#: menu.c:1085
+#: menu.c:1101
 msgid "Reversed"
 msgstr "Omvendt"
 
-#: menu.c:1089
+#: menu.c:1105
 msgid "Show Hidden"
 msgstr "Vis Skjulte"
 
-#: menu.c:1091
+#: menu.c:1107
 #, fuzzy
 msgid "Show Only Files"
 msgstr "Vis Hjælpe-filer"
 
-#: menu.c:1092
+#: menu.c:1108
 #, fuzzy
 msgid "Show Only Directories"
 msgstr "ingen mapper)\n"
 
-#: menu.c:1093
+#: menu.c:1109
 msgid "Filter Files..."
 msgstr "Filtrér Filer..."
 
-#: menu.c:1094
+#: menu.c:1110
 #, fuzzy
 msgid "Temp Filter..."
 msgstr "Filtrér Filer..."
 
-#: menu.c:1095
+#: menu.c:1111
 msgid "Filter Directories With Files"
 msgstr ""
 
-#: menu.c:1097
+#: menu.c:1113
 msgid "Show Thumbnails"
 msgstr "Vis Thumbnails"
 
-#: menu.c:1099
+#: menu.c:1115
 msgid "Refresh"
 msgstr "Opdater"
 
-#: menu.c:1101
+#: menu.c:1117
 #, fuzzy
 msgid "Refresh Thumbs"
 msgstr "Opdater"
 
-#: menu.c:1104
+#: menu.c:1120
 msgid "Save Display Settings..."
 msgstr "Gem Visnings-indstillinger..."
 
-#: menu.c:1106
+#: menu.c:1122
 #, fuzzy
 msgid "Save Display Settings to Parent..."
 msgstr "Gem Visnings-indstillinger i overordnet mappe..."
 
-#: menu.c:1130
+#: menu.c:1146
 #, fuzzy
 msgid "_Select"
 msgstr "Vælg"
 
-#: menu.c:1132
+#: menu.c:1148
 msgid "Select All"
 msgstr "Vælg Alle"
 
-#: menu.c:1134
+#: menu.c:1150
 msgid "Clear Selection"
 msgstr "Vælg Ingen"
 
-#: menu.c:1135
+#: menu.c:1151
 msgid "Invert Selection"
 msgstr "Vend Valg Om"
 
-#: menu.c:1136
+#: menu.c:1152
 msgid "Select by Name..."
 msgstr "Vælg efter Navn..."
 
-#: menu.c:1138
+#: menu.c:1154
 #, fuzzy
 msgid "Reg Select..."
 msgstr "Vælg Hvis..."
 
-#: menu.c:1140
+#: menu.c:1156
 msgid "Select If..."
 msgstr "Vælg Hvis..."
 
-#: menu.c:1144
+#: menu.c:1160
 msgid "Paste"
 msgstr ""
 
-#: menu.c:1147
+#: menu.c:1163
 #, fuzzy
 msgid "_New"
 msgstr "Ny"
 
-#: menu.c:1150
+#: menu.c:1166
 msgid "Blank File"
 msgstr "Tom fil"
 
-#: menu.c:1151
+#: menu.c:1167
 msgid "Customise Menu..."
 msgstr "Indstil Menu..."
 
-#: menu.c:1154
+#: menu.c:1170
 #, fuzzy
 msgid "_Window"
 msgstr "Vindue"
 
-#: menu.c:1156
+#: menu.c:1172
 msgid "Parent, New Window"
 msgstr "Overmappe, Nyt Vindue"
 
-#: menu.c:1157
+#: menu.c:1173
 msgid "Parent, Same Window"
 msgstr "Overmappe, Samme Vindue"
 
-#: menu.c:1159 tips:46
+#: menu.c:1175 tips:46
 msgid "New Window"
 msgstr "Nyt Vindue"
 
-#: menu.c:1163
+#: menu.c:1179
 msgid "Show Bookmarks"
 msgstr "Vis Bogmærker"
 
-#: menu.c:1166
+#: menu.c:1182
 #, fuzzy
 msgid "Show Log"
 msgstr "Vis Info"
 
-#: menu.c:1169
+#: menu.c:1185
 msgid "Follow Symbolic Links"
 msgstr "Følg Symbolske Lænker"
 
-#: menu.c:1171
+#: menu.c:1187
 msgid "Resize Window"
 msgstr "Tilpas størrelse på Vindue"
 
-#: menu.c:1173
+#: menu.c:1189
 msgid "Close Window"
 msgstr "Luk Vindue"
 
-#: menu.c:1179
+#: menu.c:1195
 msgid "Enter Path..."
 msgstr "Skriv Sti..."
 
-#: menu.c:1181
+#: menu.c:1197
 msgid "Shell Command..."
 msgstr "Shell kommando..."
 
-#: menu.c:1183
+#: menu.c:1199
 #, fuzzy
 msgid "Terminal Here"
 msgstr "Xterm Her"
 
-#: menu.c:1185
+#: menu.c:1201
 #, fuzzy
 msgid "Switch to Terminal"
 msgstr "Skift til xterm"
 
-#: menu.c:1187
+#: menu.c:1203
 #, fuzzy
 msgid "_Pinboard"
 msgstr "Opslagstavle"
 
-#: menu.c:1189 pinboard.c:2469
+#: menu.c:1205 pinboard.c:2469
 msgid "Backdrop..."
 msgstr "Indstil baggrunden"
 
-#: menu.c:1192 pinboard.c:2473
+#: menu.c:1209 pinboard.c:2473
 #, fuzzy
 msgid "Add _Panel"
 msgstr "Paneler"
 
-#: menu.c:1196
+#: menu.c:1213
 #, fuzzy
 msgid "_Help"
 msgstr "Hjælp"
 
-#: menu.c:1206
+#: menu.c:1223
 #, fuzzy
 msgid "Customise Dir Menu..."
 msgstr "Indstil Menu..."
 
 #. TRANSLATORS: underscore (_) marks the mnemonic
-#: menu.c:1508
+#: menu.c:1527
 #, fuzzy
 msgid "Next _Click"
 msgstr "Næste Klik"
 
-#: menu.c:1531
+#: menu.c:1550
 #, c-format
 msgid "%d items"
 msgstr "%d objekter"
 
-#: menu.c:1701
+#: menu.c:1720
 msgid "Open unmounted"
 msgstr "Åbn umonteret"
 
-#: menu.c:1704
+#: menu.c:1723
 msgid "Show Target"
 msgstr "Hvis Mål"
 
-#: menu.c:1706
+#: menu.c:1725
 msgid "Look Inside"
 msgstr "Kig Indeni"
 
-#: menu.c:1708
+#: menu.c:1727
 msgid "Open As Text"
 msgstr "Åben Som Tekst"
 
-#: menu.c:1936
+#: menu.c:1955
 msgid ""
 "Extended attributes, used to store types, are not supported for this file or "
 "files.\n"
@@ -2800,15 +2805,15 @@ msgid ""
 "mount option ('user_xattr' on Linux)."
 msgstr ""
 
-#: menu.c:1942
+#: menu.c:1961
 msgid "Setting type not supported for some of these files"
 msgstr ""
 
-#: menu.c:1980
+#: menu.c:1999
 msgid "_Relative link"
 msgstr "_Relativ lænke"
 
-#: menu.c:1986
+#: menu.c:2005
 msgid ""
 "If on, the symlink will store the path from the symlink to the target file. "
 "Use this if the symlink and the target will be moved together.\n"
@@ -2820,56 +2825,56 @@ msgstr ""
 "Hvis dette er slået fra vil den fulde sti til målet blive gemt - brug dette "
 "hvis lænke måske bliver flyttet, men målet altid vil være samme sted."
 
-#: menu.c:1998
+#: menu.c:2017
 msgid "_Sym path"
 msgstr ""
 
-#: menu.c:2004
+#: menu.c:2023
 msgid "If on, the symlink will use target path as Sym path."
 msgstr ""
 
-#: menu.c:2082
+#: menu.c:2101
 msgid "New pathname is not absolute"
 msgstr "Nyt mappenavn er ikke absolut"
 
-#: menu.c:2162
+#: menu.c:2181
 #, c-format
 msgid "Symlink from '%s' already exists. Replace it with a link to '%s'?"
 msgstr ""
 "Der findes allerede en symbolsk lænke fra '%s'. Skal den erstattes med en "
 "lænke til '%s'?"
 
-#: menu.c:2166 menu.c:4229
+#: menu.c:2185 menu.c:4248
 msgid "Symlink"
 msgstr "Lav symbolsk lænke"
 
-#: menu.c:2172
+#: menu.c:2191
 msgid "_Replace"
 msgstr "_Erstat"
 
-#: menu.c:2317
+#: menu.c:2336
 #, fuzzy, c-format
 msgid "'%s' already exists"
 msgstr "?'%s' findes allerede - %s?"
 
-#: menu.c:2442
+#: menu.c:2461
 msgid "NewDir"
 msgstr "Ny Mappe"
 
-#: menu.c:2444 menu.c:2495 menu.c:2565
+#: menu.c:2463 menu.c:2514 menu.c:2584
 msgid "Create"
 msgstr "Lav"
 
-#: menu.c:2493
+#: menu.c:2512
 msgid "NewFile"
 msgstr "Ny Fil"
 
-#: menu.c:2517
+#: menu.c:2536
 #, c-format
 msgid "Error creating file: could not find the template for %s"
 msgstr "Fejl under skabning af fil: kunne ikke finde skabelonen for %s"
 
-#: menu.c:2692
+#: menu.c:2711
 #, c-format
 msgid ""
 "Customising `Send To' menu for files of type %s/%s.\n"
@@ -2878,7 +2883,7 @@ msgid ""
 "\n"
 msgstr ""
 
-#: menu.c:2700
+#: menu.c:2719
 #, c-format
 msgid ""
 "Customising `Send To' menu for %s files.\n"
@@ -2887,7 +2892,7 @@ msgid ""
 "\n"
 msgstr ""
 
-#: menu.c:2708
+#: menu.c:2727
 #, fuzzy, c-format
 msgid ""
 "The `Send To' menu provides a quick way to send some files to an "
@@ -2916,7 +2921,7 @@ msgstr ""
 "vil blive vist for filer af den type. '.group' bliver kun vist når flere "
 "filer er valgt."
 
-#: menu.c:2720
+#: menu.c:2739
 msgid ""
 "I'll show you your SendTo directory now; you should symlink (Ctrl+Shift "
 "drag) any applications you want into it."
@@ -2924,15 +2929,15 @@ msgstr ""
 "Jeg viser dig nu din 'Send Til' mappe; du bør lave symbolske lænker "
 "(Ctrl+Shift træk) til ethvert program du vil have i den."
 
-#: menu.c:2723 menu.c:2943
+#: menu.c:2742 menu.c:2962
 msgid "Your CHOICESPATH variable setting prevents customisations - sorry."
 msgstr "Din CHOICESPATH variabel indstilling umuliggør ændringer - desværre."
 
-#: menu.c:2739 menu.c:2851 menu.c:2897 toolbar.c:124
+#: menu.c:2758 menu.c:2870 menu.c:2916 toolbar.c:124
 msgid "Close"
 msgstr "Luk"
 
-#: menu.c:2777
+#: menu.c:2796
 #, fuzzy
 msgid ""
 "Symlink any programs you want into this directory. \n"
@@ -2942,17 +2947,17 @@ msgstr ""
 "Lav symbolske lænker, til ethvert program du ønsker, i denne mappe. De vil "
 "være at finde i menuen for alle objekter af denne type (%s/%s)."
 
-#: menu.c:2851 menu.c:2897
+#: menu.c:2870 menu.c:2916
 #, fuzzy
 msgid "Open"
 msgstr "Åben med VFS"
 
-#: menu.c:2890
+#: menu.c:2909
 #, fuzzy
 msgid "Customise `Send To' Menu"
 msgstr "Indstil Menu..."
 
-#: menu.c:2936
+#: menu.c:2955
 #, c-format
 msgid ""
 "Any files placed in your Templates directories will appear on the `New' "
@@ -2964,7 +2969,7 @@ msgid ""
 "%s\n"
 msgstr ""
 
-#: menu.c:2941
+#: menu.c:2960
 #, fuzzy
 msgid ""
 "I'll show you your Templates directory now; you should place any template "
@@ -2973,16 +2978,16 @@ msgstr ""
 "Jeg viser dig nu din 'Send Til' mappe; du bør lave symbolske lænker "
 "(Ctrl+Shift træk) til ethvert program du vil have i den."
 
-#: menu.c:3128
+#: menu.c:3147
 #, fuzzy
 msgid "Customise Dir menu..."
 msgstr "Indstil Menu..."
 
-#: menu.c:3182
+#: menu.c:3201
 msgid "This is already the canonical name for this directory."
 msgstr "Dette er allerede det korteste navn for denne mappe."
 
-#: menu.c:3213
+#: menu.c:3232
 msgid ""
 "You can't open a second view onto this directory because the `Unique "
 "Windows' option is turned on in the Options window."
@@ -2990,16 +2995,16 @@ msgstr ""
 "Du kan ikke åbne en til oversigt over denne mappe fordi 'Unikke Vinduer' "
 "insdstillingen er slået til i Indstillinger vinduet."
 
-#: menu.c:3493
+#: menu.c:3512
 msgid "Shift Open (dynamic action)"
 msgstr ""
 
-#: menu.c:3718
+#: menu.c:3737
 #, fuzzy
 msgid "Keyboard Shortcuts"
 msgstr "Tastatur-genveje"
 
-#: menu.c:3733
+#: menu.c:3752
 msgid ""
 "<b>Custom Shortcut Editor</b>\n"
 "\n"
@@ -3013,113 +3018,113 @@ msgid ""
 "<b>Reset to Defaults</b> erases all user customizations."
 msgstr ""
 
-#: menu.c:3772
+#: menu.c:3791
 #, fuzzy
 msgid "Menu Item"
 msgstr "objekt"
 
-#: menu.c:3791
+#: menu.c:3810
 msgid "Shortcut"
 msgstr ""
 
-#: menu.c:3806 options.c:964
+#: menu.c:3825 options.c:964
 msgid "_Revert"
 msgstr "_Fortryd ændringer"
 
-#: menu.c:3811
+#: menu.c:3830
 msgid "Reset to _Defaults"
 msgstr ""
 
-#: menu.c:3964
+#: menu.c:3983
 msgid "The clipboard is empty."
 msgstr ""
 
-#: menu.c:4000
+#: menu.c:4019
 #, fuzzy, c-format
 msgid "Copy of %s"
 msgstr "?Kopier %s som %s?"
 
-#: menu.c:4006
+#: menu.c:4025
 #, fuzzy, c-format
 msgid "Copy(%d) of %s"
 msgstr "?Kopier %s som %s?"
 
-#: menu.c:4072
+#: menu.c:4091
 msgid "Duplicate ... ?"
 msgstr ""
 
-#: menu.c:4075
+#: menu.c:4094
 msgid "Rename ... ?"
 msgstr "Omdøb ... ?"
 
-#: menu.c:4078
+#: menu.c:4097
 msgid "Symlink ... ?"
 msgstr "Lav en symbolsk lænke ... ?"
 
-#: menu.c:4081
+#: menu.c:4100
 msgid "Shift Open ... ?"
 msgstr "Shift Åben ... ?"
 
-#: menu.c:4084
+#: menu.c:4103
 msgid "Properties of ... ?"
 msgstr "Egenskaber af ... ?"
 
-#: menu.c:4088
+#: menu.c:4107
 #, fuzzy
 msgid "Extended attributes of ... ?"
 msgstr "Bug ikke værtsnavn"
 
-#: menu.c:4092
+#: menu.c:4111
 msgid "Set type of ... ?"
 msgstr "Definer typen på ... ?"
 
-#: menu.c:4095
+#: menu.c:4114
 msgid "Set run action for ... ?"
 msgstr "Sæt kør handlingen for ... ?"
 
-#: menu.c:4098
+#: menu.c:4117
 msgid "Set icon for ... ?"
 msgstr "Definer ikonet for ... ?"
 
-#: menu.c:4101
+#: menu.c:4120
 msgid "DELETE ... ?"
 msgstr "SLET ... ?"
 
-#: menu.c:4104
+#: menu.c:4123
 msgid "Count the size of ... ?"
 msgstr "Udregn størrelsen af ... ?"
 
-#: menu.c:4107
+#: menu.c:4126
 msgid "Set permissions on ... ?"
 msgstr "Sæt tilladelserne på ... ?"
 
-#: menu.c:4110
+#: menu.c:4129
 msgid "Search inside ... ?"
 msgstr "Søg indeni ... ?"
 
-#: menu.c:4113
+#: menu.c:4132
 #, fuzzy
 msgid "Copy ... to clipboard ?"
 msgstr "Kopier ... ?"
 
-#: menu.c:4116
+#: menu.c:4135
 msgid "Cut ... to clipboard ?"
 msgstr ""
 
-#: menu.c:4192
+#: menu.c:4211
 msgid "You cannot do this to more than one item at a time"
 msgstr "Du kan ikke gøre dette ved mere end et objekt ad gangen"
 
-#: menu.c:4219
+#: menu.c:4238
 #, fuzzy
 msgid "Duplicate"
 msgstr "Program"
 
-#: menu.c:4224
+#: menu.c:4243
 msgid "Rename"
 msgstr "Omdøb"
 
-#: menu.c:4260
+#: menu.c:4279
 msgid "Set keyboard shortcuts"
 msgstr "Indstil tastatur-genveje"
 
@@ -3563,12 +3568,12 @@ msgstr "Ukendt stil '%s'"
 msgid "Unknown details type '%s'"
 msgstr "Ukendt detalje-type '%s'"
 
-#: remote.c:1050
+#: remote.c:1052
 #, c-format
 msgid "Unknown sorting type '%s'"
 msgstr "Ukendt sorterings-type '%s'"
 
-#: remote.c:1607
+#: remote.c:1609
 #, c-format
 msgid ""
 "ROX-Filer is about to exit.\n"
@@ -3581,16 +3586,16 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: remote.c:1615
+#: remote.c:1617
 #, fuzzy
 msgid "Force close"
 msgstr "Tving"
 
-#: remote.c:1616
+#: remote.c:1618
 msgid "Keep running"
 msgstr ""
 
-#: remote.c:1860
+#: remote.c:1862
 #, c-format
 msgid "Attempt to invoke unknown SOAP method '%s'"
 msgstr "Forsøg på at starte ukendt SOAP metode '%s'"
@@ -3892,7 +3897,7 @@ msgstr "Vis ROX-Filers hjælp"
 msgid " (%u hidden)"
 msgstr " (%u skjult)"
 
-#: toolbar.c:281 tips:83
+#: toolbar.c:281 tips:86
 msgid "items"
 msgstr "objekter"
 
@@ -3910,43 +3915,48 @@ msgstr "Ingen objekter%s"
 msgid "%u selected (%s)"
 msgstr "%u valgt (%s)"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by name"
 msgstr "Sortér efter navn"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by type"
 msgstr "Sortér efter type"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by date"
 msgstr "Sortér efter dato"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by size"
 msgstr "Sortér efter størrelse"
 
-#: toolbar.c:576
+#: toolbar.c:597
+#, fuzzy
+msgid "Sort by permissions"
+msgstr "Tilladdelser"
+
+#: toolbar.c:597
 msgid "Sort by owner"
 msgstr "Sortér efter ejer"
 
-#: toolbar.c:576
+#: toolbar.c:597
 msgid "Sort by group"
 msgstr "Sortér efter gruppe"
 
-#: toolbar.c:616
+#: toolbar.c:629
 msgid "ascending"
 msgstr "stigende"
 
-#: toolbar.c:616
+#: toolbar.c:629
 msgid "descending"
 msgstr "faldende"
 
-#: toolbar.c:1029
+#: toolbar.c:1157
 msgid "_N_Items_"
 msgstr ""
 
-#: toolbar.c:1044
+#: toolbar.c:1172
 msgid ""
 "File count and selection\n"
 "  Left: Open directory under cursor\n"
@@ -4263,47 +4273,47 @@ msgstr ""
 msgid "- Double click here to close these windows"
 msgstr ""
 
-#: view_details.c:1212
+#: view_details.c:1219
 msgid "Mono font"
 msgstr ""
 
-#: view_details.c:1213
+#: view_details.c:1220
 msgid "Font for displaying mono-spaced text"
 msgstr ""
 
-#: view_details.c:1485
+#: view_details.c:1492
 msgid "_Name"
 msgstr "_Navn"
 
-#: view_details.c:1488
+#: view_details.c:1495
 msgid "_Type"
 msgstr "_Type"
 
-#: view_details.c:1490
+#: view_details.c:1497
 msgid "_Size"
 msgstr "_Størrelse"
 
-#: view_details.c:1496
+#: view_details.c:1503
 msgid "_Permissions"
 msgstr "_Tilladdelser"
 
-#: view_details.c:1502
+#: view_details.c:1509
 msgid "_Owner"
 msgstr "_Ejer"
 
-#: view_details.c:1504
+#: view_details.c:1511
 msgid "_Group"
 msgstr "_Gruppe"
 
-#: view_details.c:1506
+#: view_details.c:1513
 msgid "Last _Modified"
 msgstr "Sidst _Ændret"
 
-#: view_details.c:1512
+#: view_details.c:1519
 msgid "Last _Changed"
 msgstr ""
 
-#: view_details.c:1518
+#: view_details.c:1525
 msgid "Last _Accessed"
 msgstr ""
 
@@ -4374,7 +4384,7 @@ msgstr ""
 msgid "Largest window size:"
 msgstr "Største vinduesstørrelse:"
 
-#: tips:10 tips:13 tips:193 tips:345 ../Templates.ui.h:17
+#: tips:10 tips:13 tips:196 tips:348 ../Templates.ui.h:17
 #, no-c-format
 msgid "%"
 msgstr "%"
@@ -4470,7 +4480,7 @@ msgstr ""
 msgid "Single-click navigation"
 msgstr "Et-kliks navigation"
 
-#: tips:27 tips:201
+#: tips:27 tips:204
 msgid ""
 "Clicking on an item opens it with this on. Hold down Control to select the "
 "item instead. If off, clicking once selects an item; double click to open "
@@ -4544,7 +4554,7 @@ msgstr "Mapper kommer først (sortér efter navn)"
 msgid "If on, the Sort by Dates are reversed."
 msgstr ""
 
-#: tips:39 tips:368
+#: tips:39 tips:371
 msgid "Tweaks"
 msgstr ""
 
@@ -4598,7 +4608,7 @@ msgstr ""
 msgid "View type:"
 msgstr "Vis type:"
 
-#: tips:51 tips:69 tips:70
+#: tips:51 tips:72 tips:73
 msgid "Icon View"
 msgstr "Ikon Visning"
 
@@ -4606,30 +4616,34 @@ msgstr "Ikon Visning"
 msgid "Sort by:"
 msgstr "Sortér efter:"
 
-#: tips:55 tips:80 tips:118
+#: tips:55
+msgid "Name (lexicographic)"
+msgstr ""
+
+#: tips:56 tips:83 tips:121
 msgid "Type"
 msgstr "Type"
 
-#: tips:56
+#: tips:57
 #, fuzzy
 msgid "Date (m)"
 msgstr "Dato"
 
-#: tips:57
+#: tips:58
 #, fuzzy
 msgid "Date (c)"
 msgstr "Dato"
 
-#: tips:58
+#: tips:59
 #, fuzzy
 msgid "Date (a)"
 msgstr "Dato"
 
-#: tips:60
+#: tips:61
 msgid "Show hidden files"
 msgstr "Vis skjulte filer"
 
-#: tips:61
+#: tips:62
 msgid ""
 "If this is on then files whose names start with a dot are shown too, "
 "otherwise they are hidden."
@@ -4637,12 +4651,12 @@ msgstr ""
 "Hvis dette er slået til så bliver filer hvis navner der starter med et "
 "punktum også vist, ellers er de skjult."
 
-#: tips:62
+#: tips:63
 #, fuzzy
 msgid "Enable .hidden file"
 msgstr "Vis skjulte filer"
 
-#: tips:63
+#: tips:64
 #, fuzzy
 msgid ""
 "If this is on then, in addition to files whose names start with a dot, also "
@@ -4651,69 +4665,83 @@ msgstr ""
 "Hvis dette er slået til så bliver filer hvis navner der starter med et "
 "punktum også vist, ellers er de skjult."
 
-#: tips:64
+#: tips:65
+#, fuzzy
+msgid "Automatically focus an item"
+msgstr "Automatisk små ikoner:"
+
+#: tips:66
+msgid ""
+"When this option is disabled, no item is automatically made current and "
+"focused when the window opens or the view changes. Pressing a motion key "
+"always establishes a current item and displays its keyboard focus highlight. "
+"The --show command-line flag also always makes the specified file the "
+"current and focused item, regardless of this option."
+msgstr ""
+
+#: tips:67
 #, fuzzy
 msgid "Show keyboard focus indicator"
 msgstr "Bug ikke værtsnavn"
 
-#: tips:65
+#: tips:68
 msgid ""
 "Show a rectangle around the focused item when navigating with the keyboard. "
 "If the current theme already provides a focus indicator, this setting has no "
 "effect."
 msgstr ""
 
-#: tips:66
+#: tips:69
 #, fuzzy
 msgid "Huge Icons size:"
 msgstr "Kæmpe Ikoner"
 
-#: tips:67 tips:86 tips:89 tips:94 tips:113 tips:378 tips:381
+#: tips:70 tips:89 tips:92 tips:97 tips:116 tips:381 tips:384
 msgid "pixels"
 msgstr "billedpunkter"
 
-#: tips:68
+#: tips:71
 msgid "Resolution depends on 'Thumbnails->Cache File Size'."
 msgstr ""
 
-#: tips:71
+#: tips:74
 msgid "Default size:"
 msgstr "Standard størrelse:"
 
-#: tips:72 tips:308
+#: tips:75 tips:311
 msgid "Huge Icons"
 msgstr "Kæmpe Ikoner"
 
-#: tips:73 tips:307
+#: tips:76 tips:310
 msgid "Large Icons"
 msgstr "Store Ikoner"
 
-#: tips:74 tips:306
+#: tips:77 tips:309
 msgid "Small Icons"
 msgstr "Små Ikoner"
 
-#: tips:76
+#: tips:79
 msgid "Default details:"
 msgstr "Standard detaljer:"
 
-#: tips:77
+#: tips:80
 msgid "No details"
 msgstr "Ingen detaljer"
 
-#: tips:78
+#: tips:81
 msgid "Sizes"
 msgstr "Størrelser"
 
-#: tips:81
+#: tips:84
 msgid "Times"
 msgstr "Tider"
 
-#: tips:82
+#: tips:85
 #, fuzzy
 msgid "Automatic small icons: Change at:"
 msgstr "Automatisk små ikoner:"
 
-#: tips:84
+#: tips:87
 msgid ""
 "When automatic icon sizing is selected: If the directory contains this many "
 "items then it will be shown using Small Icons, otherwise Large Icons will be "
@@ -4723,12 +4751,12 @@ msgstr ""
 "blive vist med små ikoner, og mapper med få objekter blive vist med store "
 "ikoner."
 
-#: tips:85
+#: tips:88
 #, fuzzy
 msgid "Large Icons: (Max width):"
 msgstr "Stor ombrydnings-bredde"
 
-#: tips:87
+#: tips:90
 #, fuzzy
 msgid "Text wider than this is broken onto two lines in Large Icons mode."
 msgstr ""
@@ -4736,217 +4764,217 @@ msgstr ""
 "Ikoner. Vist som Kæmpe Ikoner bliver tekstet brudt hvis deb er størrere end "
 "50% ad dette."
 
-#: tips:88
+#: tips:91
 msgid "(Wrapped, Details):"
 msgstr ""
 
-#: tips:90
+#: tips:93
 msgid ""
 "Maximum length for Large Icons mode and Details. This can be changed "
 "temporarily by right dragging of the toolbar."
 msgstr ""
 
-#: tips:91
+#: tips:94
 msgid "Wrap by characters"
 msgstr ""
 
-#: tips:92
+#: tips:95
 msgid ""
 "If this option is on, file names will wrap by characters instead of words."
 msgstr ""
 
-#: tips:93
+#: tips:96
 #, fuzzy
 msgid "Small Icons (Max width):"
 msgstr "Maks Små Ikoner bredde"
 
-#: tips:95
+#: tips:98
 msgid "Maximum width for the text beside a Small Icon."
 msgstr "Maksimal bredde for tekst ved siden af et lille ikon."
 
-#: tips:96
+#: tips:99
 msgid "Order small icons vertically"
 msgstr ""
 
-#: tips:97
+#: tips:100
 msgid ""
 "If this option is on, then small icons are arranged in columns, not rows."
 msgstr ""
 
-#: tips:98
+#: tips:101
 msgid "Order large icons vertically"
 msgstr ""
 
-#: tips:99
+#: tips:102
 msgid ""
 "If this option is on, then large icons are arranged in columns, not rows."
 msgstr ""
 
-#: tips:100
+#: tips:103
 msgid "Scroll speed: 1/"
 msgstr ""
 
-#: tips:101
+#: tips:104
 msgid "view"
 msgstr ""
 
-#: tips:104
+#: tips:107
 msgid "Show column headings"
 msgstr "Vis kolonne-titler"
 
-#: tips:105
+#: tips:108
 msgid "If this is on then column headings will be shown in the list view."
 msgstr ""
 "Hvis dette er valgt, vil kolonne-titler blive vist under liste-visning."
 
-#: tips:106
+#: tips:109
 #, fuzzy
 msgid "Show full type"
 msgstr "Sortér efter type"
 
-#: tips:107
+#: tips:110
 msgid ""
 "If this is on then the full description of each object's type will be show "
 "rather than a short summary of its basic type."
 msgstr ""
 
-#: tips:108
+#: tips:111
 msgid "Only icons and names are clickable"
 msgstr ""
 
-#: tips:109
+#: tips:112
 msgid "For lasso."
 msgstr ""
 
-#: tips:110
+#: tips:113
 msgid "Save column order"
 msgstr ""
 
-#: tips:111
+#: tips:114
 msgid "If this is on reordering columns is saved"
 msgstr ""
 
-#: tips:112
+#: tips:115
 #, fuzzy
 msgid "Width of Name column:"
 msgstr "Maksimal bredde for tekst ved siden af et lille ikon."
 
-#: tips:114
+#: tips:117
 #, fuzzy
 msgid "Maximum width of the Name column."
 msgstr "Maksimal bredde for tekst ved siden af et lille ikon."
 
-#: tips:115
+#: tips:118
 #, fuzzy
 msgid "Show Columns"
 msgstr "Vis kolonne-titler"
 
-#: tips:117
+#: tips:120
 #, fuzzy
 msgid "If this is on then Name column will be shown in the list view."
 msgstr ""
 "Hvis dette er valgt, vil kolonne-titler blive vist under liste-visning."
 
-#: tips:119
+#: tips:122
 #, fuzzy
 msgid "If this is on then Type column will be shown in the list view."
 msgstr ""
 "Hvis dette er valgt, vil kolonne-titler blive vist under liste-visning."
 
-#: tips:121
+#: tips:124
 #, fuzzy
 msgid "If this is on then Size column will be shown in the list view."
 msgstr ""
 "Hvis dette er valgt, vil kolonne-titler blive vist under liste-visning."
 
-#: tips:123
+#: tips:126
 #, fuzzy
 msgid "If this is on then Permissions column will be shown in the list view."
 msgstr ""
 "Hvis dette er valgt, vil kolonne-titler blive vist under liste-visning."
 
-#: tips:125
+#: tips:128
 #, fuzzy
 msgid "If this is on then Owner column will be shown in the list view."
 msgstr ""
 "Hvis dette er valgt, vil kolonne-titler blive vist under liste-visning."
 
-#: tips:127
+#: tips:130
 #, fuzzy
 msgid "If this is on then Group column will be shown in the list view."
 msgstr ""
 "Hvis dette er valgt, vil kolonne-titler blive vist under liste-visning."
 
-#: tips:128
+#: tips:131
 #, fuzzy
 msgid "Last Modified"
 msgstr "Sidst _Ændret"
 
-#: tips:129
+#: tips:132
 #, fuzzy
 msgid "If this is on then Last Modified column will be shown in the list view."
 msgstr ""
 "Hvis dette er valgt, vil kolonne-titler blive vist under liste-visning."
 
-#: tips:130
+#: tips:133
 msgid "Last Changed"
 msgstr ""
 
-#: tips:131
+#: tips:134
 #, fuzzy
 msgid "If this is on then Last Changed column will be shown in the list view."
 msgstr ""
 "Hvis dette er valgt, vil kolonne-titler blive vist under liste-visning."
 
-#: tips:132
+#: tips:135
 msgid "Last Accessed"
 msgstr ""
 
-#: tips:133
+#: tips:136
 #, fuzzy
 msgid "If this is on then Last Accessed column will be shown in the list view."
 msgstr ""
 "Hvis dette er valgt, vil kolonne-titler blive vist under liste-visning."
 
-#: tips:134
+#: tips:137
 msgid "Tools/Minibuffer"
 msgstr "Værktøjer/Minibuffer"
 
-#: tips:135
+#: tips:138
 msgid "Toolbar"
 msgstr "Værktøjslinje"
 
-#: tips:136
+#: tips:139
 msgid "Toolbar type:"
 msgstr "Værktøjslinje type:"
 
-#: tips:137
+#: tips:140
 #, fuzzy
 msgid "No toolbar"
 msgstr "Værktøjslinje"
 
-#: tips:138
+#: tips:141
 msgid "Icons only"
 msgstr "Kun ikoner"
 
-#: tips:139
+#: tips:142
 msgid "Text under icons"
 msgstr "Tekst under ikoner"
 
-#: tips:140
+#: tips:143
 msgid "Text beside icons"
 msgstr "Tekst ved siden af ikoner"
 
-#: tips:141
+#: tips:144
 #, fuzzy
 msgid "Text only"
 msgstr "Kun billede"
 
-#: tips:142
+#: tips:145
 msgid "Show totals of items"
 msgstr "Vis totaler af objekter"
 
-#: tips:143
+#: tips:146
 msgid ""
 "Show the number of items displayed in a filer window, as well as the number "
 "of hidden items (if any). When there's a selection, show the number of "
@@ -4956,35 +4984,35 @@ msgstr ""
 "skjulte objekter (hvis nogen). Når noget er valgt vises antallet af valgte "
 "objekter og deres sammenlagte størrelse."
 
-#: tips:144
+#: tips:147
 msgid "Select the buttons you want on the bar:"
 msgstr "Vælg hvilke knapper du ønsker at have på bjælken:"
 
-#: tips:145
+#: tips:148
 msgid "Auto-resize shows at least"
 msgstr ""
 
-#: tips:146
+#: tips:149
 #, fuzzy
 msgid "buttons"
 msgstr "Værktøjslinje type"
 
-#: tips:147
+#: tips:150
 msgid ""
 "When an icon view auto-resizes, keep the window wide enough to show this "
 "many toolbar buttons; buttons that do not fit move into the overflow "
 "pulldown. Manual resizing is not affected. 0 lets the filer decide."
 msgstr ""
 
-#: tips:148
+#: tips:151
 msgid "Minibuffer"
 msgstr "Minibuffer"
 
-#: tips:149
+#: tips:152
 msgid "Beep if Tab-completion fails"
 msgstr "Bip hvis Tab-fuldførelse slå fejl"
 
-#: tips:150
+#: tips:153
 msgid ""
 "When using the `Enter Path...' minibuffer and Tab is pressed, beep if "
 "nothing happens (eg, because there are several possibilities and the next "
@@ -4994,11 +5022,11 @@ msgstr ""
 "bippet vis intet sker (f.eks. fordi der er flere muligheder og det næste "
 "bogstavet varierer)."
 
-#: tips:151
+#: tips:154
 msgid "Beep if there are several matches"
 msgstr "Bip hvis der er flere muligheder"
 
-#: tips:152
+#: tips:155
 msgid ""
 "When using the `Enter Path...' minibuffer and Tab is pressed, beep if there "
 "is more than one matching file, even though some more letters were added."
@@ -5007,37 +5035,37 @@ msgstr ""
 "bippet hvis der er mere end en matchende fil, også selvom der er blevet "
 "tilføjet flere bogstaver."
 
-#: tips:153
+#: tips:156
 msgid "Allow RPC shell submission"
 msgstr ""
 
-#: tips:154
+#: tips:157
 msgid ""
 "Allow the Minibuffer SOAP method, --mb-sh-submit and --mb-sh-run to submit "
 "shell commands. Disabled by default."
 msgstr ""
 
-#: tips:155
+#: tips:158
 #, fuzzy
 msgid "Stdout handler"
 msgstr "Hentnings-håndterer"
 
-#: tips:156
+#: tips:159
 msgid ""
 "This will be run when Mini Shell puts out string to stdout. $1 is the string."
 msgstr ""
 
-#: tips:157
+#: tips:160
 #, fuzzy
 msgid "Errout handler"
 msgstr "Fejl i behandler %s: %s"
 
-#: tips:158
+#: tips:161
 msgid ""
 "This will be run when Mini Shell puts out string to errout. $1 is the string."
 msgstr ""
 
-#: tips:161
+#: tips:164
 msgid ""
 "When thumbnails are turned on, each image file in a directory is loaded and "
 "a small thumbnail of it is shown."
@@ -5046,11 +5074,11 @@ msgstr ""
 "lille miniature-udgave af billedet vil blive vist i stedet for det normale "
 "ikon."
 
-#: tips:162
+#: tips:165
 msgid "Show image thumbnails"
 msgstr "Vis thumbnails af billeder"
 
-#: tips:163
+#: tips:166
 msgid ""
 "This is the default setting for new windows. Use the Display menu to turn "
 "thumbnails on and off for individual windows."
@@ -5058,34 +5086,34 @@ msgstr ""
 "Dette er standard-indstillingen for nye vinduer. Brug Vis-menuen til at slå "
 "miniature fra og til for individuelle vinduer."
 
-#: tips:164
+#: tips:167
 #, fuzzy
 msgid "Show image thumbnail for directory."
 msgstr "Vis thumbnails af billeder"
 
-#: tips:165
+#: tips:168
 msgid ""
 "When no items in a sub-directory have a thumbnail, this process tries to "
 "create a thumbnail. If you don't like the choice, visit the sub-directory "
 "and middle-click the scan button in the toolbar to choose the first item."
 msgstr ""
 
-#: tips:166
+#: tips:169
 #, fuzzy
 msgid "Thumbnailers"
 msgstr "Miniature"
 
-#: tips:167
+#: tips:170
 msgid ""
 "Thumbnailers for additional file types can be added to the ROX-Filer system "
 "and user 'MIME-thumb' configuration directories."
 msgstr ""
 
-#: tips:168
+#: tips:171
 msgid "Thumbnails cache"
 msgstr "Miniature mellemlager"
 
-#: tips:169
+#: tips:172
 #, fuzzy
 msgid ""
 "To speed things up, the generated thumbnails are stored in the hidden ~/."
@@ -5096,68 +5124,68 @@ msgstr ""
 "mappe ~/.thumbnails. Klik her for at fjerne alle de mellemlagrede miniature. "
 "De vil blive skabt igen når de skal bruges."
 
-#: tips:170
+#: tips:173
 msgid "being left over "
 msgstr ""
 
-#: tips:171
+#: tips:174
 msgid "days"
 msgstr ""
 
-#: tips:172
+#: tips:175
 msgid "0 is all."
 msgstr ""
 
-#: tips:173
+#: tips:176
 #, fuzzy
 msgid "Thumb file size:"
 msgstr "Miniature"
 
-#: tips:174
+#: tips:177
 msgid "Small (64px)"
 msgstr ""
 
-#: tips:175
+#: tips:178
 msgid "Normal (128px)"
 msgstr ""
 
-#: tips:176
+#: tips:179
 msgid "Large (256px)"
 msgstr ""
 
-#: tips:177
+#: tips:180
 msgid "Huge (512px)"
 msgstr ""
 
-#: tips:178
+#: tips:181
 #, fuzzy
 msgid "Use JPEG for thumbnails"
 msgstr "Gem thumbnails"
 
-#: tips:179
+#: tips:182
 msgid ""
 "Small file size and about 4-6 times faster, but without alpha channel "
 "transparency."
 msgstr ""
 
-#: tips:180
+#: tips:183
 msgid "Purge Time for Memory Cache:"
 msgstr ""
 
-#: tips:181
+#: tips:184
 #, fuzzy
 msgid "sec"
 msgstr "Sek"
 
-#: tips:182
+#: tips:185
 msgid "Purge Time for Memory cache. If you have an SSD, 0 is recommended"
 msgstr ""
 
-#: tips:183 tips:243
+#: tips:186 tips:246
 msgid "Pinboard"
 msgstr "Opslagstavle"
 
-#: tips:184
+#: tips:187
 msgid ""
 "When using a pinboard, you can drag files and applications onto the desktop "
 "background to create shortcuts to them."
@@ -5165,75 +5193,75 @@ msgstr ""
 "Når opslagstavlen er i brug kan du trække filer og programmer hen på "
 "skrivebords-baggrunden for at skabe genveje til dem."
 
-#: tips:185 tips:303
+#: tips:188 tips:306
 msgid "Appearance"
 msgstr "Udseende"
 
-#: tips:186
+#: tips:189
 msgid "Foreground:"
 msgstr "Forgrund:"
 
-#: tips:187
+#: tips:190
 msgid "Text shadow:"
 msgstr "Tekst-skygge:"
 
-#: tips:188
+#: tips:191
 #, fuzzy
 msgid "No shadow"
 msgstr "Tekst-skygge:"
 
-#: tips:189
+#: tips:192
 msgid "Thin"
 msgstr "Tynd"
 
-#: tips:190
+#: tips:193
 msgid "Thick"
 msgstr "Tyk"
 
-#: tips:191
+#: tips:194
 #, fuzzy
 msgid "Text background:"
 msgstr "Ingen baggrund"
 
-#: tips:192
+#: tips:195
 msgid "Transparency:"
 msgstr ""
 
-#: tips:194
+#: tips:197
 msgid "Background:"
 msgstr "Baggrund:"
 
-#: tips:195
+#: tips:198
 msgid "Use custom font:"
 msgstr "Brug udvalgt skrifttype:"
 
-#: tips:196
+#: tips:199
 msgid "The font used for the text displayed under the icons"
 msgstr "Skrifttypen der bliver brugt til teksten vist under ikonerne"
 
-#: tips:197
+#: tips:200
 msgid "Fast scaling of images"
 msgstr ""
 
-#: tips:198
+#: tips:201
 msgid ""
 "Choose between the fast or slow method of scaling backdrop images.  The slow "
 "method can give better results."
 msgstr ""
 
-#: tips:199
+#: tips:202
 msgid "Pinboard behaviour"
 msgstr "Opslagstavlens opførsel"
 
-#: tips:200
+#: tips:203
 msgid "Single-click to open"
 msgstr "Et-klik for at åbne"
 
-#: tips:202
+#: tips:205
 msgid "Keep icons within screen limits"
 msgstr "Hold ikoner indenfor skærm-arealet"
 
-#: tips:203
+#: tips:206
 msgid ""
 "If this is set, pinboard icons are always kept completely within screen "
 "limits, including the label."
@@ -5241,39 +5269,39 @@ msgstr ""
 "Hvis dette er på bliver ikoner på opslagstavlen altid holdt fuldstændig "
 "indenfor skærmens areal, også titlen."
 
-#: tips:204
+#: tips:207
 msgid "Icon grid step:"
 msgstr "Ikon gitter-finhed:"
 
-#: tips:205
+#: tips:208
 msgid "Fine"
 msgstr "Fin"
 
-#: tips:206
+#: tips:209
 msgid "Use a 2-pixel grid for positioning icons on the desktop."
 msgstr "Bruger et 2-pixel gitter til at placere ikoner på desktoppen."
 
-#: tips:207
+#: tips:210
 msgid "Medium"
 msgstr "Medium"
 
-#: tips:208
+#: tips:211
 msgid "Use a 16-pixel grid for positioning icons on the desktop."
 msgstr "Bruger et 16-pixel gitter til at placere ikoner på desktoppen."
 
-#: tips:209
+#: tips:212
 msgid "Coarse"
 msgstr "Groft"
 
-#: tips:210
+#: tips:213
 msgid "Use a 32-pixel grid for positioning icons on the desktop."
 msgstr "Bruger et 32-pixel gitter til at placere ikoner på desktoppen."
 
-#: tips:211 tips:213
+#: tips:214 tips:216
 msgid "Iconified windows"
 msgstr "Skjulte vinduer"
 
-#: tips:212
+#: tips:215
 msgid ""
 "Most window managers provide a way to iconify (or 'minimise') windows, and "
 "various programs, including ROX-Filer, can be used to display the iconified "
@@ -5283,11 +5311,11 @@ msgstr ""
 "'minimere') vinduer, og diverse programmer, der i blandt ROX-Filer, kan "
 "bruges til at vise disse skjulte vinduer."
 
-#: tips:214
+#: tips:217
 msgid "Show iconified windows"
 msgstr "Vis skjulte vinduer"
 
-#: tips:215
+#: tips:218
 msgid ""
 "If this option is on, the filer will show each iconified window as a small "
 "button on the pinboard. Requires a compatible window manager, and the "
@@ -5297,11 +5325,11 @@ msgstr ""
 "knapper på opslagstavlen. Dette kræver en kompatibel vindues-håndtering, og "
 "at opslagstavlen er i brug."
 
-#: tips:216
+#: tips:219
 msgid "Show per workspace"
 msgstr ""
 
-#: tips:217
+#: tips:220
 #, fuzzy
 msgid ""
 "If this option is on, the filer will only show iconified windows associated "
@@ -5311,39 +5339,39 @@ msgstr ""
 "knapper på opslagstavlen. Dette kræver en kompatibel vindues-håndtering, og "
 "at opslagstavlen er i brug."
 
-#: tips:218
+#: tips:221
 msgid "Iconify to the"
 msgstr "Vis skjulte vinduer"
 
-#: tips:219
+#: tips:222
 msgid "top-left"
 msgstr "øverst til venstre"
 
-#: tips:220
+#: tips:223
 msgid "top-right"
 msgstr "øverst til højre"
 
-#: tips:221
+#: tips:224
 msgid "bottom-left"
 msgstr "nederst til venstre"
 
-#: tips:222
+#: tips:225
 msgid "bottom-right"
 msgstr "nederst til højre"
 
-#: tips:223
+#: tips:226
 msgid ", going"
 msgstr " på en"
 
-#: tips:224
+#: tips:227
 msgid "horizontally"
 msgstr "vandret linje"
 
-#: tips:225
+#: tips:228
 msgid "vertically"
 msgstr "lodret linje"
 
-#: tips:226
+#: tips:229
 msgid ""
 "Sometimes the filer doesn't know about your desktop furniture and puts "
 "iconified windows under (for example) the Gnome panel. You can define a top "
@@ -5355,100 +5383,100 @@ msgstr ""
 "definere en top og/eller bund margen for at undgå at ikonerne bliver "
 "placeret dér. 'Fileren' kender allerede til sine egne paneler."
 
-#: tips:227
+#: tips:230
 msgid "Top margin"
 msgstr "Top-margen"
 
-#: tips:228
+#: tips:231
 msgid "Height of no-go area at top of screen."
 msgstr "Højden på arealet, der ikke skal benyttes, i toppen af skærmen-"
 
-#: tips:229
+#: tips:232
 msgid "Bottom margin"
 msgstr "Bund-margen"
 
-#: tips:230
+#: tips:233
 msgid "Height of no-go area at bottom of screen."
 msgstr "Højden på arealet, der ikke skal benyttes, i bunden af skærmen-"
 
-#: tips:231
+#: tips:234
 #, fuzzy
 msgid "Left margin"
 msgstr "Top-margen"
 
-#: tips:232
+#: tips:235
 #, fuzzy
 msgid "Width of no-go area at left of screen."
 msgstr "Højden på arealet, der ikke skal benyttes, i toppen af skærmen-"
 
-#: tips:233
+#: tips:236
 #, fuzzy
 msgid "Right margin"
 msgstr "Bund-margen"
 
-#: tips:234
+#: tips:237
 #, fuzzy
 msgid "Width of no-go area at right of screen."
 msgstr "Højden på arealet, der ikke skal benyttes, i toppen af skærmen-"
 
-#: tips:235
+#: tips:238
 msgid "Desktop"
 msgstr ""
 
-#: tips:236
+#: tips:239
 msgid ""
 "When run by a session manager program (such as ROX-Session) the filer can "
 "open up a panel and/or the pinboard.  Here you configure which."
 msgstr ""
 
-#: tips:237
+#: tips:240
 #, fuzzy
 msgid "Panel only"
 msgstr "Kun billede"
 
-#: tips:238
+#: tips:241
 #, fuzzy
 msgid "Only a panel is shown."
 msgstr "Kun billedet bliver vist"
 
-#: tips:239
+#: tips:242
 #, fuzzy
 msgid "Pinboard only"
 msgstr "Opslagstavle"
 
-#: tips:240
+#: tips:243
 #, fuzzy
 msgid "Only the pinboard is shown."
 msgstr "Kun billedet bliver vist"
 
-#: tips:241
+#: tips:244
 #, fuzzy
 msgid "Panel and pinboard"
 msgstr "Opslagstavle"
 
-#: tips:242
+#: tips:245
 msgid "Both a panel and a pinboard are shown."
 msgstr ""
 
-#: tips:244
+#: tips:247
 msgid "Enter the name of the pinboard to show here."
 msgstr ""
 
-#: tips:245
+#: tips:248
 msgid "Changes here take effect the next time the filer is run."
 msgstr ""
 
-#: tips:246
+#: tips:249
 msgid ""
 "The session manager activates these options by\n"
 "using the -S or --rox-session argument to rox."
 msgstr ""
 
-#: tips:247
+#: tips:250
 msgid "Action windows"
 msgstr "Handlings vinduer"
 
-#: tips:248
+#: tips:251
 msgid ""
 "Action windows appear when you start a background\n"
 "operation, such as copying or deleting some files."
@@ -5456,114 +5484,114 @@ msgstr ""
 "Handlings vinduer dukker op når du starter en baggrunds-\n"
 "handling, som f.eks. at kopiere eller slette nogle filer."
 
-#: tips:249
+#: tips:252
 msgid "Auto-start (Quiet) these actions"
 msgstr "Auto-start (Stille) disse handlinger"
 
-#: tips:251
+#: tips:254
 msgid "Copy files without confirming first."
 msgstr "Kopier filer uden at spørge igen først."
 
-#: tips:253
+#: tips:256
 msgid "Move files without confirming first."
 msgstr "Flyt filer uden at spørge igen først."
 
-#: tips:255
+#: tips:258
 msgid "Create links to files without confirming first."
 msgstr "Lav lænker til filer uden at spørge først."
 
-#: tips:257
+#: tips:260
 msgid "Delete files without confirming first."
 msgstr "Slet filer uden at spørge igen først."
 
-#: tips:258
+#: tips:261
 msgid "Mount"
 msgstr "Montér"
 
-#: tips:259
+#: tips:262
 msgid "Mount and unmount filesystems without confirming first."
 msgstr "Montér og afmontér filsystemer uden at spørge først."
 
-#: tips:260
+#: tips:263
 msgid "Default settings"
 msgstr "Standard-indstillinger"
 
-#: tips:261
+#: tips:264
 #, fuzzy
 msgid "Force Del"
 msgstr "Tving"
 
-#: tips:262
+#: tips:265
 msgid "Don't confirm deletion of non-writeable items."
 msgstr "Spørg ikke igen omkring sletning af ikke-skrivbare objekter."
 
-#: tips:264
+#: tips:267
 msgid "Don't display so much information in the message area."
 msgstr "Vis ikke så meget information i besked området."
 
-#: tips:266
+#: tips:269
 msgid "Also change contents of subdirectories."
 msgstr "Indholdet af undermapper skal også ændres."
 
-#: tips:273
+#: tips:276
 #, fuzzy
 msgid "Mount commands"
 msgstr "Monterings-punkt"
 
-#: tips:274
+#: tips:277
 #, fuzzy
 msgid "Mount command"
 msgstr "Monterings-punkt"
 
-#: tips:275
+#: tips:278
 msgid "The command used to mount a filesystem. If unsure, use \"mount\"."
 msgstr ""
 
-#: tips:276
+#: tips:279
 #, fuzzy
 msgid "Unmount command"
 msgstr "Afmontér"
 
-#: tips:277
+#: tips:280
 msgid ""
 "The command used to unmount a filesystem. If unsure, use \"umount\" (yes, "
 "without the first \"n\")."
 msgstr ""
 
-#: tips:278
+#: tips:281
 #, fuzzy
 msgid "Eject command"
 msgstr "Kommando:"
 
-#: tips:279
+#: tips:282
 msgid "The command used to eject removable media. If unsure, use \"eject\"."
 msgstr ""
 
-#: tips:280
+#: tips:283
 msgid "Wink"
 msgstr ""
 
-#: tips:281
+#: tips:284
 msgid "Wink last move/copy/linked item"
 msgstr ""
 
-#: tips:282
+#: tips:285
 msgid "Briefly flash the target item."
 msgstr ""
 
-#: tips:283
+#: tips:286
 msgid "Drag and Drop"
 msgstr "Træk og Slip"
 
-#: tips:284
+#: tips:287
 msgid "Dragging to icons"
 msgstr "Træk til ikoner"
 
-#: tips:285
+#: tips:288
 msgid "Allow dragging to icons in filer windows"
 msgstr "Tillad træk til ikoner i 'filer' vinduer"
 
-#: tips:286
+#: tips:289
 msgid ""
 "When this is on you can drag a file over a sub-directory or program in a "
 "filer window. The item will highlight when you do this and dropping the file "
@@ -5573,11 +5601,11 @@ msgstr ""
 "i et vindue. Objektet vil blive markeret nå du gør dette, og et slip af "
 "filen vil putte den i den mappe, eller hente det ind i programmet."
 
-#: tips:287
+#: tips:290
 msgid "Directories spring open"
 msgstr "Mapper springer åbne"
 
-#: tips:288
+#: tips:291
 msgid ""
 "This option, which requires the above option to be turned on too, causes the "
 "highlighted directory to 'spring open' after the file is held over it for a "
@@ -5587,15 +5615,15 @@ msgstr ""
 "markerede mappe til at 'springe' åben efter at filen har været holdt over "
 "den i et kort stykke tid."
 
-#: tips:289
+#: tips:292
 msgid "Spring delay:"
 msgstr "Spring forsinkelse:"
 
-#: tips:290
+#: tips:293
 msgid "ms"
 msgstr "ms"
 
-#: tips:291
+#: tips:294
 msgid ""
 "This option sets how long, in ms, you must hold a file over a directory "
 "before it will spring open. The above option must be turned on for this to "
@@ -5605,19 +5633,19 @@ msgstr ""
 "en fil over en mappe før den springer åben. Indstillingen ovenover skal slås "
 "til før denne har nogen effekt."
 
-#: tips:292
+#: tips:295
 msgid "When dragging files with the left mouse button"
 msgstr "Når man trækker filer med venstre muse-knap"
 
-#: tips:293 tips:297
+#: tips:296 tips:300
 msgid "Show a menu of possible actions"
 msgstr "Vis en menu over mulige handlinger"
 
-#: tips:294
+#: tips:297
 msgid "Copy the files"
 msgstr "Kopiér filerne"
 
-#: tips:295
+#: tips:298
 msgid ""
 "Note that you can still get the menu to appear, by dragging with Alt held "
 "down."
@@ -5625,15 +5653,15 @@ msgstr ""
 "Bemærk at du stadig kan få menuen frem ved at trække med Alt-knappen holdt "
 "nede."
 
-#: tips:296
+#: tips:299
 msgid "When dragging files with the middle mouse button"
 msgstr "Når man trækker filer med den midterste muse-knap"
 
-#: tips:298
+#: tips:301
 msgid "Move the files"
 msgstr "Flyt filerne"
 
-#: tips:299
+#: tips:302
 msgid ""
 "Note that you can still get the menu to appear, by dragging with the left "
 "button and holding down the Alt key."
@@ -5641,11 +5669,11 @@ msgstr ""
 "Bemærk at du stadig kan få menuen frem ved at trække med venstre museknap, "
 "mens du holder Alt-knappen nede."
 
-#: tips:300
+#: tips:303
 msgid "Download handler"
 msgstr "Hentnings-håndterer"
 
-#: tips:301
+#: tips:304
 msgid ""
 "When you drag a file from a web browser or other remote source, this program "
 "will be run to download it. $1 is the URI dragged to the filer, and the "
@@ -5657,27 +5685,27 @@ msgstr ""
 "'fileren', og den nuværende mappe er destinationen. F.eks.\n"
 "xterm -e wget $1"
 
-#: tips:302
+#: tips:305
 msgid "Menus"
 msgstr "Menuer"
 
-#: tips:304
+#: tips:307
 msgid "Size of icons in menus:"
 msgstr "Størrelsen af ikonerne i menuen:"
 
-#: tips:305
+#: tips:308
 msgid "No Icons"
 msgstr "Ingen ikoner"
 
-#: tips:309
+#: tips:312
 msgid "Behaviour"
 msgstr "Opførsel"
 
-#: tips:310
+#: tips:313
 msgid "File menu on right-click"
 msgstr "Fil-menu ved højreklik"
 
-#: tips:311
+#: tips:314
 msgid ""
 "Show the File menu instead of the main menu when right-clicking with files "
 "selected (the main menu can be accessed by holding down Control)."
@@ -5685,29 +5713,29 @@ msgstr ""
 "Vis fil-menuen i stedet for hovedmenuen, ved højreklik, hvis der er valgte "
 "filer (hovedmenuen bliver vist hvis Control holdes nede)."
 
-#: tips:312
+#: tips:315
 #, fuzzy
 msgid "Terminal emulator program"
 msgstr "'Xterm Her' program"
 
-#: tips:313
+#: tips:316
 #, fuzzy
 msgid "The program to launch when you choose `Terminal Here' from the menu."
 msgstr "Programmet der bliver startet når du vælger 'Xterm Her' fra menuen."
 
-#: tips:314
+#: tips:317
 msgid "Keyboard shortcuts"
 msgstr "Tastatur-genveje"
 
-#: tips:315
+#: tips:318
 msgid "Types"
 msgstr "Typer"
 
-#: tips:316
+#: tips:319
 msgid "MIME types"
 msgstr "MIME-typer"
 
-#: tips:317
+#: tips:320
 #, fuzzy
 msgid ""
 "The filer uses a set of rules to work out the correct MIME type for each "
@@ -5720,28 +5748,28 @@ msgstr ""
 "\n"
 "http://rox.sourceforge.net/mime_editor.html"
 
-#: tips:318
+#: tips:321
 msgid "Edit MIME rules"
 msgstr ""
 
-#: tips:319
+#: tips:322
 #, fuzzy
 msgid "Themes"
 msgstr "Tider"
 
-#: tips:320
+#: tips:323
 msgid "Icon theme"
 msgstr "Ikon-tema"
 
-#: tips:321
+#: tips:324
 msgid "Only themes that provide icons for MIME types are listed."
 msgstr ""
 
-#: tips:322
+#: tips:325
 msgid "Themes should be placed inside the ~/.icons directory."
 msgstr "Temaer bør placeres i mappen ~/.icons."
 
-#: tips:323
+#: tips:326
 msgid ""
 "Use the 'Set Icon...' dialog box to set the icon for each MIME type. Note "
 "that icons set this way override those from the selected theme."
@@ -5750,39 +5778,39 @@ msgstr ""
 "type.Bemærk at ikoner der er defineret på denne måde vil blive valgt fremfor "
 "det valgte temas ikoner."
 
-#: tips:324
+#: tips:327
 msgid "Colours"
 msgstr "Farver"
 
-#: tips:325
+#: tips:328
 msgid "File type colours"
 msgstr "Fil-type farver"
 
-#: tips:326
+#: tips:329
 msgid "Colour files based on their types"
 msgstr "Farv filer baseret på deres type"
 
-#: tips:327
+#: tips:330
 msgid "Filenames (and details) are coloured according to the file's type."
 msgstr "Filnavne (og detaljer) skal farves efter deres fils type."
 
-#: tips:328
+#: tips:331
 msgid "Directory:"
 msgstr "Mappe:"
 
-#: tips:329
+#: tips:332
 msgid "Regular file:"
 msgstr "Normal fil:"
 
-#: tips:330
+#: tips:333
 msgid "Pipe:"
 msgstr "Rør:"
 
-#: tips:331
+#: tips:334
 msgid "Socket:"
 msgstr "Stik:"
 
-#: tips:333
+#: tips:336
 msgid ""
 "Error, such as a symlink which points to a non-existant file, or a file "
 "which the filer does not have permission to examine."
@@ -5790,19 +5818,19 @@ msgstr ""
 "Fejl, som f.eks. en symbolsk lænke der peger mod en ikke-eksisterende fil, "
 "eller en fil som der er problemer med at undersøge."
 
-#: tips:334
+#: tips:337
 msgid "Character device:"
 msgstr "Karakter-enhed:"
 
-#: tips:335
+#: tips:338
 msgid "Block device:"
 msgstr "Blok-enhed:"
 
-#: tips:336
+#: tips:339
 msgid "Door:"
 msgstr "Dør:"
 
-#: tips:337
+#: tips:340
 msgid ""
 "Door files are a bit like sockets or pipes, and have only been seen on "
 "Solaris."
@@ -5810,73 +5838,73 @@ msgstr ""
 "Dør-filer er lidt ligesom stik eller rør, og findes (indtil videre) kun "
 "under Solaris."
 
-#: tips:338
+#: tips:341
 msgid "Executable file:"
 msgstr "Udførbar fil:"
 
-#: tips:339
+#: tips:342
 msgid "Application directory:"
 msgstr "Program-mappe:"
 
-#: tips:340
+#: tips:343
 msgid "Unknown type:"
 msgstr "Ukendt type:"
 
-#: tips:341
+#: tips:344
 #, fuzzy
 msgid "Background colour"
 msgstr "Baggrund:"
 
-#: tips:342
+#: tips:345
 #, fuzzy
 msgid "Use custom background colour:"
 msgstr "Baggrund:"
 
-#: tips:343 ../Templates.ui.h:14
+#: tips:346 ../Templates.ui.h:14
 #, fuzzy
 msgid "Transparency"
 msgstr "Oversættelse"
 
-#: tips:344
+#: tips:347
 #, fuzzy
 msgid "Icon View:"
 msgstr "Ikon Visning"
 
-#: tips:346
+#: tips:349
 msgid ""
 "This depends on your environment. Basically if your windows have shadows, "
 "then they can also be transparent."
 msgstr ""
 
-#: tips:347
+#: tips:350
 msgid "Stylesheet"
 msgstr ""
 
-#: tips:348
+#: tips:351
 msgid "Reload stylesheet"
 msgstr ""
 
-#: tips:349
+#: tips:352
 msgid "Compatibility"
 msgstr "Kompatibilitet"
 
-#: tips:350
+#: tips:353
 msgid "Command line program"
 msgstr ""
 
-#: tips:351
+#: tips:354
 msgid "Make script"
 msgstr ""
 
-#: tips:352
+#: tips:355
 msgid "Window manager problems"
 msgstr "Vindues-håndterings-problemer"
 
-#: tips:353
+#: tips:356
 msgid "Override window manager control of the pinboard and panels"
 msgstr "Tilsidesæt vindues-behanderens kontrol af opslagstavlen og paneler"
 
-#: tips:354
+#: tips:357
 msgid ""
 "Some window managers don't support the new Extended Window Manager Hints "
 "system, and so treat the pinboard and panels like normal windows. Turn this "
@@ -5891,11 +5919,11 @@ msgstr ""
 "tittelbjælker og andre dekorationer på paneler, eller at begge dele er at "
 "finde i vindues-listen."
 
-#: tips:355
+#: tips:358
 msgid "Pass all backdrop mouse clicks to window manager"
 msgstr "Videresend alle museklik på baggrunden til vindues-håndteringen"
 
-#: tips:356
+#: tips:359
 msgid ""
 "Normally, right clicking on the desktop background will open the pinboard "
 "menu and left clicking will clear the selection. Turn this on to forward the "
@@ -5906,11 +5934,11 @@ msgstr ""
 "slået til, vil alle klik blive sendt videre til vindues-håndteringen i "
 "stedet. Klik på ikoner vil ikke blive videresendt."
 
-#: tips:357
+#: tips:360
 msgid "Blackbox root menus hack"
 msgstr "Blackbox rod-menu-rettelse"
 
-#: tips:358
+#: tips:361
 msgid ""
 "Blackbox, Fluxbox and similar window managers do not yet work well with the "
 "ROX-Filer pinboard. This option enables some workarounds. These window "
@@ -5922,11 +5950,11 @@ msgstr ""
 "lapninger for dette. Disse vindues-håndterere forventes at ændre deres "
 "opførsel i nyere udgaver, så dette ikke bliver nødvendigt."
 
-#: tips:359
+#: tips:362
 msgid "Panel is a 'dock'"
 msgstr "Panelet er en 'dok'"
 
-#: tips:360
+#: tips:363
 #, fuzzy
 msgid ""
 "Makes sure panels stay against screen edges. Disable this option if the "
@@ -5936,37 +5964,37 @@ msgstr ""
 "Slå denne funktion fra, hvis du ikke ønsker at paneler ligger ovenover andre "
 "vinduer. Dette kræver en genstart af programmet for at virke."
 
-#: tips:361
+#: tips:364
 #, fuzzy
 msgid "Panel stays on top"
 msgstr "Panel-stil"
 
-#: tips:362
+#: tips:365
 msgid ""
 "Keeps the panel above other windows. Enable this option to make sure the "
 "dock option works correctly in some versions of compiz. May require a "
 "restart to take effect."
 msgstr ""
 
-#: tips:363
+#: tips:366
 msgid "Panel confined to work area"
 msgstr ""
 
-#: tips:364
+#: tips:367
 msgid ""
 "Keeps the panel confined to the work area specified by the Extended Window "
 "Manager Specification. Applies to new panels."
 msgstr ""
 
-#: tips:365
+#: tips:368
 msgid "Drag and drop"
 msgstr "Træk og slip"
 
-#: tips:366
+#: tips:369
 msgid "Don't use hostnames"
 msgstr "Bug ikke værtsnavn"
 
-#: tips:367
+#: tips:370
 msgid ""
 "Some older applications don't support XDND fully and may need to have this "
 "option turned on. Use this if dragging files to an application shows a + "
@@ -5976,12 +6004,12 @@ msgstr ""
 "at denne indstilling er slået til. Slå denne til hvis træk af filer til et "
 "program viser et + tegn på muse-pointeren men trækket ikke virker."
 
-#: tips:369
+#: tips:372
 #, fuzzy
 msgid "Don't use extended attributes"
 msgstr "Bug ikke værtsnavn"
 
-#: tips:370
+#: tips:373
 msgid ""
 "This disables the use of extended attributes available in newer operating "
 "systems and file systems.  With this option set the 'Set Type' menu entry is "
@@ -5989,52 +6017,52 @@ msgid ""
 "the properties window does not report extended attributes."
 msgstr ""
 
-#: tips:371
+#: tips:374
 #, fuzzy
 msgid "Fast string width"
 msgstr "Største vinduesstørrelse:"
 
-#: tips:372
+#: tips:375
 msgid "Enable this to compute label sizes faster in small-icon mode."
 msgstr ""
 
-#: tips:373
+#: tips:376
 msgid "Purge Dir Cache"
 msgstr ""
 
-#: tips:374
+#: tips:377
 msgid "Don't check this if you haven't problems with RAM."
 msgstr ""
 
-#: tips:375
+#: tips:378
 msgid "Take control of window move on auto-resize"
 msgstr ""
 
-#: tips:376
+#: tips:379
 msgid ""
 "When this is on, rox rather than the window manager, handles window move. "
 "When this is off, pointer warp on auto-move is disabled."
 msgstr ""
 
-#: tips:377
+#: tips:380
 #, fuzzy
 msgid "Bottom gap:"
 msgstr "Bund-margen"
 
-#: tips:379 tips:382
+#: tips:382 tips:385
 msgid ""
 "For the overridden auto-move in the auto-resize and the display settings."
 msgstr ""
 
-#: tips:380
+#: tips:383
 msgid "Right gap:"
 msgstr ""
 
-#: tips:383
+#: tips:386
 msgid "Disable pointer warp"
 msgstr ""
 
-#: tips:384
+#: tips:387
 msgid ""
 "Check this if you don't want your mouse pointer to be moved on window shrink/"
 "auto-move."

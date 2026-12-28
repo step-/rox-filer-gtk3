@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ROX-Filer 2.1.6\n"
 "Report-Msgid-Bugs-To: <https://github.com/step-/rox-filer-gtk3/issues>\n"
-"POT-Creation-Date: 2026-12-09 09:41+0100\n"
+"POT-Creation-Date: 2026-12-27 22:27+0100\n"
 "PO-Revision-Date: 2005-12-27 19:01+0200\n"
 "Last-Translator: Teet Tärno <devlin@hot.ee>\n"
 "Language-Team: Estonian <et@li.org>\n"
@@ -16,7 +16,7 @@ msgstr ""
 msgid "<src>"
 msgstr ""
 
-#: abox.c:212 bulk_rename.c:81 filer.c:5091 gtksavebox.c:300 gui_support.c:196
+#: abox.c:212 bulk_rename.c:81 filer.c:5092 gtksavebox.c:300 gui_support.c:196
 #: icon.c:923
 #, fuzzy
 msgid "_Cancel"
@@ -26,7 +26,7 @@ msgstr "Tühista"
 msgid "Cancel remaining operations"
 msgstr ""
 
-#: abox.c:216 bookmarks.c:249 gui_support.c:200 infobox.c:142 menu.c:3816
+#: abox.c:216 bookmarks.c:249 gui_support.c:200 infobox.c:142 menu.c:3835
 #: pinboard.c:850 type.c:1273 usericons.c:506 xtypes.c:873
 #, fuzzy
 msgid "_Close"
@@ -96,11 +96,11 @@ msgstr "Faili '%s' loomisel oli viga: %s"
 msgid "Export results"
 msgstr ""
 
-#: abox.c:782 infobox.c:882 tips:54 tips:116
+#: abox.c:782 infobox.c:882 tips:54 tips:119
 msgid "Name"
 msgstr "Nimi"
 
-#: abox.c:788 menu.c:1149
+#: abox.c:788 menu.c:1165
 msgid "Directory"
 msgstr "Kataloog"
 
@@ -643,7 +643,7 @@ msgstr "!'%s' on sümbolviit\n"
 msgid "You need to select some items to search through"
 msgstr "Palun valige mõni kataloog, millest otsida"
 
-#: action.c:2380 menu.c:1040
+#: action.c:2380 menu.c:1055
 msgid "Find"
 msgstr "Otsi"
 
@@ -663,7 +663,7 @@ msgstr "Ühenda / Lahuta"
 msgid "ROX-Filer does not yet support mount points on your system. Sorry."
 msgstr "Vabandust, aga ROX-Filer ei toeta teie masinas veel ühenduspunkte"
 
-#: action.c:2493 menu.c:1005 tips:256
+#: action.c:2493 menu.c:1020 tips:259
 msgid "Delete"
 msgstr "Kustuta"
 
@@ -676,7 +676,7 @@ msgid "Don't confirm deletion of non-writeable items"
 msgstr "Kirjutuskeeluga objektide kustutamisel ära küsi kinnitust"
 
 #: action.c:2510 action.c:2572 action.c:2638 action.c:2729 action.c:2787
-#: tips:263
+#: tips:266
 msgid "Brief"
 msgstr "Lühidalt"
 
@@ -708,7 +708,7 @@ msgstr "go-rwx (Luba ligipääs vaid omanikule)"
 msgid "go=u-w (Public access, not write)"
 msgstr "go=u-w (Luba kõigil lugeda, keela kirjutamine)"
 
-#: action.c:2557 menu.c:1035 tips:79 tips:122
+#: action.c:2557 menu.c:1050 tips:82 tips:125
 msgid "Permissions"
 msgstr "Õigused"
 
@@ -716,7 +716,7 @@ msgstr "Õigused"
 msgid "Don't list processed files"
 msgstr "Ära näita käsitletud faile"
 
-#: action.c:2575 action.c:2641 tips:265
+#: action.c:2575 action.c:2641 tips:268
 msgid "Recurse"
 msgstr "Rekursiivne"
 
@@ -744,7 +744,7 @@ msgstr "Muuda ka alamkataloogide sisu"
 msgid "Type:"
 msgstr "Tüüp:"
 
-#: action.c:2696 dnd.c:1201 menu.c:991 tips:250
+#: action.c:2696 dnd.c:1201 menu.c:1006 tips:253
 msgid "Copy"
 msgstr "Kopeeri"
 
@@ -753,29 +753,29 @@ msgstr "Kopeeri"
 msgid "Don't confirm over-write."
 msgstr "Ära küsi kinnitust iga kord"
 
-#: action.c:2717 action.c:2775 tips:271
+#: action.c:2717 action.c:2775 tips:274
 msgid "Ignore Older"
 msgstr ""
 
-#: action.c:2718 action.c:2776 tips:272
+#: action.c:2718 action.c:2776 tips:275
 #, fuzzy
 msgid "Silently ignore if source is older than destination."
 msgstr "Kirjuta üle vaid siis, kui lähtefail on uuem."
 
-#: action.c:2721 action.c:2779 tips:269
+#: action.c:2721 action.c:2779 tips:272
 msgid "Newer"
 msgstr "Uuem"
 
-#: action.c:2722 action.c:2780 tips:270
+#: action.c:2722 action.c:2780 tips:273
 #, fuzzy
 msgid "Always over-write if source is newer than destination."
 msgstr "Kirjuta üle vaid siis, kui lähtefail on uuem."
 
-#: action.c:2725 action.c:2783 tips:267
+#: action.c:2725 action.c:2783 tips:270
 msgid "Merge"
 msgstr ""
 
-#: action.c:2726 action.c:2784 tips:268
+#: action.c:2726 action.c:2784 tips:271
 #, fuzzy
 msgid "Always merge directories."
 msgstr "kataloogid"
@@ -784,7 +784,7 @@ msgstr "kataloogid"
 msgid "Only log directories as they are copied"
 msgstr "Näita vaid kopeeritavaid katalooge"
 
-#: action.c:2754 dnd.c:1202 tips:252
+#: action.c:2754 dnd.c:1202 tips:255
 msgid "Move"
 msgstr "Tõsta"
 
@@ -792,11 +792,11 @@ msgstr "Tõsta"
 msgid "Don't log each file as it is moved"
 msgstr "Ära näita iga faili, mida tõstetakse"
 
-#: action.c:2811 tips:254
+#: action.c:2811 tips:257
 msgid "Link"
 msgstr "Loo viit"
 
-#: action.c:2837 appmenu.c:175 appmenu.c:247 filer.c:994 infobox.c:1166
+#: action.c:2837 appmenu.c:175 appmenu.c:247 filer.c:995 infobox.c:1166
 msgid "Eject"
 msgstr "Väljasta"
 
@@ -824,7 +824,7 @@ msgstr " mõjutab faili töölaual või paneelil - kas kustutan siiski? "
 msgid " will affect some items on the pinboard or panel - really delete them?"
 msgstr " mõjutab faile töölaual või paneelil - kas kustutan siiski?"
 
-#: appmenu.c:162 menu.c:989
+#: appmenu.c:162 menu.c:1004
 #, fuzzy
 msgid "_Send To..."
 msgstr "Ava kasutades..."
@@ -833,7 +833,7 @@ msgstr "Ava kasutades..."
 msgid "<missing label>"
 msgstr "<Kirjeldus puudub>"
 
-#: appmenu.c:517 menu.c:3101
+#: appmenu.c:517 menu.c:3120
 #, fuzzy
 msgid "Customise..."
 msgstr "Kohanda"
@@ -856,7 +856,7 @@ msgstr "Pealkiri"
 msgid "Path"
 msgstr "Tee"
 
-#: bookmarks.c:373 filer.c:5096 gui_support.c:198 usericons.c:359
+#: bookmarks.c:373 filer.c:5097 gui_support.c:198 usericons.c:359
 #, fuzzy
 msgid "_Delete"
 msgstr "Kustuta"
@@ -1096,35 +1096,35 @@ msgstr "Ei õnnestu lugeda kataloogi %s"
 msgid "Can't open directory: %s"
 msgstr "Kataloogi %s ei õnnestu avada"
 
-#: display.c:696 tips:59 tips:120
+#: display.c:726 tips:60 tips:123
 msgid "Size"
 msgstr "Suurus"
 
-#: display.c:697
+#: display.c:727
 msgid "┤"
 msgstr ""
 
-#: display.c:698
+#: display.c:728
 msgid "┐"
 msgstr ""
 
-#: display.c:699
+#: display.c:729
 msgid "┘"
 msgstr ""
 
-#: display.c:701
+#: display.c:731
 msgid "├"
 msgstr ""
 
-#: display.c:701
+#: display.c:731
 msgid "┌"
 msgstr ""
 
-#: display.c:702
+#: display.c:732
 msgid "┼"
 msgstr ""
 
-#: display.c:983
+#: display.c:1013
 #, c-format
 msgid "lstat(2) failed: %s"
 msgstr "lstat(2) ebaõnnestus: %s"
@@ -1208,12 +1208,12 @@ msgid ""
 msgstr ""
 "Võrgust pole võimalik andmeid saada (application/octet-stream pole saadaval)"
 
-#: dnd.c:1111 menu.c:4022
+#: dnd.c:1111 menu.c:4041
 msgid ""
 "Some of these files are on a different machine - they will be ignored - sorry"
 msgstr "Vabandust - osad failid jätan vahele, kuna need asuvad teises masinas"
 
-#: dnd.c:1120 menu.c:4030
+#: dnd.c:1120 menu.c:4049
 msgid ""
 "None of these files are on the local machine - I can't operate on multiple "
 "remote files - sorry."
@@ -1225,7 +1225,7 @@ msgstr ""
 msgid "Unknown action requested"
 msgstr "Sooviti tundmatut tegevus"
 
-#: dnd.c:1145 menu.c:4048
+#: dnd.c:1145 menu.c:4067
 #, c-format
 msgid "Error getting file list: %s"
 msgstr "Viga failide nimekirja hankides: %s"
@@ -1291,7 +1291,7 @@ msgstr ""
 "Puudub ligipääs: '%s':\n"
 "%s"
 
-#: filer.c:804
+#: filer.c:805
 #, c-format
 msgid ""
 "Error scanning '%s':\n"
@@ -1300,7 +1300,7 @@ msgstr ""
 "Viga '%s' skaneerimisel:\n"
 "%s\n"
 
-#: filer.c:968
+#: filer.c:969
 msgid ""
 "Do you want to unmount this device?\n"
 "\n"
@@ -1310,19 +1310,19 @@ msgstr ""
 "\n"
 "Pärast lahutamist on seadme/ketta eemaldamine ohutu."
 
-#: filer.c:972 filer.c:987 infobox.c:1164 menu.c:1699
+#: filer.c:973 filer.c:988 infobox.c:1164 menu.c:1718
 msgid "Unmount"
 msgstr "Lahuta"
 
-#: filer.c:974
+#: filer.c:975
 msgid "Perform the same action in future for this mount point"
 msgstr ""
 
-#: filer.c:981
+#: filer.c:982
 msgid "No change"
 msgstr "Pole muutust"
 
-#: filer.c:1612
+#: filer.c:1613
 #, fuzzy, c-format
 msgid ""
 "Group %s is not set. Select some files and press Ctrl+%s to set the group. "
@@ -1333,7 +1333,7 @@ msgstr ""
 "Ctrl+%s. Failide hiljem uuesti valimiseks vajutage vaid %s. "
 "Numbriklahvistiku kasutamisel peab Teil Numlock aktiivne olema"
 
-#: filer.c:1618
+#: filer.c:1619
 #, fuzzy, c-format
 msgid ""
 "Group %s is not set. Select some files and press Ctrl+%s to set the group. "
@@ -1344,148 +1344,148 @@ msgstr ""
 "Ctrl+%s. Failide hiljem uuesti valimiseks vajutage vaid %s. "
 "Numbriklahvistiku kasutamisel peab Teil Numlock aktiivne olema"
 
-#: filer.c:3020
+#: filer.c:3021
 msgid "A"
 msgstr "A"
 
-#: filer.c:3021 filer.c:3033
+#: filer.c:3022 filer.c:3034
 msgid "!"
 msgstr ""
 
-#: filer.c:3024 find.c:924
+#: filer.c:3025 find.c:924
 msgid "G"
 msgstr "G"
 
-#: filer.c:3029
+#: filer.c:3030
 msgid "S"
 msgstr "S"
 
-#: filer.c:3034
+#: filer.c:3035
 msgid "T"
 msgstr "T"
 
-#: filer.c:3035
+#: filer.c:3036
 msgid "D"
 msgstr ""
 
-#: filer.c:3036
+#: filer.c:3037
 msgid "F"
 msgstr ""
 
-#: filer.c:3046
+#: filer.c:3047
 msgid "ALL, "
 msgstr ""
 
-#: filer.c:3046
+#: filer.c:3047
 msgid "Not ALL, "
 msgstr ""
 
-#: filer.c:3051
+#: filer.c:3052
 #, c-format
 msgid "Glob (%s), "
 msgstr "Glob (%s), "
 
-#: filer.c:3059
+#: filer.c:3060
 msgid "Scanning, "
 msgstr "Skaneerin, "
 
-#: filer.c:3062
+#: filer.c:3063
 msgid "Thumbs, "
 msgstr "Pisipildid, "
 
-#: filer.c:3062
+#: filer.c:3063
 #, fuzzy
 msgid "Not Thumbs, "
 msgstr "Pisipildid, "
 
-#: filer.c:3063
+#: filer.c:3064
 msgid "Dirs only, "
 msgstr ""
 
-#: filer.c:3064
+#: filer.c:3065
 msgid "Files only, "
 msgstr ""
 
-#: filer.c:3534
+#: filer.c:3535
 msgid "Symbolic link to "
 msgstr "Sümbolviit failile "
 
-#: filer.c:3587
+#: filer.c:3588
 msgid "This filename is not valid UTF-8. You should rename it.\n"
 msgstr "Failinimi pole kodeeringus UTF-8. Te peaksite faili ümber nimetama.\n"
 
-#: filer.c:4018 menu.c:4209
+#: filer.c:4019 menu.c:4228
 msgid "Item no longer exists!"
 msgstr "Objekti pole enam olemas!"
 
-#: filer.c:4850
+#: filer.c:4851
 msgid "▼"
 msgstr ""
 
-#: filer.c:4850
+#: filer.c:4851
 msgid "▽"
 msgstr ""
 
-#: filer.c:4861
+#: filer.c:4862
 msgid "▷"
 msgstr ""
 
-#: filer.c:4861
+#: filer.c:4862
 msgid "▶"
 msgstr ""
 
-#: filer.c:5100 icon.c:925 options.c:975
+#: filer.c:5101 icon.c:925 options.c:975
 msgid "_OK"
 msgstr ""
 
-#: filer.c:5109
+#: filer.c:5110
 msgid "Select display properties to save"
 msgstr "Vali ekraani asetused, mida salvestada"
 
-#: filer.c:5114
+#: filer.c:5115
 msgid "<b>Save display settings for parent directory/*</b>"
 msgstr ""
 
-#: filer.c:5115
+#: filer.c:5116
 msgid "<b>Save display settings for directory</b>"
 msgstr ""
 
-#: filer.c:5122
+#: filer.c:5123
 #, fuzzy
 msgid "Select settings to save"
 msgstr "Vali ekraani asetused, mida salvestada"
 
-#: filer.c:5129
+#: filer.c:5130
 msgid "Position"
 msgstr "Asukoht"
 
-#: filer.c:5134
+#: filer.c:5135
 #, fuzzy
 msgid "Window size"
 msgstr "Aken"
 
-#: filer.c:5139
+#: filer.c:5140
 msgid "Show hidden"
 msgstr "Näita peidetud"
 
-#: filer.c:5145
+#: filer.c:5146
 #, fuzzy
 msgid "Display style (Icon size)"
 msgstr "Vaate stiil"
 
-#: filer.c:5151
+#: filer.c:5152
 msgid "Sort type and order"
 msgstr "Sorteerimistüüp ja järjekord"
 
-#: filer.c:5156
+#: filer.c:5157
 msgid "Details"
 msgstr "Lisainfo"
 
-#: filer.c:5161 tips:159 tips:160
+#: filer.c:5162 tips:162 tips:163
 msgid "Thumbnails"
 msgstr "Pisipildid"
 
-#: filer.c:5167
+#: filer.c:5168
 msgid "Filter"
 msgstr "Filter"
 
@@ -1801,7 +1801,7 @@ msgstr ""
 msgid "(click to set)"
 msgstr "(Valimiseks klõpsa)"
 
-#: icon.c:298 log.c:111 menu.c:1519
+#: icon.c:298 log.c:111 menu.c:1538
 #, c-format
 msgid "%s '%s'"
 msgstr "%s·'%s'"
@@ -1831,7 +1831,7 @@ msgstr ""
 msgid "You must open the menu over an item"
 msgstr "Palun avage menüü mõne elemendi kohal"
 
-#: icon.c:696 menu.c:2212
+#: icon.c:696 menu.c:2231
 msgid "You can only set the run action for a regular file"
 msgstr "Faili käivitajat saate muuta vaid tavafailide puhul"
 
@@ -1877,23 +1877,23 @@ msgstr ""
 msgid "_ROX-Filer"
 msgstr "ROX-Filer"
 
-#: icon.c:1404 menu.c:1198
+#: icon.c:1404 menu.c:1215
 msgid "About ROX-Filer..."
 msgstr "ROX-Filer'i kohta..."
 
-#: icon.c:1405 menu.c:1200
+#: icon.c:1405 menu.c:1217
 msgid "Show Help Files"
 msgstr "Näita abiinfot"
 
-#: icon.c:1406 menu.c:1203
+#: icon.c:1406 menu.c:1220
 msgid "Manual"
 msgstr "Juhend"
 
-#: icon.c:1408 menu.c:1143
+#: icon.c:1408 menu.c:1159
 msgid "Options..."
 msgstr "Eelistused..."
 
-#: icon.c:1409 menu.c:1160
+#: icon.c:1409 menu.c:1176
 msgid "Home Directory"
 msgstr "Kodukataloog"
 
@@ -1901,19 +1901,19 @@ msgstr "Kodukataloog"
 msgid "File"
 msgstr "Fail"
 
-#: icon.c:1413 menu.c:1010 menu.c:1715
+#: icon.c:1413 menu.c:1025 menu.c:1734
 msgid "Shift Open"
 msgstr "Ava tekstina"
 
-#: icon.c:1414 menu.c:1027
+#: icon.c:1414 menu.c:1042
 msgid "Properties"
 msgstr "Omadused"
 
-#: icon.c:1415 menu.c:1017
+#: icon.c:1415 menu.c:1032
 msgid "Set Run Action..."
 msgstr "Sea avaja..."
 
-#: icon.c:1416 menu.c:1020
+#: icon.c:1416 menu.c:1035
 msgid "Set Icon..."
 msgstr "Sea ikoon..."
 
@@ -1934,7 +1934,7 @@ msgstr "Kas tõesti soovite avada %d akent?"
 msgid "Show Info"
 msgstr "Näita infot"
 
-#: infobox.c:139 menu.c:1524
+#: infobox.c:139 menu.c:1543
 msgid "(bad utf-8)"
 msgstr "(vigane utf-8)"
 
@@ -1998,7 +1998,7 @@ msgstr ""
 "%s peale ebaõnnestus\n"
 "(märkus: vana viit kustutati)"
 
-#: infobox.c:620 tips:332
+#: infobox.c:620 tips:335
 msgid "Error:"
 msgstr "Viga:"
 
@@ -2096,11 +2096,11 @@ msgstr "file(1) ütleb... %s"
 msgid "Could not change permissions: %s"
 msgstr "Ei suutnud muuta %s loabitte"
 
-#: infobox.c:1058 tips:124
+#: infobox.c:1058 tips:127
 msgid "Owner"
 msgstr "Omanik"
 
-#: infobox.c:1060 tips:126
+#: infobox.c:1060 tips:129
 msgid "Group"
 msgstr "Grupp"
 
@@ -2434,7 +2434,7 @@ msgid ""
 "Right-click for a list of versions."
 msgstr ""
 
-#: main.c:1497 menu.c:2341 menu.c:2461 menu.c:2467
+#: main.c:1497 menu.c:2360 menu.c:2480 menu.c:2486
 #, c-format
 msgid "Error creating '%s': %s"
 msgstr "Faili '%s' loomisel oli viga: %s"
@@ -2462,331 +2462,336 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: see also the "App dir" msgid => "App..."
-#: menu.c:983
+#: menu.c:998
 msgid "_App..."
 msgstr ""
 
-#: menu.c:994
+#: menu.c:1009
 #, fuzzy
 msgid "Cut"
 msgstr "Loenda"
 
-#: menu.c:997
+#: menu.c:1012
 msgid "Duplicate..."
 msgstr ""
 
-#: menu.c:1000
+#: menu.c:1015
 msgid "Rename..."
 msgstr "Nimeta ümber..."
 
-#: menu.c:1003
+#: menu.c:1018
 msgid "Link..."
 msgstr "Loo viit..."
 
-#: menu.c:1024
+#: menu.c:1039
 #, fuzzy
 msgid "Extended attributes..."
 msgstr "Laiendatud atribuudid"
 
-#: menu.c:1030
+#: menu.c:1045
 msgid "Count"
 msgstr "Loenda"
 
-#: menu.c:1033
+#: menu.c:1048
 msgid "Set Type..."
 msgstr "Sea tüüp..."
 
-#: menu.c:1051
+#: menu.c:1066
 #, fuzzy
 msgid "_Display"
 msgstr "Vaade"
 
-#: menu.c:1054
+#: menu.c:1069
 msgid "Icons View"
 msgstr "Ikoonivaade"
 
-#: menu.c:1055
+#: menu.c:1070
 #, fuzzy
 msgid "Icons With Sizes"
 msgstr "Ikoonid ja..."
 
-#: menu.c:1056
+#: menu.c:1071
 #, fuzzy
 msgid "Icons With Times"
 msgstr "Ikooniteema"
 
-#: menu.c:1057
+#: menu.c:1072
 #, fuzzy
 msgid "Icons With Permissions"
 msgstr "Õigused"
 
-#: menu.c:1058
+#: menu.c:1073
 #, fuzzy
 msgid "Icons With Types"
 msgstr "Ikoonid ja..."
 
-#: menu.c:1060 tips:52 tips:102 tips:103
+#: menu.c:1075 tips:52 tips:105 tips:106
 msgid "List View"
 msgstr "Loend-vaade"
 
-#: menu.c:1064
+#: menu.c:1079
 msgid "Bigger Icons"
 msgstr "Suuremad ikoonid"
 
-#: menu.c:1066
+#: menu.c:1081
 msgid "Smaller Icons"
 msgstr "Väiksemad ikoonid"
 
-#: menu.c:1068 tips:75
+#: menu.c:1083 tips:78
 msgid "Automatic"
 msgstr "Automaatne"
 
-#: menu.c:1075
+#: menu.c:1090
 msgid "Sort by Name"
 msgstr "Sorteeri nime järgi"
 
-#: menu.c:1076
+#: menu.c:1091
+#, fuzzy
+msgid "Sort by Name (lexicographic)"
+msgstr "Sorteeri kuupäeva järgi"
+
+#: menu.c:1092
 msgid "Sort by Type"
 msgstr "Sorteeri tüübi järgi"
 
-#: menu.c:1077
+#: menu.c:1093
 #, fuzzy
 msgid "Sort by Date (atime)"
 msgstr "Sorteeri kuupäeva järgi"
 
-#: menu.c:1078
+#: menu.c:1094
 #, fuzzy
 msgid "Sort by Date (ctime)"
 msgstr "Sorteeri kuupäeva järgi"
 
-#: menu.c:1079
+#: menu.c:1095
 #, fuzzy
 msgid "Sort by Date (mtime)"
 msgstr "Sorteeri kuupäeva järgi"
 
-#: menu.c:1080
+#: menu.c:1096
 msgid "Sort by Size"
 msgstr "Sorteeri suuruse järgi"
 
-#: menu.c:1081 toolbar.c:576
+#: menu.c:1097
 #, fuzzy
 msgid "Sort by Permissions"
 msgstr "Õigused"
 
-#: menu.c:1082
+#: menu.c:1098
 msgid "Sort by Owner"
 msgstr "Sorteeri omaniku järgi"
 
-#: menu.c:1083
+#: menu.c:1099
 msgid "Sort by Group"
 msgstr "Sorteeri grupi järgi"
 
-#: menu.c:1085
+#: menu.c:1101
 msgid "Reversed"
 msgstr "Pööratud järjekorras"
 
-#: menu.c:1089
+#: menu.c:1105
 msgid "Show Hidden"
 msgstr "Näita peidetud"
 
-#: menu.c:1091
+#: menu.c:1107
 #, fuzzy
 msgid "Show Only Files"
 msgstr "Näita abiinfot"
 
-#: menu.c:1092
+#: menu.c:1108
 #, fuzzy
 msgid "Show Only Directories"
 msgstr "pole katalooge)\n"
 
-#: menu.c:1093
+#: menu.c:1109
 msgid "Filter Files..."
 msgstr "Filtreeri faile..."
 
-#: menu.c:1094
+#: menu.c:1110
 #, fuzzy
 msgid "Temp Filter..."
 msgstr "Filtreeri faile..."
 
-#: menu.c:1095
+#: menu.c:1111
 msgid "Filter Directories With Files"
 msgstr ""
 
-#: menu.c:1097
+#: menu.c:1113
 msgid "Show Thumbnails"
 msgstr "Näita pisipilte"
 
-#: menu.c:1099
+#: menu.c:1115
 msgid "Refresh"
 msgstr "Värskenda"
 
-#: menu.c:1101
+#: menu.c:1117
 #, fuzzy
 msgid "Refresh Thumbs"
 msgstr "Värskenda"
 
-#: menu.c:1104
+#: menu.c:1120
 msgid "Save Display Settings..."
 msgstr "Salvesta ekraaniasetused..."
 
-#: menu.c:1106
+#: menu.c:1122
 #, fuzzy
 msgid "Save Display Settings to Parent..."
 msgstr "Salvesta ekraaniasetused ülemkataloogi..."
 
-#: menu.c:1130
+#: menu.c:1146
 #, fuzzy
 msgid "_Select"
 msgstr "Vali"
 
-#: menu.c:1132
+#: menu.c:1148
 msgid "Select All"
 msgstr "Vali kõik"
 
-#: menu.c:1134
+#: menu.c:1150
 msgid "Clear Selection"
 msgstr "Tühista valik"
 
-#: menu.c:1135
+#: menu.c:1151
 msgid "Invert Selection"
 msgstr "Pööra valik ümber"
 
-#: menu.c:1136
+#: menu.c:1152
 msgid "Select by Name..."
 msgstr "Vali nime järgi..."
 
-#: menu.c:1138
+#: menu.c:1154
 #, fuzzy
 msgid "Reg Select..."
 msgstr "Vali mustri abil..."
 
-#: menu.c:1140
+#: menu.c:1156
 msgid "Select If..."
 msgstr "Vali mustri abil..."
 
-#: menu.c:1144
+#: menu.c:1160
 msgid "Paste"
 msgstr ""
 
-#: menu.c:1147
+#: menu.c:1163
 #, fuzzy
 msgid "_New"
 msgstr "Uus"
 
-#: menu.c:1150
+#: menu.c:1166
 msgid "Blank File"
 msgstr "Tühi fail"
 
-#: menu.c:1151
+#: menu.c:1167
 msgid "Customise Menu..."
 msgstr "Kohanda menüüd..."
 
-#: menu.c:1154
+#: menu.c:1170
 #, fuzzy
 msgid "_Window"
 msgstr "Aken"
 
-#: menu.c:1156
+#: menu.c:1172
 msgid "Parent, New Window"
 msgstr "Ava ülemine kataloog uues aknas"
 
-#: menu.c:1157
+#: menu.c:1173
 msgid "Parent, Same Window"
 msgstr "Ava ülemine kataloog samas aknas"
 
-#: menu.c:1159 tips:46
+#: menu.c:1175 tips:46
 msgid "New Window"
 msgstr "Uus aken"
 
-#: menu.c:1163
+#: menu.c:1179
 msgid "Show Bookmarks"
 msgstr "Näita järjehoidjaid"
 
-#: menu.c:1166
+#: menu.c:1182
 #, fuzzy
 msgid "Show Log"
 msgstr "Näita infot"
 
-#: menu.c:1169
+#: menu.c:1185
 msgid "Follow Symbolic Links"
 msgstr "Järgi sümbolviitu"
 
-#: menu.c:1171
+#: menu.c:1187
 msgid "Resize Window"
 msgstr "Kohalda akna suurust"
 
-#: menu.c:1173
+#: menu.c:1189
 msgid "Close Window"
 msgstr "Sulge aken"
 
-#: menu.c:1179
+#: menu.c:1195
 msgid "Enter Path..."
 msgstr "Sisesta tee..."
 
-#: menu.c:1181
+#: menu.c:1197
 msgid "Shell Command..."
 msgstr "Käsurea korraldus..."
 
-#: menu.c:1183
+#: menu.c:1199
 msgid "Terminal Here"
 msgstr "Terminal siia"
 
-#: menu.c:1185
+#: menu.c:1201
 msgid "Switch to Terminal"
 msgstr "Hüppa terminali"
 
-#: menu.c:1187
+#: menu.c:1203
 #, fuzzy
 msgid "_Pinboard"
 msgstr "Töölaud"
 
-#: menu.c:1189 pinboard.c:2469
+#: menu.c:1205 pinboard.c:2469
 msgid "Backdrop..."
 msgstr "Taust..."
 
-#: menu.c:1192 pinboard.c:2473
+#: menu.c:1209 pinboard.c:2473
 #, fuzzy
 msgid "Add _Panel"
 msgstr "Paneel"
 
-#: menu.c:1196
+#: menu.c:1213
 #, fuzzy
 msgid "_Help"
 msgstr "Abi"
 
-#: menu.c:1206
+#: menu.c:1223
 #, fuzzy
 msgid "Customise Dir Menu..."
 msgstr "Kohanda menüüd..."
 
 #. TRANSLATORS: underscore (_) marks the mnemonic
-#: menu.c:1508
+#: menu.c:1527
 #, fuzzy
 msgid "Next _Click"
 msgstr "Järgmine klõps"
 
-#: menu.c:1531
+#: menu.c:1550
 #, c-format
 msgid "%d items"
 msgstr "%d elementi"
 
-#: menu.c:1701
+#: menu.c:1720
 msgid "Open unmounted"
 msgstr "Ava, aga ära ühenda"
 
-#: menu.c:1704
+#: menu.c:1723
 msgid "Show Target"
 msgstr "Näita sihtkohta"
 
-#: menu.c:1706
+#: menu.c:1725
 msgid "Look Inside"
 msgstr "Vaata sisse"
 
-#: menu.c:1708
+#: menu.c:1727
 msgid "Open As Text"
 msgstr "Ava tekstina"
 
-#: menu.c:1936
+#: menu.c:1955
 msgid ""
 "Extended attributes, used to store types, are not supported for this file or "
 "files.\n"
@@ -2800,15 +2805,15 @@ msgstr ""
 "teegil, või ka lihtsalt peaksite failisüsteemi ühendamisel edastama õige "
 "suvandi ('user_xattr' Linuxi puhul)."
 
-#: menu.c:1942
+#: menu.c:1961
 msgid "Setting type not supported for some of these files"
 msgstr "Tüübi seadmine pole mõnede antud failide puhul toetatud"
 
-#: menu.c:1980
+#: menu.c:1999
 msgid "_Relative link"
 msgstr "_Relative link"
 
-#: menu.c:1986
+#: menu.c:2005
 msgid ""
 "If on, the symlink will store the path from the symlink to the target file. "
 "Use this if the symlink and the target will be moved together.\n"
@@ -2821,54 +2826,54 @@ msgstr ""
 "Kui suvandi välja lülite, salvestatakse viida juures teekond sihtfailini "
 "juurkataloogist. Kasutage siis, kui liigutate viita, aga mitte sihtfaili."
 
-#: menu.c:1998
+#: menu.c:2017
 msgid "_Sym path"
 msgstr ""
 
-#: menu.c:2004
+#: menu.c:2023
 msgid "If on, the symlink will use target path as Sym path."
 msgstr ""
 
-#: menu.c:2082
+#: menu.c:2101
 msgid "New pathname is not absolute"
 msgstr "Failitee pole absoluutne"
 
-#: menu.c:2162
+#: menu.c:2181
 #, c-format
 msgid "Symlink from '%s' already exists. Replace it with a link to '%s'?"
 msgstr "Sümbolviit '%s' on juba olemas. Asendada see viidaga failile '%s'?"
 
-#: menu.c:2166 menu.c:4229
+#: menu.c:2185 menu.c:4248
 msgid "Symlink"
 msgstr "Loo viit"
 
-#: menu.c:2172
+#: menu.c:2191
 msgid "_Replace"
 msgstr "_Asenda"
 
-#: menu.c:2317
+#: menu.c:2336
 #, fuzzy, c-format
 msgid "'%s' already exists"
 msgstr "?'%s' on juba olemas - %s?"
 
-#: menu.c:2442
+#: menu.c:2461
 msgid "NewDir"
 msgstr "UusKataloog"
 
-#: menu.c:2444 menu.c:2495 menu.c:2565
+#: menu.c:2463 menu.c:2514 menu.c:2584
 msgid "Create"
 msgstr "Tekita"
 
-#: menu.c:2493
+#: menu.c:2512
 msgid "NewFile"
 msgstr "UusFail"
 
-#: menu.c:2517
+#: menu.c:2536
 #, c-format
 msgid "Error creating file: could not find the template for %s"
 msgstr "Viga faili loomisel: ei leidnud malli %s jaoks"
 
-#: menu.c:2692
+#: menu.c:2711
 #, c-format
 msgid ""
 "Customising `Send To' menu for files of type %s/%s.\n"
@@ -2877,7 +2882,7 @@ msgid ""
 "\n"
 msgstr ""
 
-#: menu.c:2700
+#: menu.c:2719
 #, c-format
 msgid ""
 "Customising `Send To' menu for %s files.\n"
@@ -2886,7 +2891,7 @@ msgid ""
 "\n"
 msgstr ""
 
-#: menu.c:2708
+#: menu.c:2727
 #, fuzzy, c-format
 msgid ""
 "The `Send To' menu provides a quick way to send some files to an "
@@ -2915,7 +2920,7 @@ msgstr ""
 "näidatakse vaid vastavat tüüpi failide puhul. `.group' näidatakse juhul, kui "
 "mitu faili on valitud."
 
-#: menu.c:2720
+#: menu.c:2739
 msgid ""
 "I'll show you your SendTo directory now; you should symlink (Ctrl+Shift "
 "drag) any applications you want into it."
@@ -2923,17 +2928,17 @@ msgstr ""
 "Näitan 'Ava kasutades' kataloogi; Te saate sinna luua viitasid (Ctrl+Shift-"
 "lohista) rakendustele."
 
-#: menu.c:2723 menu.c:2943
+#: menu.c:2742 menu.c:2962
 msgid "Your CHOICESPATH variable setting prevents customisations - sorry."
 msgstr ""
 "Vabandust: Teie CHOICESPATH muutuja lubab eelistusi muuta vaid kasutajal "
 "root."
 
-#: menu.c:2739 menu.c:2851 menu.c:2897 toolbar.c:124
+#: menu.c:2758 menu.c:2870 menu.c:2916 toolbar.c:124
 msgid "Close"
 msgstr "Sulge"
 
-#: menu.c:2777
+#: menu.c:2796
 #, fuzzy
 msgid ""
 "Symlink any programs you want into this directory. \n"
@@ -2943,17 +2948,17 @@ msgstr ""
 "Loo antud kataloogi sümbolviidad programmidele, mida soovid näha kõigi tüüpi "
 "(%s/%s) objektide puhul menüüs"
 
-#: menu.c:2851 menu.c:2897
+#: menu.c:2870 menu.c:2916
 #, fuzzy
 msgid "Open"
 msgstr "Ava AVFS abil"
 
-#: menu.c:2890
+#: menu.c:2909
 #, fuzzy
 msgid "Customise `Send To' Menu"
 msgstr "Kohanda menüüd..."
 
-#: menu.c:2936
+#: menu.c:2955
 #, c-format
 msgid ""
 "Any files placed in your Templates directories will appear on the `New' "
@@ -2972,22 +2977,22 @@ msgstr ""
 "%s\n"
 "%s\n"
 
-#: menu.c:2941
+#: menu.c:2960
 msgid ""
 "I'll show you your Templates directory now; you should place any template "
 "files you want inside it."
 msgstr "Näitan Mallide kataloogi; Te saate mallide failid panna sinna sisse."
 
-#: menu.c:3128
+#: menu.c:3147
 #, fuzzy
 msgid "Customise Dir menu..."
 msgstr "Kohanda menüüd..."
 
-#: menu.c:3182
+#: menu.c:3201
 msgid "This is already the canonical name for this directory."
 msgstr "See ongi juba antud kataloogi kanooniline nimi."
 
-#: menu.c:3213
+#: menu.c:3232
 msgid ""
 "You can't open a second view onto this directory because the `Unique "
 "Windows' option is turned on in the Options window."
@@ -2995,16 +3000,16 @@ msgstr ""
 "Te ei saa avada teist akent selle kataloogiga, kuna eelistustes on "
 "aktiveeritud  'Näita ühes aknas'."
 
-#: menu.c:3493
+#: menu.c:3512
 msgid "Shift Open (dynamic action)"
 msgstr ""
 
-#: menu.c:3718
+#: menu.c:3737
 #, fuzzy
 msgid "Keyboard Shortcuts"
 msgstr "Kiirklahvid"
 
-#: menu.c:3733
+#: menu.c:3752
 msgid ""
 "<b>Custom Shortcut Editor</b>\n"
 "\n"
@@ -3018,112 +3023,112 @@ msgid ""
 "<b>Reset to Defaults</b> erases all user customizations."
 msgstr ""
 
-#: menu.c:3772
+#: menu.c:3791
 #, fuzzy
 msgid "Menu Item"
 msgstr "Muuda elementi"
 
-#: menu.c:3791
+#: menu.c:3810
 msgid "Shortcut"
 msgstr ""
 
-#: menu.c:3806 options.c:964
+#: menu.c:3825 options.c:964
 msgid "_Revert"
 msgstr "_Taastatav"
 
-#: menu.c:3811
+#: menu.c:3830
 msgid "Reset to _Defaults"
 msgstr ""
 
-#: menu.c:3964
+#: menu.c:3983
 msgid "The clipboard is empty."
 msgstr ""
 
-#: menu.c:4000
+#: menu.c:4019
 #, fuzzy, c-format
 msgid "Copy of %s"
 msgstr "?Kopeeri %s nime alla %s?"
 
-#: menu.c:4006
+#: menu.c:4025
 #, fuzzy, c-format
 msgid "Copy(%d) of %s"
 msgstr "?Kopeeri %s nime alla %s?"
 
-#: menu.c:4072
+#: menu.c:4091
 msgid "Duplicate ... ?"
 msgstr ""
 
-#: menu.c:4075
+#: menu.c:4094
 msgid "Rename ... ?"
 msgstr "Nimeta ümber ... ?"
 
-#: menu.c:4078
+#: menu.c:4097
 msgid "Symlink ... ?"
 msgstr "Tekita viit ... ?"
 
-#: menu.c:4081
+#: menu.c:4100
 msgid "Shift Open ... ?"
 msgstr "Ava tekstina ... ?"
 
-#: menu.c:4084
+#: menu.c:4103
 msgid "Properties of ... ?"
 msgstr "Omadused ... ?"
 
-#: menu.c:4088
+#: menu.c:4107
 #, fuzzy
 msgid "Extended attributes of ... ?"
 msgstr "Laiendatud atribuudid"
 
-#: menu.c:4092
+#: menu.c:4111
 msgid "Set type of ... ?"
 msgstr "Sea ... tüüpi ?"
 
-#: menu.c:4095
+#: menu.c:4114
 msgid "Set run action for ... ?"
 msgstr "Avaja seadmine ... jaoks ?"
 
-#: menu.c:4098
+#: menu.c:4117
 msgid "Set icon for ... ?"
 msgstr "Sea ... ikooni ?"
 
-#: menu.c:4101
+#: menu.c:4120
 msgid "DELETE ... ?"
 msgstr "KUSTUTA ... ?"
 
-#: menu.c:4104
+#: menu.c:4123
 msgid "Count the size of ... ?"
 msgstr "Loenda kokku ... suurused ?"
 
-#: menu.c:4107
+#: menu.c:4126
 msgid "Set permissions on ... ?"
 msgstr "Muuda ... loabitte ?"
 
-#: menu.c:4110
+#: menu.c:4129
 msgid "Search inside ... ?"
 msgstr "Otsi ... seest ?"
 
-#: menu.c:4113
+#: menu.c:4132
 #, fuzzy
 msgid "Copy ... to clipboard ?"
 msgstr "Kopeeri ... ?"
 
-#: menu.c:4116
+#: menu.c:4135
 msgid "Cut ... to clipboard ?"
 msgstr ""
 
-#: menu.c:4192
+#: menu.c:4211
 msgid "You cannot do this to more than one item at a time"
 msgstr "Antud tegevust ei saa läbi viia mitme failiga"
 
-#: menu.c:4219
+#: menu.c:4238
 msgid "Duplicate"
 msgstr ""
 
-#: menu.c:4224
+#: menu.c:4243
 msgid "Rename"
 msgstr "Nimeta ümber"
 
-#: menu.c:4260
+#: menu.c:4279
 msgid "Set keyboard shortcuts"
 msgstr "Määra kiirklahve"
 
@@ -3561,12 +3566,12 @@ msgstr "Tundmatu stiil '%s'"
 msgid "Unknown details type '%s'"
 msgstr "Tundmatu omaduste tüüp '%s'"
 
-#: remote.c:1050
+#: remote.c:1052
 #, c-format
 msgid "Unknown sorting type '%s'"
 msgstr "Tundmatu sortimistüüp '%s'"
 
-#: remote.c:1607
+#: remote.c:1609
 #, c-format
 msgid ""
 "ROX-Filer is about to exit.\n"
@@ -3579,16 +3584,16 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: remote.c:1615
+#: remote.c:1617
 #, fuzzy
 msgid "Force close"
 msgstr "Sunni"
 
-#: remote.c:1616
+#: remote.c:1618
 msgid "Keep running"
 msgstr ""
 
-#: remote.c:1860
+#: remote.c:1862
 #, c-format
 msgid "Attempt to invoke unknown SOAP method '%s'"
 msgstr "Kutsuti tundmatut SOAP-meetodit '%s'"
@@ -3888,7 +3893,7 @@ msgstr "Näita ROX-Filer'i abiinfot"
 msgid " (%u hidden)"
 msgstr " (%u peidetud)"
 
-#: toolbar.c:281 tips:83
+#: toolbar.c:281 tips:86
 msgid "items"
 msgstr "faili"
 
@@ -3906,43 +3911,48 @@ msgstr "Pole faile%s"
 msgid "%u selected (%s)"
 msgstr "%u faili valitud (%s)"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by name"
 msgstr "Sorteeri nime järgi"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by type"
 msgstr "Sorteeri tüübi järgi"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by date"
 msgstr "Sorteeri aja järgi"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by size"
 msgstr "Sorteeri suuruse järgi"
 
-#: toolbar.c:576
+#: toolbar.c:597
+#, fuzzy
+msgid "Sort by permissions"
+msgstr "Õigused"
+
+#: toolbar.c:597
 msgid "Sort by owner"
 msgstr "Sorteeri omaniku järgi"
 
-#: toolbar.c:576
+#: toolbar.c:597
 msgid "Sort by group"
 msgstr "Sorteeri grupi järgi"
 
-#: toolbar.c:616
+#: toolbar.c:629
 msgid "ascending"
 msgstr "tõusev"
 
-#: toolbar.c:616
+#: toolbar.c:629
 msgid "descending"
 msgstr "langev"
 
-#: toolbar.c:1029
+#: toolbar.c:1157
 msgid "_N_Items_"
 msgstr ""
 
-#: toolbar.c:1044
+#: toolbar.c:1172
 msgid ""
 "File count and selection\n"
 "  Left: Open directory under cursor\n"
@@ -4254,47 +4264,47 @@ msgstr ""
 msgid "- Double click here to close these windows"
 msgstr ""
 
-#: view_details.c:1212
+#: view_details.c:1219
 msgid "Mono font"
 msgstr ""
 
-#: view_details.c:1213
+#: view_details.c:1220
 msgid "Font for displaying mono-spaced text"
 msgstr ""
 
-#: view_details.c:1485
+#: view_details.c:1492
 msgid "_Name"
 msgstr "_Nimi"
 
-#: view_details.c:1488
+#: view_details.c:1495
 msgid "_Type"
 msgstr "_Tüüp"
 
-#: view_details.c:1490
+#: view_details.c:1497
 msgid "_Size"
 msgstr "_Suurus"
 
-#: view_details.c:1496
+#: view_details.c:1503
 msgid "_Permissions"
 msgstr "_Ligipääsuõigused"
 
-#: view_details.c:1502
+#: view_details.c:1509
 msgid "_Owner"
 msgstr "_Omanik"
 
-#: view_details.c:1504
+#: view_details.c:1511
 msgid "_Group"
 msgstr "_Grupp"
 
-#: view_details.c:1506
+#: view_details.c:1513
 msgid "Last _Modified"
 msgstr "Viimati _muudetud"
 
-#: view_details.c:1512
+#: view_details.c:1519
 msgid "Last _Changed"
 msgstr ""
 
-#: view_details.c:1518
+#: view_details.c:1525
 msgid "Last _Accessed"
 msgstr ""
 
@@ -4364,7 +4374,7 @@ msgstr ""
 msgid "Largest window size:"
 msgstr "Akna maksimaalne suurus:"
 
-#: tips:10 tips:13 tips:193 tips:345 ../Templates.ui.h:17
+#: tips:10 tips:13 tips:196 tips:348 ../Templates.ui.h:17
 #, no-c-format
 msgid "%"
 msgstr "%"
@@ -4460,7 +4470,7 @@ msgstr ""
 msgid "Single-click navigation"
 msgstr "Ühe klõpsuga avamine"
 
-#: tips:27 tips:201
+#: tips:27 tips:204
 msgid ""
 "Clicking on an item opens it with this on. Hold down Control to select the "
 "item instead. If off, clicking once selects an item; double click to open "
@@ -4529,7 +4539,7 @@ msgstr "Katalooge näidatakse enne (nimede järgi sortides)"
 msgid "If on, the Sort by Dates are reversed."
 msgstr ""
 
-#: tips:39 tips:368
+#: tips:39 tips:371
 msgid "Tweaks"
 msgstr ""
 
@@ -4582,7 +4592,7 @@ msgstr ""
 msgid "View type:"
 msgstr "Vaate tüüp:"
 
-#: tips:51 tips:69 tips:70
+#: tips:51 tips:72 tips:73
 msgid "Icon View"
 msgstr "Ikoonidega vaade"
 
@@ -4590,30 +4600,34 @@ msgstr "Ikoonidega vaade"
 msgid "Sort by:"
 msgstr "Sordi tunnuse järgi:"
 
-#: tips:55 tips:80 tips:118
+#: tips:55
+msgid "Name (lexicographic)"
+msgstr ""
+
+#: tips:56 tips:83 tips:121
 msgid "Type"
 msgstr "Tüüp"
 
-#: tips:56
+#: tips:57
 #, fuzzy
 msgid "Date (m)"
 msgstr "Kuupäev"
 
-#: tips:57
+#: tips:58
 #, fuzzy
 msgid "Date (c)"
 msgstr "Kuupäev"
 
-#: tips:58
+#: tips:59
 #, fuzzy
 msgid "Date (a)"
 msgstr "Kuupäev"
 
-#: tips:60
+#: tips:61
 msgid "Show hidden files"
 msgstr "Näita peidetud faile"
 
-#: tips:61
+#: tips:62
 msgid ""
 "If this is on then files whose names start with a dot are shown too, "
 "otherwise they are hidden."
@@ -4621,12 +4635,12 @@ msgstr ""
 "Kui suvand on sees, näidatakse faile, mis algavad punktiga, vastasel juhul "
 "peidetakse need."
 
-#: tips:62
+#: tips:63
 #, fuzzy
 msgid "Enable .hidden file"
 msgstr "Näita peidetud faile"
 
-#: tips:63
+#: tips:64
 #, fuzzy
 msgid ""
 "If this is on then, in addition to files whose names start with a dot, also "
@@ -4635,69 +4649,83 @@ msgstr ""
 "Kui suvand on sees, näidatakse faile, mis algavad punktiga, vastasel juhul "
 "peidetakse need."
 
-#: tips:64
+#: tips:65
+#, fuzzy
+msgid "Automatically focus an item"
+msgstr "Automaatselt väiksed ikoonid:"
+
+#: tips:66
+msgid ""
+"When this option is disabled, no item is automatically made current and "
+"focused when the window opens or the view changes. Pressing a motion key "
+"always establishes a current item and displays its keyboard focus highlight. "
+"The --show command-line flag also always makes the specified file the "
+"current and focused item, regardless of this option."
+msgstr ""
+
+#: tips:67
 #, fuzzy
 msgid "Show keyboard focus indicator"
 msgstr "Laiendatud atribuutide toetus"
 
-#: tips:65
+#: tips:68
 msgid ""
 "Show a rectangle around the focused item when navigating with the keyboard. "
 "If the current theme already provides a focus indicator, this setting has no "
 "effect."
 msgstr ""
 
-#: tips:66
+#: tips:69
 #, fuzzy
 msgid "Huge Icons size:"
 msgstr "Väga suured ikoonid"
 
-#: tips:67 tips:86 tips:89 tips:94 tips:113 tips:378 tips:381
+#: tips:70 tips:89 tips:92 tips:97 tips:116 tips:381 tips:384
 msgid "pixels"
 msgstr "pikslit"
 
-#: tips:68
+#: tips:71
 msgid "Resolution depends on 'Thumbnails->Cache File Size'."
 msgstr ""
 
-#: tips:71
+#: tips:74
 msgid "Default size:"
 msgstr "Vaikimisi suurus:"
 
-#: tips:72 tips:308
+#: tips:75 tips:311
 msgid "Huge Icons"
 msgstr "Väga suured ikoonid"
 
-#: tips:73 tips:307
+#: tips:76 tips:310
 msgid "Large Icons"
 msgstr "Suured ikoonid"
 
-#: tips:74 tips:306
+#: tips:77 tips:309
 msgid "Small Icons"
 msgstr "Väikesed ikoonid"
 
-#: tips:76
+#: tips:79
 msgid "Default details:"
 msgstr "Vaikimisi üksikasjad:"
 
-#: tips:77
+#: tips:80
 msgid "No details"
 msgstr "Pole üksikasju"
 
-#: tips:78
+#: tips:81
 msgid "Sizes"
 msgstr "Suurused"
 
-#: tips:81
+#: tips:84
 msgid "Times"
 msgstr "Ajad"
 
-#: tips:82
+#: tips:85
 #, fuzzy
 msgid "Automatic small icons: Change at:"
 msgstr "Automaatselt väiksed ikoonid:"
 
-#: tips:84
+#: tips:87
 msgid ""
 "When automatic icon sizing is selected: If the directory contains this many "
 "items then it will be shown using Small Icons, otherwise Large Icons will be "
@@ -4707,12 +4735,12 @@ msgstr ""
 "vähemalt nii palju faile, näidatakse neid väikeste ikoonidega, vastasel "
 "juhul kasutatakse suuri ikoone."
 
-#: tips:85
+#: tips:88
 #, fuzzy
 msgid "Large Icons: (Max width):"
 msgstr "Suured ikoonid"
 
-#: tips:87
+#: tips:90
 #, fuzzy
 msgid "Text wider than this is broken onto two lines in Large Icons mode."
 msgstr ""
@@ -4720,21 +4748,21 @@ msgstr ""
 "reale. Väga suurte ikoonide puhul murtakse tekst siis, kui tekst on 50% "
 "laiem sellest arvust."
 
-#: tips:88
+#: tips:91
 msgid "(Wrapped, Details):"
 msgstr ""
 
-#: tips:90
+#: tips:93
 msgid ""
 "Maximum length for Large Icons mode and Details. This can be changed "
 "temporarily by right dragging of the toolbar."
 msgstr ""
 
-#: tips:91
+#: tips:94
 msgid "Wrap by characters"
 msgstr ""
 
-#: tips:92
+#: tips:95
 #, fuzzy
 msgid ""
 "If this option is on, file names will wrap by characters instead of words."
@@ -4742,58 +4770,58 @@ msgstr ""
 "Kui see valik on lubatud, järjestatakse suured ikoonid tulpadesse, mitte "
 "ridadesse."
 
-#: tips:93
+#: tips:96
 #, fuzzy
 msgid "Small Icons (Max width):"
 msgstr "(Väikesed ikoonid):"
 
-#: tips:95
+#: tips:98
 msgid "Maximum width for the text beside a Small Icon."
 msgstr "Teksti maksimaalne laius väikese ikooni kõrval."
 
-#: tips:96
+#: tips:99
 msgid "Order small icons vertically"
 msgstr "Järjesta väikesed ikoonid vertikaalselt"
 
-#: tips:97
+#: tips:100
 msgid ""
 "If this option is on, then small icons are arranged in columns, not rows."
 msgstr ""
 "Kui see suvand on lubatud, järjestatakse väikesed ikoonid tulpadesse, mitte "
 "ridadesse."
 
-#: tips:98
+#: tips:101
 msgid "Order large icons vertically"
 msgstr "Järjesta suured ikoonid vertikaalselt."
 
-#: tips:99
+#: tips:102
 msgid ""
 "If this option is on, then large icons are arranged in columns, not rows."
 msgstr ""
 "Kui see valik on lubatud, järjestatakse suured ikoonid tulpadesse, mitte "
 "ridadesse."
 
-#: tips:100
+#: tips:103
 msgid "Scroll speed: 1/"
 msgstr ""
 
-#: tips:101
+#: tips:104
 msgid "view"
 msgstr ""
 
-#: tips:104
+#: tips:107
 msgid "Show column headings"
 msgstr "Näita tulpade päiseid"
 
-#: tips:105
+#: tips:108
 msgid "If this is on then column headings will be shown in the list view."
 msgstr "Näidatakse päiseid tulpade kohal nimekirjavaate puhul."
 
-#: tips:106
+#: tips:109
 msgid "Show full type"
 msgstr "Näita täielikku tüübiinfot"
 
-#: tips:107
+#: tips:110
 msgid ""
 "If this is on then the full description of each object's type will be show "
 "rather than a short summary of its basic type."
@@ -4801,133 +4829,133 @@ msgstr ""
 "Kui see valik on lubatud, siis näidatakse iga objektijuures tema tüübi "
 "täiskirjeldust, mitte selle tüübi lühikokkuvõtet."
 
-#: tips:108
+#: tips:111
 msgid "Only icons and names are clickable"
 msgstr ""
 
-#: tips:109
+#: tips:112
 msgid "For lasso."
 msgstr ""
 
-#: tips:110
+#: tips:113
 msgid "Save column order"
 msgstr ""
 
-#: tips:111
+#: tips:114
 msgid "If this is on reordering columns is saved"
 msgstr ""
 
-#: tips:112
+#: tips:115
 #, fuzzy
 msgid "Width of Name column:"
 msgstr "Teksti maksimaalne laius väikese ikooni kõrval."
 
-#: tips:114
+#: tips:117
 #, fuzzy
 msgid "Maximum width of the Name column."
 msgstr "Teksti maksimaalne laius väikese ikooni kõrval."
 
-#: tips:115
+#: tips:118
 #, fuzzy
 msgid "Show Columns"
 msgstr "Näita tulpade päiseid"
 
-#: tips:117
+#: tips:120
 #, fuzzy
 msgid "If this is on then Name column will be shown in the list view."
 msgstr "Näidatakse päiseid tulpade kohal nimekirjavaate puhul."
 
-#: tips:119
+#: tips:122
 #, fuzzy
 msgid "If this is on then Type column will be shown in the list view."
 msgstr "Näidatakse päiseid tulpade kohal nimekirjavaate puhul."
 
-#: tips:121
+#: tips:124
 #, fuzzy
 msgid "If this is on then Size column will be shown in the list view."
 msgstr "Näidatakse päiseid tulpade kohal nimekirjavaate puhul."
 
-#: tips:123
+#: tips:126
 #, fuzzy
 msgid "If this is on then Permissions column will be shown in the list view."
 msgstr "Näidatakse päiseid tulpade kohal nimekirjavaate puhul."
 
-#: tips:125
+#: tips:128
 #, fuzzy
 msgid "If this is on then Owner column will be shown in the list view."
 msgstr "Näidatakse päiseid tulpade kohal nimekirjavaate puhul."
 
-#: tips:127
+#: tips:130
 #, fuzzy
 msgid "If this is on then Group column will be shown in the list view."
 msgstr "Näidatakse päiseid tulpade kohal nimekirjavaate puhul."
 
-#: tips:128
+#: tips:131
 #, fuzzy
 msgid "Last Modified"
 msgstr "Viimati _muudetud"
 
-#: tips:129
+#: tips:132
 #, fuzzy
 msgid "If this is on then Last Modified column will be shown in the list view."
 msgstr "Näidatakse päiseid tulpade kohal nimekirjavaate puhul."
 
-#: tips:130
+#: tips:133
 msgid "Last Changed"
 msgstr ""
 
-#: tips:131
+#: tips:134
 #, fuzzy
 msgid "If this is on then Last Changed column will be shown in the list view."
 msgstr "Näidatakse päiseid tulpade kohal nimekirjavaate puhul."
 
-#: tips:132
+#: tips:135
 msgid "Last Accessed"
 msgstr ""
 
-#: tips:133
+#: tips:136
 #, fuzzy
 msgid "If this is on then Last Accessed column will be shown in the list view."
 msgstr "Näidatakse päiseid tulpade kohal nimekirjavaate puhul."
 
-#: tips:134
+#: tips:137
 msgid "Tools/Minibuffer"
 msgstr "Nupuriba/Käsurida"
 
-#: tips:135
+#: tips:138
 msgid "Toolbar"
 msgstr "Nupuriba"
 
-#: tips:136
+#: tips:139
 msgid "Toolbar type:"
 msgstr "Nupurea tüüp:"
 
-#: tips:137
+#: tips:140
 msgid "No toolbar"
 msgstr "Pole nupuriba"
 
-#: tips:138
+#: tips:141
 msgid "Icons only"
 msgstr "Ainult ikoonid"
 
-#: tips:139
+#: tips:142
 msgid "Text under icons"
 msgstr "Tekst ikoonide all"
 
-#: tips:140
+#: tips:143
 msgid "Text beside icons"
 msgstr "Tekst ikoonide kõrval"
 
-#: tips:141
+#: tips:144
 #, fuzzy
 msgid "Text only"
 msgstr "Ainult pilt"
 
-#: tips:142
+#: tips:145
 msgid "Show totals of items"
 msgstr "Näita objektide arvu nupuribal"
 
-#: tips:143
+#: tips:146
 msgid ""
 "Show the number of items displayed in a filer window, as well as the number "
 "of hidden items (if any). When there's a selection, show the number of "
@@ -4937,34 +4965,34 @@ msgstr ""
 "failide arvu(kui neid on). Kui mõningaid faile on valitud, näita nende hulka "
 "ja failisuuruste summat."
 
-#: tips:144
+#: tips:147
 msgid "Select the buttons you want on the bar:"
 msgstr "Valige nupud, mida tahate nupuribale:"
 
-#: tips:145
+#: tips:148
 msgid "Auto-resize shows at least"
 msgstr ""
 
-#: tips:146
+#: tips:149
 msgid "buttons"
 msgstr ""
 
-#: tips:147
+#: tips:150
 msgid ""
 "When an icon view auto-resizes, keep the window wide enough to show this "
 "many toolbar buttons; buttons that do not fit move into the overflow "
 "pulldown. Manual resizing is not affected. 0 lets the filer decide."
 msgstr ""
 
-#: tips:148
+#: tips:151
 msgid "Minibuffer"
 msgstr "Käsurida"
 
-#: tips:149
+#: tips:152
 msgid "Beep if Tab-completion fails"
 msgstr "Tabulaatoriga nime lõpetamise ebaõnnestumisel piiksata"
 
-#: tips:150
+#: tips:153
 msgid ""
 "When using the `Enter Path...' minibuffer and Tab is pressed, beep if "
 "nothing happens (eg, because there are several possibilities and the next "
@@ -4974,11 +5002,11 @@ msgstr ""
 "kui midagi ei juhtu (näit. on mitu sobivat failinime ja järgmine täht nendes "
 "on erinev)."
 
-#: tips:151
+#: tips:154
 msgid "Beep if there are several matches"
 msgstr "Piiksata kui on mitmeid võimalikke vasteid"
 
-#: tips:152
+#: tips:155
 msgid ""
 "When using the `Enter Path...' minibuffer and Tab is pressed, beep if there "
 "is more than one matching file, even though some more letters were added."
@@ -4987,37 +5015,37 @@ msgstr ""
 "on mitu võimalikku sobivat failinime, ka juhul, kui lisati tähti "
 "lõpetatavale nimele."
 
-#: tips:153
+#: tips:156
 msgid "Allow RPC shell submission"
 msgstr ""
 
-#: tips:154
+#: tips:157
 msgid ""
 "Allow the Minibuffer SOAP method, --mb-sh-submit and --mb-sh-run to submit "
 "shell commands. Disabled by default."
 msgstr ""
 
-#: tips:155
+#: tips:158
 #, fuzzy
 msgid "Stdout handler"
 msgstr "Allalaadimiste haldur"
 
-#: tips:156
+#: tips:159
 msgid ""
 "This will be run when Mini Shell puts out string to stdout. $1 is the string."
 msgstr ""
 
-#: tips:157
+#: tips:160
 #, fuzzy
 msgid "Errout handler"
 msgstr "Viga käsitlejas %s: %s"
 
-#: tips:158
+#: tips:161
 msgid ""
 "This will be run when Mini Shell puts out string to errout. $1 is the string."
 msgstr ""
 
-#: tips:161
+#: tips:164
 msgid ""
 "When thumbnails are turned on, each image file in a directory is loaded and "
 "a small thumbnail of it is shown."
@@ -5025,11 +5053,11 @@ msgstr ""
 "Kui pisipildid on lubatud, näidatakse kataloogis pildi vähendatud koopiat "
 "tema ikoonina."
 
-#: tips:162
+#: tips:165
 msgid "Show image thumbnails"
 msgstr "Näita pisipilte"
 
-#: tips:163
+#: tips:166
 msgid ""
 "This is the default setting for new windows. Use the Display menu to turn "
 "thumbnails on and off for individual windows."
@@ -5037,34 +5065,34 @@ msgstr ""
 "See on vaikimisi asetus uute akende jaoks. Kasuta 'Vaade' menüüd pisipiltide "
 "lubamiseks/keelamiseks antud aknas."
 
-#: tips:164
+#: tips:167
 #, fuzzy
 msgid "Show image thumbnail for directory."
 msgstr "Näita pisipilte"
 
-#: tips:165
+#: tips:168
 msgid ""
 "When no items in a sub-directory have a thumbnail, this process tries to "
 "create a thumbnail. If you don't like the choice, visit the sub-directory "
 "and middle-click the scan button in the toolbar to choose the first item."
 msgstr ""
 
-#: tips:166
+#: tips:169
 #, fuzzy
 msgid "Thumbnailers"
 msgstr "Pisipildid"
 
-#: tips:167
+#: tips:170
 msgid ""
 "Thumbnailers for additional file types can be added to the ROX-Filer system "
 "and user 'MIME-thumb' configuration directories."
 msgstr ""
 
-#: tips:168
+#: tips:171
 msgid "Thumbnails cache"
 msgstr "Pisipiltide vahemälu"
 
-#: tips:169
+#: tips:172
 #, fuzzy
 msgid ""
 "To speed things up, the generated thumbnails are stored in the hidden ~/."
@@ -5075,68 +5103,68 @@ msgstr ""
 "kataloogi ~/.thumbnails. Kõigi salvestatud pisipiltide eemaldamiseks "
 "klõpsake siia, Pisipiltide puhver luuakse uuesti vastavalt vajadusele."
 
-#: tips:170
+#: tips:173
 msgid "being left over "
 msgstr ""
 
-#: tips:171
+#: tips:174
 msgid "days"
 msgstr ""
 
-#: tips:172
+#: tips:175
 msgid "0 is all."
 msgstr ""
 
-#: tips:173
+#: tips:176
 #, fuzzy
 msgid "Thumb file size:"
 msgstr "Pisipildid"
 
-#: tips:174
+#: tips:177
 msgid "Small (64px)"
 msgstr ""
 
-#: tips:175
+#: tips:178
 msgid "Normal (128px)"
 msgstr ""
 
-#: tips:176
+#: tips:179
 msgid "Large (256px)"
 msgstr ""
 
-#: tips:177
+#: tips:180
 msgid "Huge (512px)"
 msgstr ""
 
-#: tips:178
+#: tips:181
 #, fuzzy
 msgid "Use JPEG for thumbnails"
 msgstr "Videopisipildid"
 
-#: tips:179
+#: tips:182
 msgid ""
 "Small file size and about 4-6 times faster, but without alpha channel "
 "transparency."
 msgstr ""
 
-#: tips:180
+#: tips:183
 msgid "Purge Time for Memory Cache:"
 msgstr ""
 
-#: tips:181
+#: tips:184
 #, fuzzy
 msgid "sec"
 msgstr "Sek"
 
-#: tips:182
+#: tips:185
 msgid "Purge Time for Memory cache. If you have an SSD, 0 is recommended"
 msgstr ""
 
-#: tips:183 tips:243
+#: tips:186 tips:246
 msgid "Pinboard"
 msgstr "Töölaud"
 
-#: tips:184
+#: tips:187
 msgid ""
 "When using a pinboard, you can drag files and applications onto the desktop "
 "background to create shortcuts to them."
@@ -5144,56 +5172,56 @@ msgstr ""
 "Kui kasutate töölauda, on teil võimalik lohistada faile ja programme oma "
 "töölaua taustale, et luua nendeni viitavaid ikoone."
 
-#: tips:185 tips:303
+#: tips:188 tips:306
 msgid "Appearance"
 msgstr "Välimus"
 
-#: tips:186
+#: tips:189
 msgid "Foreground:"
 msgstr "Esiplaan:"
 
-#: tips:187
+#: tips:190
 msgid "Text shadow:"
 msgstr "Teksti vari:"
 
-#: tips:188
+#: tips:191
 msgid "No shadow"
 msgstr "Pole varju"
 
-#: tips:189
+#: tips:192
 msgid "Thin"
 msgstr "Õhuke"
 
-#: tips:190
+#: tips:193
 msgid "Thick"
 msgstr "Paks"
 
-#: tips:191
+#: tips:194
 #, fuzzy
 msgid "Text background:"
 msgstr "Taust:"
 
-#: tips:192
+#: tips:195
 msgid "Transparency:"
 msgstr ""
 
-#: tips:194
+#: tips:197
 msgid "Background:"
 msgstr "Taust:"
 
-#: tips:195
+#: tips:198
 msgid "Use custom font:"
 msgstr "Kasuta muud fonti:"
 
-#: tips:196
+#: tips:199
 msgid "The font used for the text displayed under the icons"
 msgstr "Ikooni alla käiva teksti font"
 
-#: tips:197
+#: tips:200
 msgid "Fast scaling of images"
 msgstr "Piltide kiire skaleerimine"
 
-#: tips:198
+#: tips:201
 msgid ""
 "Choose between the fast or slow method of scaling backdrop images.  The slow "
 "method can give better results."
@@ -5201,19 +5229,19 @@ msgstr ""
 "Valige kiire ja aeglase meetodi vahel taustapilte skaleerides.  Aeglane "
 "meetod võib anda paremaid tulemusi."
 
-#: tips:199
+#: tips:202
 msgid "Pinboard behaviour"
 msgstr "Töölaua käitumine"
 
-#: tips:200
+#: tips:203
 msgid "Single-click to open"
 msgstr "Ava ühe klõpsuga"
 
-#: tips:202
+#: tips:205
 msgid "Keep icons within screen limits"
 msgstr "Hoia ikoonid ekraani piirides"
 
-#: tips:203
+#: tips:206
 msgid ""
 "If this is set, pinboard icons are always kept completely within screen "
 "limits, including the label."
@@ -5221,39 +5249,39 @@ msgstr ""
 "Ikoonid hoitakse alati ekraani piiride sees, kaasa arvatud ikooni all olev "
 "tekst."
 
-#: tips:204
+#: tips:207
 msgid "Icon grid step:"
 msgstr "Ikooni asetustäpsus:"
 
-#: tips:205
+#: tips:208
 msgid "Fine"
 msgstr "Täpne"
 
-#: tips:206
+#: tips:209
 msgid "Use a 2-pixel grid for positioning icons on the desktop."
 msgstr "Kasutatakse 2-pikslist sammu ikoonide töölauale paigutamisel."
 
-#: tips:207
+#: tips:210
 msgid "Medium"
 msgstr "Keskmine"
 
-#: tips:208
+#: tips:211
 msgid "Use a 16-pixel grid for positioning icons on the desktop."
 msgstr "Kasutatakse 16-pikslist sammu ikoonide töölauale paigutamisel."
 
-#: tips:209
+#: tips:212
 msgid "Coarse"
 msgstr "Ebatäpne"
 
-#: tips:210
+#: tips:213
 msgid "Use a 32-pixel grid for positioning icons on the desktop."
 msgstr "Kasutatakse 32-pikslist sammu ikoonide töölauale paigutamisel."
 
-#: tips:211 tips:213
+#: tips:214 tips:216
 msgid "Iconified windows"
 msgstr "Minimeeritud aknad"
 
-#: tips:212
+#: tips:215
 msgid ""
 "Most window managers provide a way to iconify (or 'minimise') windows, and "
 "various programs, including ROX-Filer, can be used to display the iconified "
@@ -5262,11 +5290,11 @@ msgstr ""
 "Enamus aknahaldureid pakuvad võimalust minimeerida (ikoniseerida) aknaid ja "
 "neid aknaid oskavad näidata mitmed programmid, sealhulgas failihaldur Rox."
 
-#: tips:214
+#: tips:217
 msgid "Show iconified windows"
 msgstr "Näita minimeeritud aknaid"
 
-#: tips:215
+#: tips:218
 msgid ""
 "If this option is on, the filer will show each iconified window as a small "
 "button on the pinboard. Requires a compatible window manager, and the "
@@ -5275,11 +5303,11 @@ msgstr ""
 "Iga minimeeritud akna kohta näidatakse töölaual ikooni. Eeldab ühilduvat "
 "aknahaldurit ja Rox töölaua kasutuses olemist."
 
-#: tips:216
+#: tips:219
 msgid "Show per workspace"
 msgstr "Näita töölaua kohta"
 
-#: tips:217
+#: tips:220
 msgid ""
 "If this option is on, the filer will only show iconified windows associated "
 "with the current workspace."
@@ -5287,39 +5315,39 @@ msgstr ""
 "Kui see valik on lubatud, näidatakse ainult praeguse töölaua minimeeritud "
 "aknaid."
 
-#: tips:218
+#: tips:221
 msgid "Iconify to the"
 msgstr "Minimeeritakse"
 
-#: tips:219
+#: tips:222
 msgid "top-left"
 msgstr "vasakule üles"
 
-#: tips:220
+#: tips:223
 msgid "top-right"
 msgstr "paremale üles"
 
-#: tips:221
+#: tips:224
 msgid "bottom-left"
 msgstr "vasakule alla"
 
-#: tips:222
+#: tips:225
 msgid "bottom-right"
 msgstr "paremale alla"
 
-#: tips:223
+#: tips:226
 msgid ", going"
 msgstr ", rivistades"
 
-#: tips:224
+#: tips:227
 msgid "horizontally"
 msgstr "horisontaalselt"
 
-#: tips:225
+#: tips:228
 msgid "vertically"
 msgstr "vertikaalselt"
 
-#: tips:226
+#: tips:229
 msgid ""
 "Sometimes the filer doesn't know about your desktop furniture and puts "
 "iconified windows under (for example) the Gnome panel. You can define a top "
@@ -5331,47 +5359,47 @@ msgstr ""
 "Te võite määrata ülemise või alumise piiri, millega keelate failide ekraani "
 "servale lähemale paigutamise. Failihaldur on omaenda paneelidest teadlik."
 
-#: tips:227
+#: tips:230
 msgid "Top margin"
 msgstr "Ülemine piir"
 
-#: tips:228
+#: tips:231
 msgid "Height of no-go area at top of screen."
 msgstr "Üleval asuv ala, kuhu objekte ei paigutata."
 
-#: tips:229
+#: tips:232
 msgid "Bottom margin"
 msgstr "Alumine piir"
 
-#: tips:230
+#: tips:233
 msgid "Height of no-go area at bottom of screen."
 msgstr "All asuv ala, kuhu objekte ei paigutata."
 
-#: tips:231
+#: tips:234
 #, fuzzy
 msgid "Left margin"
 msgstr "Ülemine piir"
 
-#: tips:232
+#: tips:235
 #, fuzzy
 msgid "Width of no-go area at left of screen."
 msgstr "Üleval asuv ala, kuhu objekte ei paigutata."
 
-#: tips:233
+#: tips:236
 #, fuzzy
 msgid "Right margin"
 msgstr "Alumine piir"
 
-#: tips:234
+#: tips:237
 #, fuzzy
 msgid "Width of no-go area at right of screen."
 msgstr "Üleval asuv ala, kuhu objekte ei paigutata."
 
-#: tips:235
+#: tips:238
 msgid "Desktop"
 msgstr "Töölaud"
 
-#: tips:236
+#: tips:239
 msgid ""
 "When run by a session manager program (such as ROX-Session) the filer can "
 "open up a panel and/or the pinboard.  Here you configure which."
@@ -5380,39 +5408,39 @@ msgstr ""
 "Session), võib failihaldur avada paneeli ja/või töölaua. Siin saate sellega "
 "seotud asetusi muuta."
 
-#: tips:237
+#: tips:240
 msgid "Panel only"
 msgstr "Ainult paneel"
 
-#: tips:238
+#: tips:241
 msgid "Only a panel is shown."
 msgstr "Näidatakse ainult paneeli."
 
-#: tips:239
+#: tips:242
 msgid "Pinboard only"
 msgstr "Ainult töölaud"
 
-#: tips:240
+#: tips:243
 msgid "Only the pinboard is shown."
 msgstr "Näidatakse ainult töölauda."
 
-#: tips:241
+#: tips:244
 msgid "Panel and pinboard"
 msgstr "Paneel ja töölaud"
 
-#: tips:242
+#: tips:245
 msgid "Both a panel and a pinboard are shown."
 msgstr "Näidatakse nii paneeli kui töölauda."
 
-#: tips:244
+#: tips:247
 msgid "Enter the name of the pinboard to show here."
 msgstr "Sisestage siia näidatava töölaua nimi."
 
-#: tips:245
+#: tips:248
 msgid "Changes here take effect the next time the filer is run."
 msgstr "Muutused hakkavad kehtima peale falihalduri uuestikäivitamist."
 
-#: tips:246
+#: tips:249
 #, fuzzy
 msgid ""
 "The session manager activates these options by\n"
@@ -5421,11 +5449,11 @@ msgstr ""
 "Sessioonihaldur aktiveerib need valikud kasutades -S või --rox-session võtit "
 "rox käiitamisel."
 
-#: tips:247
+#: tips:250
 msgid "Action windows"
 msgstr "Tegevusaknad"
 
-#: tips:248
+#: tips:251
 msgid ""
 "Action windows appear when you start a background\n"
 "operation, such as copying or deleting some files."
@@ -5433,114 +5461,114 @@ msgstr ""
 "Tegevusaknad avanevad, kui sooritate mõne taustal jooksva \n"
 "tegevuse, nagu failide kopeerimine või kustutamine."
 
-#: tips:249
+#: tips:252
 msgid "Auto-start (Quiet) these actions"
 msgstr "Käivita need tegevused ilma küsimata (vaikides):"
 
-#: tips:251
+#: tips:254
 msgid "Copy files without confirming first."
 msgstr "Enne kopeerimist ei küsita nõusolekut."
 
-#: tips:253
+#: tips:256
 msgid "Move files without confirming first."
 msgstr "Enne failide tõstmist ei küsita nõusolekut."
 
-#: tips:255
+#: tips:258
 msgid "Create links to files without confirming first."
 msgstr "Enne viitade loomist failidele ei küsita nõusolekut."
 
-#: tips:257
+#: tips:260
 msgid "Delete files without confirming first."
 msgstr "Enne failide kustutamist ei küsita nõusolekut."
 
-#: tips:258
+#: tips:261
 msgid "Mount"
 msgstr "Ühenda"
 
-#: tips:259
+#: tips:262
 msgid "Mount and unmount filesystems without confirming first."
 msgstr "Ühenda ja lahuta failisüsteeme ilma nõusolekut küsimata."
 
-#: tips:260
+#: tips:263
 msgid "Default settings"
 msgstr "Vaikimisi asetused"
 
-#: tips:261
+#: tips:264
 #, fuzzy
 msgid "Force Del"
 msgstr "Sunni"
 
-#: tips:262
+#: tips:265
 msgid "Don't confirm deletion of non-writeable items."
 msgstr "Enne kirjutuskaitsega elementide kustutamist ei küsita nõusolekut."
 
-#: tips:264
+#: tips:267
 msgid "Don't display so much information in the message area."
 msgstr "Näita teadeteaknas vähem infot."
 
-#: tips:266
+#: tips:269
 msgid "Also change contents of subdirectories."
 msgstr "Muuda ka alamkataloogide sisu."
 
-#: tips:273
+#: tips:276
 #, fuzzy
 msgid "Mount commands"
 msgstr "Ühenduspunkt"
 
-#: tips:274
+#: tips:277
 #, fuzzy
 msgid "Mount command"
 msgstr "Ühenduspunkt"
 
-#: tips:275
+#: tips:278
 msgid "The command used to mount a filesystem. If unsure, use \"mount\"."
 msgstr ""
 
-#: tips:276
+#: tips:279
 #, fuzzy
 msgid "Unmount command"
 msgstr "Lahuta"
 
-#: tips:277
+#: tips:280
 msgid ""
 "The command used to unmount a filesystem. If unsure, use \"umount\" (yes, "
 "without the first \"n\")."
 msgstr ""
 
-#: tips:278
+#: tips:281
 #, fuzzy
 msgid "Eject command"
 msgstr "_Kasuta käsku"
 
-#: tips:279
+#: tips:282
 msgid "The command used to eject removable media. If unsure, use \"eject\"."
 msgstr ""
 
-#: tips:280
+#: tips:283
 msgid "Wink"
 msgstr ""
 
-#: tips:281
+#: tips:284
 msgid "Wink last move/copy/linked item"
 msgstr ""
 
-#: tips:282
+#: tips:285
 msgid "Briefly flash the target item."
 msgstr ""
 
-#: tips:283
+#: tips:286
 msgid "Drag and Drop"
 msgstr "Lohistamine"
 
-#: tips:284
+#: tips:287
 msgid "Dragging to icons"
 msgstr "Lohista ikooni peale"
 
-#: tips:285
+#: tips:288
 msgid "Allow dragging to icons in filer windows"
 msgstr "Luba lohistada ikoonidele failihalduri aknas"
 
-#: tips:286
+#: tips:289
 msgid ""
 "When this is on you can drag a file over a sub-directory or program in a "
 "filer window. The item will highlight when you do this and dropping the file "
@@ -5551,11 +5579,11 @@ msgstr ""
 "hiirenupu lahti laskmisel fail kas tõstetakse kataloogi või laetakse selle "
 "programmi sees."
 
-#: tips:287
+#: tips:290
 msgid "Directories spring open"
 msgstr "Lahti hüppavad kataloogid"
 
-#: tips:288
+#: tips:291
 msgid ""
 "This option, which requires the above option to be turned on too, causes the "
 "highlighted directory to 'spring open' after the file is held over it for a "
@@ -5564,15 +5592,15 @@ msgstr ""
 "See suvand eeldab ka eelmise lubamist. Kui lohistate faili kataloogi peale "
 "ja hoiate seda seal veidi aega, \"hüppab\" kataloog ise lahti."
 
-#: tips:289
+#: tips:292
 msgid "Spring delay:"
 msgstr "Avanemisviivitus:"
 
-#: tips:290
+#: tips:293
 msgid "ms"
 msgstr "ms"
 
-#: tips:291
+#: tips:294
 msgid ""
 "This option sets how long, in ms, you must hold a file over a directory "
 "before it will spring open. The above option must be turned on for this to "
@@ -5582,33 +5610,33 @@ msgstr ""
 "faili kataloogi kohal hoidma, et kataloog ise avaneks. Eeldab eelneva "
 "suvandi lubamist."
 
-#: tips:292
+#: tips:295
 msgid "When dragging files with the left mouse button"
 msgstr "Faile vasaku hiirenupuga lohistades"
 
-#: tips:293 tips:297
+#: tips:296 tips:300
 msgid "Show a menu of possible actions"
 msgstr "Näita võimalike tegevuste menüüd"
 
-#: tips:294
+#: tips:297
 msgid "Copy the files"
 msgstr "Kopeeri failid"
 
-#: tips:295
+#: tips:298
 msgid ""
 "Note that you can still get the menu to appear, by dragging with Alt held "
 "down."
 msgstr "Vajadusel saate te menüü, kui lohistate, Alt-klahvi all hoides."
 
-#: tips:296
+#: tips:299
 msgid "When dragging files with the middle mouse button"
 msgstr "Faile lohistades keskmise nupuga"
 
-#: tips:298
+#: tips:301
 msgid "Move the files"
 msgstr "Tõsta failid"
 
-#: tips:299
+#: tips:302
 msgid ""
 "Note that you can still get the menu to appear, by dragging with the left "
 "button and holding down the Alt key."
@@ -5616,11 +5644,11 @@ msgstr ""
 "Vajadusel saate te menüü, kui lohistate vasaku hiirenupuga, Alt-klahvi all "
 "hoides."
 
-#: tips:300
+#: tips:303
 msgid "Download handler"
 msgstr "Allalaadimiste haldur"
 
-#: tips:301
+#: tips:304
 msgid ""
 "When you drag a file from a web browser or other remote source, this program "
 "will be run to download it. $1 is the URI dragged to the filer, and the "
@@ -5633,27 +5661,27 @@ msgstr ""
 "Näiteks:\n"
 "xterm -e wget $1"
 
-#: tips:302
+#: tips:305
 msgid "Menus"
 msgstr "Menüüd"
 
-#: tips:304
+#: tips:307
 msgid "Size of icons in menus:"
 msgstr "Ikoonide suurus menüüs:"
 
-#: tips:305
+#: tips:308
 msgid "No Icons"
 msgstr "Pole ikoone"
 
-#: tips:309
+#: tips:312
 msgid "Behaviour"
 msgstr "Käitumine"
 
-#: tips:310
+#: tips:313
 msgid "File menu on right-click"
 msgstr "Fail-menüü paremklõpsu puhul"
 
-#: tips:311
+#: tips:314
 msgid ""
 "Show the File menu instead of the main menu when right-clicking with files "
 "selected (the main menu can be accessed by holding down Control)."
@@ -5661,27 +5689,27 @@ msgstr ""
 "Näita Fail-menüüd põhimenüü asemel, kui teil on valitud faile ja "
 "paremklõpsate (põhimenüü saate, kui hoiate klõpsu ajal all Control-klahvi)"
 
-#: tips:312
+#: tips:315
 msgid "Terminal emulator program"
 msgstr "Terminaliprogramm:"
 
-#: tips:313
+#: tips:316
 msgid "The program to launch when you choose `Terminal Here' from the menu."
 msgstr "Programm, mis käivitatakse, kui valite menüüst \"Termina siia\"."
 
-#: tips:314
+#: tips:317
 msgid "Keyboard shortcuts"
 msgstr "Kiirklahvid"
 
-#: tips:315
+#: tips:318
 msgid "Types"
 msgstr "Tüübid"
 
-#: tips:316
+#: tips:319
 msgid "MIME types"
 msgstr "MIME-Tüübid"
 
-#: tips:317
+#: tips:320
 msgid ""
 "The filer uses a set of rules to work out the correct MIME type for each "
 "regular file, and then chooses a suitable icon for that type."
@@ -5689,27 +5717,27 @@ msgstr ""
 "Failihaldur kasutab reeglite komplekti, et leida sobivat MIME-tüüpi iga "
 "tavalise faili jaoks ja valib seejärel failile sobiva ikooni."
 
-#: tips:318
+#: tips:321
 msgid "Edit MIME rules"
 msgstr "Muuda MIME reegleid"
 
-#: tips:319
+#: tips:322
 msgid "Themes"
 msgstr "Teemad"
 
-#: tips:320
+#: tips:323
 msgid "Icon theme"
 msgstr "Ikooniteema"
 
-#: tips:321
+#: tips:324
 msgid "Only themes that provide icons for MIME types are listed."
 msgstr ""
 
-#: tips:322
+#: tips:325
 msgid "Themes should be placed inside the ~/.icons directory."
 msgstr "Teemad peaksid olema ~/.icons kataloogi sees."
 
-#: tips:323
+#: tips:326
 msgid ""
 "Use the 'Set Icon...' dialog box to set the icon for each MIME type. Note "
 "that icons set this way override those from the selected theme."
@@ -5717,39 +5745,39 @@ msgstr ""
 "Kasutage \"Sea ikooni\" dialoogikasti, et iga MIME-tüübi jaoks ikooni seada."
 "Niimoodi seatud ikoone eelistatakse valitud teema ikoonidele."
 
-#: tips:324
+#: tips:327
 msgid "Colours"
 msgstr "Värvid"
 
-#: tips:325
+#: tips:328
 msgid "File type colours"
 msgstr "Failitüüpide värvid"
 
-#: tips:326
+#: tips:329
 msgid "Colour files based on their types"
 msgstr "Värvi failid vastavalt nende tüübile"
 
-#: tips:327
+#: tips:330
 msgid "Filenames (and details) are coloured according to the file's type."
 msgstr "Failinimed (ja üksikasjad) värvitakse vastavalt failitüübile."
 
-#: tips:328
+#: tips:331
 msgid "Directory:"
 msgstr "Kataloog:"
 
-#: tips:329
+#: tips:332
 msgid "Regular file:"
 msgstr "Tavaline fail:"
 
-#: tips:330
+#: tips:333
 msgid "Pipe:"
 msgstr "Toru:"
 
-#: tips:331
+#: tips:334
 msgid "Socket:"
 msgstr "Sokkel:"
 
-#: tips:333
+#: tips:336
 msgid ""
 "Error, such as a symlink which points to a non-existant file, or a file "
 "which the filer does not have permission to examine."
@@ -5757,91 +5785,91 @@ msgstr ""
 "Viga, näiteks kui sümbolviide viitab olematule failile või faili avamiseks "
 "pole failihalduril õigusi."
 
-#: tips:334
+#: tips:337
 msgid "Character device:"
 msgstr "Sümbolseade:"
 
-#: tips:335
+#: tips:338
 msgid "Block device:"
 msgstr "Plokkseade:"
 
-#: tips:336
+#: tips:339
 msgid "Door:"
 msgstr "Uks:"
 
-#: tips:337
+#: tips:340
 msgid ""
 "Door files are a bit like sockets or pipes, and have only been seen on "
 "Solaris."
 msgstr "Uksed on soklite või torude moodi ja neid kasutatakse vaid Solarises."
 
-#: tips:338
+#: tips:341
 msgid "Executable file:"
 msgstr "Käivitatav fail:"
 
-#: tips:339
+#: tips:342
 msgid "Application directory:"
 msgstr "Kataloograkendus:"
 
-#: tips:340
+#: tips:343
 msgid "Unknown type:"
 msgstr "Tundmatut tüüpi:"
 
-#: tips:341
+#: tips:344
 #, fuzzy
 msgid "Background colour"
 msgstr "Taust:"
 
-#: tips:342
+#: tips:345
 #, fuzzy
 msgid "Use custom background colour:"
 msgstr "Kasuta muud fonti:"
 
-#: tips:343 ../Templates.ui.h:14
+#: tips:346 ../Templates.ui.h:14
 #, fuzzy
 msgid "Transparency"
 msgstr "Tõlge"
 
-#: tips:344
+#: tips:347
 #, fuzzy
 msgid "Icon View:"
 msgstr "Ikoonidega vaade"
 
-#: tips:346
+#: tips:349
 msgid ""
 "This depends on your environment. Basically if your windows have shadows, "
 "then they can also be transparent."
 msgstr ""
 
-#: tips:347
+#: tips:350
 msgid "Stylesheet"
 msgstr ""
 
-#: tips:348
+#: tips:351
 msgid "Reload stylesheet"
 msgstr ""
 
-#: tips:349
+#: tips:352
 msgid "Compatibility"
 msgstr "Ühilduvus"
 
-#: tips:350
+#: tips:353
 msgid "Command line program"
 msgstr ""
 
-#: tips:351
+#: tips:354
 msgid "Make script"
 msgstr ""
 
-#: tips:352
+#: tips:355
 msgid "Window manager problems"
 msgstr "Aknahalduriprobleemid"
 
-#: tips:353
+#: tips:356
 msgid "Override window manager control of the pinboard and panels"
 msgstr "Võta aknahaldurilt kontroll töölaua ja paneelide üle"
 
-#: tips:354
+#: tips:357
 msgid ""
 "Some window managers don't support the new Extended Window Manager Hints "
 "system, and so treat the pinboard and panels like normal windows. Turn this "
@@ -5855,11 +5883,11 @@ msgstr ""
 "päised ning muud dekoratsioonid akendel või kui töölaud hiireklõpsu peale "
 "pealmiseks aknaks tõuseb."
 
-#: tips:355
+#: tips:358
 msgid "Pass all backdrop mouse clicks to window manager"
 msgstr "Anna kõik hiireklõpsud taustale aknahaldurile edasi"
 
-#: tips:356
+#: tips:359
 msgid ""
 "Normally, right clicking on the desktop background will open the pinboard "
 "menu and left clicking will clear the selection. Turn this on to forward the "
@@ -5869,11 +5897,11 @@ msgstr ""
 "valiku. Antud suvandi sisse lülitades antakse edasi aknahaldurile klõpsud "
 "taustale. Edasi ei anta klõpse ikoonidele."
 
-#: tips:357
+#: tips:360
 msgid "Blackbox root menus hack"
 msgstr "Blackboxi taustamenüü häkk"
 
-#: tips:358
+#: tips:361
 msgid ""
 "Blackbox, Fluxbox and similar window managers do not yet work well with the "
 "ROX-Filer pinboard. This option enables some workarounds. These window "
@@ -5885,11 +5913,11 @@ msgstr ""
 "meetmed. Nende aknahaldurite järgmistes versioonides on küllap need "
 "probleemid juba parandatud."
 
-#: tips:359
+#: tips:362
 msgid "Panel is a 'dock'"
 msgstr "Paneel on 'dokk'"
 
-#: tips:360
+#: tips:363
 #, fuzzy
 msgid ""
 "Makes sure panels stay against screen edges. Disable this option if the "
@@ -5899,37 +5927,37 @@ msgstr ""
 "Lülige välja see suvand, kui paneel tõuseb soovimatult teiste akende peale. "
 "Nõuab uuestikäivitust"
 
-#: tips:361
+#: tips:364
 #, fuzzy
 msgid "Panel stays on top"
 msgstr "Paneeli stiil"
 
-#: tips:362
+#: tips:365
 msgid ""
 "Keeps the panel above other windows. Enable this option to make sure the "
 "dock option works correctly in some versions of compiz. May require a "
 "restart to take effect."
 msgstr ""
 
-#: tips:363
+#: tips:366
 msgid "Panel confined to work area"
 msgstr ""
 
-#: tips:364
+#: tips:367
 msgid ""
 "Keeps the panel confined to the work area specified by the Extended Window "
 "Manager Specification. Applies to new panels."
 msgstr ""
 
-#: tips:365
+#: tips:368
 msgid "Drag and drop"
 msgstr "Lohistamine"
 
-#: tips:366
+#: tips:369
 msgid "Don't use hostnames"
 msgstr "Ära kasuta arvutinimesid"
 
-#: tips:367
+#: tips:370
 msgid ""
 "Some older applications don't support XDND fully and may need to have this "
 "option turned on. Use this if dragging files to an application shows a + "
@@ -5939,11 +5967,11 @@ msgstr ""
 "võib vajalikuks osutuda. Lülitage see sisse, kui faili rakendusele lohitades "
 "kursorile lisandub + märk, kuid lohistamine ise ebaõnnestub."
 
-#: tips:369
+#: tips:372
 msgid "Don't use extended attributes"
 msgstr "Ära kasuta laiendatud atribuute"
 
-#: tips:370
+#: tips:373
 msgid ""
 "This disables the use of extended attributes available in newer operating "
 "systems and file systems.  With this option set the 'Set Type' menu entry is "
@@ -5955,53 +5983,53 @@ msgstr ""
 "keelatakse, faili MIME-tüüp tuletatakse ainult failinimest ja Omaduste aken "
 "ei näita infot laiendatud atribuutide kohta"
 
-#: tips:371
+#: tips:374
 #, fuzzy
 msgid "Fast string width"
 msgstr "Akna maksimaalne suurus:"
 
-#: tips:372
+#: tips:375
 msgid "Enable this to compute label sizes faster in small-icon mode."
 msgstr ""
 
-#: tips:373
+#: tips:376
 msgid "Purge Dir Cache"
 msgstr ""
 
-#: tips:374
+#: tips:377
 msgid "Don't check this if you haven't problems with RAM."
 msgstr ""
 
-#: tips:375
+#: tips:378
 msgid "Take control of window move on auto-resize"
 msgstr ""
 
-#: tips:376
+#: tips:379
 msgid ""
 "When this is on, rox rather than the window manager, handles window move. "
 "When this is off, pointer warp on auto-move is disabled."
 msgstr ""
 
-#: tips:377
+#: tips:380
 #, fuzzy
 msgid "Bottom gap:"
 msgstr "Alumine serv"
 
-#: tips:379 tips:382
+#: tips:382 tips:385
 msgid ""
 "For the overridden auto-move in the auto-resize and the display settings."
 msgstr ""
 
-#: tips:380
+#: tips:383
 #, fuzzy
 msgid "Right gap:"
 msgstr "Paremal"
 
-#: tips:383
+#: tips:386
 msgid "Disable pointer warp"
 msgstr ""
 
-#: tips:384
+#: tips:387
 msgid ""
 "Check this if you don't want your mouse pointer to be moved on window shrink/"
 "auto-move."

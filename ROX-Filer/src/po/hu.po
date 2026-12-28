@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ROX-Filer 2.4.1\n"
 "Report-Msgid-Bugs-To: <https://github.com/step-/rox-filer-gtk3/issues>\n"
-"POT-Creation-Date: 2026-12-09 09:41+0100\n"
+"POT-Creation-Date: 2026-12-27 22:27+0100\n"
 "PO-Revision-Date: 2007-09-17 11:26+0100\n"
 "Last-Translator: András Mohari <mayday@vizslamail.hu>\n"
 "Language-Team: Hungarian\n"
@@ -19,7 +19,7 @@ msgstr ""
 msgid "<src>"
 msgstr ""
 
-#: abox.c:212 bulk_rename.c:81 filer.c:5091 gtksavebox.c:300 gui_support.c:196
+#: abox.c:212 bulk_rename.c:81 filer.c:5092 gtksavebox.c:300 gui_support.c:196
 #: icon.c:923
 #, fuzzy
 msgid "_Cancel"
@@ -29,7 +29,7 @@ msgstr "Mégsem"
 msgid "Cancel remaining operations"
 msgstr ""
 
-#: abox.c:216 bookmarks.c:249 gui_support.c:200 infobox.c:142 menu.c:3816
+#: abox.c:216 bookmarks.c:249 gui_support.c:200 infobox.c:142 menu.c:3835
 #: pinboard.c:850 type.c:1273 usericons.c:506 xtypes.c:873
 #, fuzzy
 msgid "_Close"
@@ -99,11 +99,11 @@ msgstr "Hiba \"%s\" létrehozásakor: %s"
 msgid "Export results"
 msgstr ""
 
-#: abox.c:782 infobox.c:882 tips:54 tips:116
+#: abox.c:782 infobox.c:882 tips:54 tips:119
 msgid "Name"
 msgstr "Név"
 
-#: abox.c:788 menu.c:1149
+#: abox.c:788 menu.c:1165
 msgid "Directory"
 msgstr "Könyvtár"
 
@@ -650,7 +650,7 @@ msgstr "!\"%s\" egy szimbolikus link\n"
 msgid "You need to select some items to search through"
 msgstr "Ki kell jelölnöd néhány elemet a kereséshez"
 
-#: action.c:2380 menu.c:1040
+#: action.c:2380 menu.c:1055
 msgid "Find"
 msgstr "Keresés"
 
@@ -671,7 +671,7 @@ msgid "ROX-Filer does not yet support mount points on your system. Sorry."
 msgstr ""
 "A ROX-Filer sajnos még nem támogatja a csatolási pontokat ezen a rendszeren."
 
-#: action.c:2493 menu.c:1005 tips:256
+#: action.c:2493 menu.c:1020 tips:259
 msgid "Delete"
 msgstr "Törlés"
 
@@ -684,7 +684,7 @@ msgid "Don't confirm deletion of non-writeable items"
 msgstr "Ne kérjen megerősítést a nem írható elemek törléséhez"
 
 #: action.c:2510 action.c:2572 action.c:2638 action.c:2729 action.c:2787
-#: tips:263
+#: tips:266
 msgid "Brief"
 msgstr "Tömör"
 
@@ -717,7 +717,7 @@ msgstr "go-rwx (Privát - tulajdonos fér csak hozzá)"
 msgid "go=u-w (Public access, not write)"
 msgstr "go=u-w (Nyilvános elérés, írás tiltva)"
 
-#: action.c:2557 menu.c:1035 tips:79 tips:122
+#: action.c:2557 menu.c:1050 tips:82 tips:125
 msgid "Permissions"
 msgstr "Jogosultságok"
 
@@ -725,7 +725,7 @@ msgstr "Jogosultságok"
 msgid "Don't list processed files"
 msgstr "Ne listázza a feldolgozott fájlokat"
 
-#: action.c:2575 action.c:2641 tips:265
+#: action.c:2575 action.c:2641 tips:268
 msgid "Recurse"
 msgstr "Rekurzív"
 
@@ -753,7 +753,7 @@ msgstr "Az alkönyvtárak tartalmát is feldolgozza"
 msgid "Type:"
 msgstr "Típus:"
 
-#: action.c:2696 dnd.c:1201 menu.c:991 tips:250
+#: action.c:2696 dnd.c:1201 menu.c:1006 tips:253
 msgid "Copy"
 msgstr "Másolás"
 
@@ -762,30 +762,30 @@ msgstr "Másolás"
 msgid "Don't confirm over-write."
 msgstr "Nem kell jóváhagyni minden műveletet"
 
-#: action.c:2717 action.c:2775 tips:271
+#: action.c:2717 action.c:2775 tips:274
 msgid "Ignore Older"
 msgstr ""
 
-#: action.c:2718 action.c:2776 tips:272
+#: action.c:2718 action.c:2776 tips:275
 #, fuzzy
 msgid "Silently ignore if source is older than destination."
 msgstr "Csak akkor írja felül a célt, ha a forrás újabb nála."
 
-#: action.c:2721 action.c:2779 tips:269
+#: action.c:2721 action.c:2779 tips:272
 msgid "Newer"
 msgstr "Újabb"
 
-#: action.c:2722 action.c:2780 tips:270
+#: action.c:2722 action.c:2780 tips:273
 #, fuzzy
 msgid "Always over-write if source is newer than destination."
 msgstr "Csak akkor írja felül a célt, ha a forrás újabb nála."
 
-#: action.c:2725 action.c:2783 tips:267
+#: action.c:2725 action.c:2783 tips:270
 msgid "Merge"
 msgstr ""
 
 # XXX: többes szám miatt baj lehet, de ez jelenleg így jó.
-#: action.c:2726 action.c:2784 tips:268
+#: action.c:2726 action.c:2784 tips:271
 #, fuzzy
 msgid "Always merge directories."
 msgstr "könyvtár"
@@ -794,7 +794,7 @@ msgstr "könyvtár"
 msgid "Only log directories as they are copied"
 msgstr "Csak a könyvtárak másolását listázza"
 
-#: action.c:2754 dnd.c:1202 tips:252
+#: action.c:2754 dnd.c:1202 tips:255
 msgid "Move"
 msgstr "Áthelyezés"
 
@@ -802,11 +802,11 @@ msgstr "Áthelyezés"
 msgid "Don't log each file as it is moved"
 msgstr "Ne listázza az áthelyezett fájlokat"
 
-#: action.c:2811 tips:254
+#: action.c:2811 tips:257
 msgid "Link"
 msgstr "Linkelés"
 
-#: action.c:2837 appmenu.c:175 appmenu.c:247 filer.c:994 infobox.c:1166
+#: action.c:2837 appmenu.c:175 appmenu.c:247 filer.c:995 infobox.c:1166
 msgid "Eject"
 msgstr "Kiadás"
 
@@ -836,7 +836,7 @@ msgid " will affect some items on the pinboard or panel - really delete them?"
 msgstr ""
 ") a törlése hatással van az asztal vagy panel elemeire. Tényleg törlöd őket?"
 
-#: appmenu.c:162 menu.c:989
+#: appmenu.c:162 menu.c:1004
 #, fuzzy
 msgid "_Send To..."
 msgstr "Küldés..."
@@ -845,7 +845,7 @@ msgstr "Küldés..."
 msgid "<missing label>"
 msgstr "<hiányzó címke>"
 
-#: appmenu.c:517 menu.c:3101
+#: appmenu.c:517 menu.c:3120
 #, fuzzy
 msgid "Customise..."
 msgstr "Testreszabás"
@@ -868,7 +868,7 @@ msgstr "Cím"
 msgid "Path"
 msgstr "Útvonal"
 
-#: bookmarks.c:373 filer.c:5096 gui_support.c:198 usericons.c:359
+#: bookmarks.c:373 filer.c:5097 gui_support.c:198 usericons.c:359
 #, fuzzy
 msgid "_Delete"
 msgstr "Törlés"
@@ -1114,35 +1114,35 @@ msgstr "Nem kérdezhető le a könyvtár állapota: %s"
 msgid "Can't open directory: %s"
 msgstr "Nem nyitható meg a könyvtár: %s"
 
-#: display.c:696 tips:59 tips:120
+#: display.c:726 tips:60 tips:123
 msgid "Size"
 msgstr "Méret"
 
-#: display.c:697
+#: display.c:727
 msgid "┤"
 msgstr ""
 
-#: display.c:698
+#: display.c:728
 msgid "┐"
 msgstr ""
 
-#: display.c:699
+#: display.c:729
 msgid "┘"
 msgstr ""
 
-#: display.c:701
+#: display.c:731
 msgid "├"
 msgstr ""
 
-#: display.c:701
+#: display.c:731
 msgid "┌"
 msgstr ""
 
-#: display.c:702
+#: display.c:732
 msgid "┼"
 msgstr ""
 
-#: display.c:983
+#: display.c:1013
 #, c-format
 msgid "lstat(2) failed: %s"
 msgstr "lstat(2) hiba: %s"
@@ -1232,12 +1232,12 @@ msgstr ""
 "Nem lehet adatokat fogadni a távoli gépről (az application/octet-stream "
 "nincs megadva)"
 
-#: dnd.c:1111 menu.c:4022
+#: dnd.c:1111 menu.c:4041
 msgid ""
 "Some of these files are on a different machine - they will be ignored - sorry"
 msgstr "A fájlok némelyike egy másik gépen van - ezek sajnos kimaradnak"
 
-#: dnd.c:1120 menu.c:4030
+#: dnd.c:1120 menu.c:4049
 msgid ""
 "None of these files are on the local machine - I can't operate on multiple "
 "remote files - sorry."
@@ -1249,7 +1249,7 @@ msgstr ""
 msgid "Unknown action requested"
 msgstr "Ismeretlen műveletkérés"
 
-#: dnd.c:1145 menu.c:4048
+#: dnd.c:1145 menu.c:4067
 #, c-format
 msgid "Error getting file list: %s"
 msgstr "Hiba a fájllista lekérdezésekor: %s"
@@ -1321,7 +1321,7 @@ msgstr ""
 "\"%s\" nem elérhető:\n"
 "%s"
 
-#: filer.c:804
+#: filer.c:805
 #, c-format
 msgid ""
 "Error scanning '%s':\n"
@@ -1330,7 +1330,7 @@ msgstr ""
 "Hiba \"%s\" olvasásakor:\n"
 "%s\n"
 
-#: filer.c:968
+#: filer.c:969
 msgid ""
 "Do you want to unmount this device?\n"
 "\n"
@@ -1340,20 +1340,20 @@ msgstr ""
 "\n"
 "Lecsatolás után biztonságosan kivehető a lemez."
 
-#: filer.c:972 filer.c:987 infobox.c:1164 menu.c:1699
+#: filer.c:973 filer.c:988 infobox.c:1164 menu.c:1718
 msgid "Unmount"
 msgstr "Lecsatolás"
 
-#: filer.c:974
+#: filer.c:975
 msgid "Perform the same action in future for this mount point"
 msgstr ""
 
 # XXX: Lecsatoláskor használt gomb felirata. Miért nem Cancel???
-#: filer.c:981
+#: filer.c:982
 msgid "No change"
 msgstr "Mégsem"
 
-#: filer.c:1612
+#: filer.c:1613
 #, fuzzy, c-format
 msgid ""
 "Group %s is not set. Select some files and press Ctrl+%s to set the group. "
@@ -1366,7 +1366,7 @@ msgstr ""
 "Ügyelj rá, hogy a NumLock be legyen kapcsolva a numerikus billentyűzet "
 "használatakor."
 
-#: filer.c:1618
+#: filer.c:1619
 #, fuzzy, c-format
 msgid ""
 "Group %s is not set. Select some files and press Ctrl+%s to set the group. "
@@ -1380,151 +1380,151 @@ msgstr ""
 "használatakor."
 
 # Az "All" rövidítése
-#: filer.c:3020
+#: filer.c:3021
 msgid "A"
 msgstr "M"
 
-#: filer.c:3021 filer.c:3033
+#: filer.c:3022 filer.c:3034
 msgid "!"
 msgstr ""
 
 # A "Glob" rövidítése
-#: filer.c:3024 find.c:924
+#: filer.c:3025 find.c:924
 msgid "G"
 msgstr "Sz"
 
 # A "Scanning" rövidítése
-#: filer.c:3029
+#: filer.c:3030
 msgid "S"
 msgstr "F"
 
 # A "Thumbs" rövidítése
-#: filer.c:3034
+#: filer.c:3035
 msgid "T"
 msgstr "B"
 
-#: filer.c:3035
+#: filer.c:3036
 msgid "D"
 msgstr ""
 
-#: filer.c:3036
+#: filer.c:3037
 msgid "F"
 msgstr ""
 
-#: filer.c:3046
+#: filer.c:3047
 msgid "ALL, "
 msgstr ""
 
-#: filer.c:3046
+#: filer.c:3047
 msgid "Not ALL, "
 msgstr ""
 
-#: filer.c:3051
+#: filer.c:3052
 #, c-format
 msgid "Glob (%s), "
 msgstr "Szűrő (%s), "
 
-#: filer.c:3059
+#: filer.c:3060
 msgid "Scanning, "
 msgstr "Frissítés, "
 
-#: filer.c:3062
+#: filer.c:3063
 msgid "Thumbs, "
 msgstr "Bélyeg, "
 
-#: filer.c:3062
+#: filer.c:3063
 #, fuzzy
 msgid "Not Thumbs, "
 msgstr "Bélyeg, "
 
-#: filer.c:3063
+#: filer.c:3064
 msgid "Dirs only, "
 msgstr ""
 
-#: filer.c:3064
+#: filer.c:3065
 msgid "Files only, "
 msgstr ""
 
-#: filer.c:3534
+#: filer.c:3535
 msgid "Symbolic link to "
 msgstr "Szimbolikus link ehhez: "
 
-#: filer.c:3587
+#: filer.c:3588
 msgid "This filename is not valid UTF-8. You should rename it.\n"
 msgstr "Ez a fájlnév nem UTF-8 kódolású. Nevezd át, ha lehet.\n"
 
-#: filer.c:4018 menu.c:4209
+#: filer.c:4019 menu.c:4228
 msgid "Item no longer exists!"
 msgstr "Az elem már nem létezik!"
 
-#: filer.c:4850
+#: filer.c:4851
 msgid "▼"
 msgstr ""
 
-#: filer.c:4850
+#: filer.c:4851
 msgid "▽"
 msgstr ""
 
-#: filer.c:4861
+#: filer.c:4862
 msgid "▷"
 msgstr ""
 
-#: filer.c:4861
+#: filer.c:4862
 msgid "▶"
 msgstr ""
 
-#: filer.c:5100 icon.c:925 options.c:975
+#: filer.c:5101 icon.c:925 options.c:975
 msgid "_OK"
 msgstr ""
 
-#: filer.c:5109
+#: filer.c:5110
 msgid "Select display properties to save"
 msgstr "Válaszd ki a nézet mentendő jellemzőit"
 
-#: filer.c:5114
+#: filer.c:5115
 msgid "<b>Save display settings for parent directory/*</b>"
 msgstr ""
 
-#: filer.c:5115
+#: filer.c:5116
 msgid "<b>Save display settings for directory</b>"
 msgstr ""
 
-#: filer.c:5122
+#: filer.c:5123
 #, fuzzy
 msgid "Select settings to save"
 msgstr "Válaszd ki a nézet mentendő jellemzőit"
 
-#: filer.c:5129
+#: filer.c:5130
 msgid "Position"
 msgstr "Pozíció"
 
-#: filer.c:5134
+#: filer.c:5135
 #, fuzzy
 msgid "Window size"
 msgstr "Ablak"
 
-#: filer.c:5139
+#: filer.c:5140
 msgid "Show hidden"
 msgstr "Rejtett fájlok mutatása"
 
-#: filer.c:5145
+#: filer.c:5146
 #, fuzzy
 msgid "Display style (Icon size)"
 msgstr "Nézet stílusa"
 
-#: filer.c:5151
+#: filer.c:5152
 msgid "Sort type and order"
 msgstr "Rendezési szempont és irány"
 
-#: filer.c:5156
+#: filer.c:5157
 msgid "Details"
 msgstr "Részletek"
 
-#: filer.c:5161 tips:159 tips:160
+#: filer.c:5162 tips:162 tips:163
 msgid "Thumbnails"
 msgstr "Bélyegképek"
 
-#: filer.c:5167
+#: filer.c:5168
 msgid "Filter"
 msgstr "Szűrő"
 
@@ -1844,7 +1844,7 @@ msgstr ""
 msgid "(click to set)"
 msgstr "(kattints a beállításhoz)"
 
-#: icon.c:298 log.c:111 menu.c:1519
+#: icon.c:298 log.c:111 menu.c:1538
 #, c-format
 msgid "%s '%s'"
 msgstr "%s: \"%s\""
@@ -1875,7 +1875,7 @@ msgstr "Csak akkor törölhetők ez elemek, ha nincsenek zárolva."
 msgid "You must open the menu over an item"
 msgstr "A menüt elem felett kell megnyitni"
 
-#: icon.c:696 menu.c:2212
+#: icon.c:696 menu.c:2231
 msgid "You can only set the run action for a regular file"
 msgstr "Program csak közönséges fájlhoz rendelhető"
 
@@ -1921,24 +1921,24 @@ msgstr "A zárolt elemeket nem lehet véletlenül törölni"
 msgid "_ROX-Filer"
 msgstr "ROX-Filer"
 
-#: icon.c:1404 menu.c:1198
+#: icon.c:1404 menu.c:1215
 msgid "About ROX-Filer..."
 msgstr "A ROX-Filer névjegye..."
 
 # XXX: Az alkalmazási könyvtárak Help könyvtárának megnyitására szolgáló menüparancs szövege.
-#: icon.c:1405 menu.c:1200
+#: icon.c:1405 menu.c:1217
 msgid "Show Help Files"
 msgstr "Help könyvtár megnyitása"
 
-#: icon.c:1406 menu.c:1203
+#: icon.c:1406 menu.c:1220
 msgid "Manual"
 msgstr "Kézikönyv"
 
-#: icon.c:1408 menu.c:1143
+#: icon.c:1408 menu.c:1159
 msgid "Options..."
 msgstr "Beállítások..."
 
-#: icon.c:1409 menu.c:1160
+#: icon.c:1409 menu.c:1176
 msgid "Home Directory"
 msgstr "Saját könyvtár"
 
@@ -1946,19 +1946,19 @@ msgstr "Saját könyvtár"
 msgid "File"
 msgstr "Fájl"
 
-#: icon.c:1413 menu.c:1010 menu.c:1715
+#: icon.c:1413 menu.c:1025 menu.c:1734
 msgid "Shift Open"
 msgstr "Megnyitás másként"
 
-#: icon.c:1414 menu.c:1027
+#: icon.c:1414 menu.c:1042
 msgid "Properties"
 msgstr "Tulajdonságok"
 
-#: icon.c:1415 menu.c:1017
+#: icon.c:1415 menu.c:1032
 msgid "Set Run Action..."
 msgstr "Program hozzárendelése..."
 
-#: icon.c:1416 menu.c:1020
+#: icon.c:1416 menu.c:1035
 msgid "Set Icon..."
 msgstr "Ikon hozzárendelése..."
 
@@ -1980,7 +1980,7 @@ msgstr "Tényleg megnyitsz %d ablakot?"
 msgid "Show Info"
 msgstr "Információ mutatása"
 
-#: infobox.c:139 menu.c:1524
+#: infobox.c:139 menu.c:1543
 msgid "(bad utf-8)"
 msgstr "(hibás utf-8)"
 
@@ -2047,7 +2047,7 @@ msgstr ""
 "%s\n"
 "(a régi linket töröltem)"
 
-#: infobox.c:620 tips:332
+#: infobox.c:620 tips:335
 msgid "Error:"
 msgstr "Hiba:"
 
@@ -2147,11 +2147,11 @@ msgstr "A file(1) szerint... %s"
 msgid "Could not change permissions: %s"
 msgstr "Nem sikerült megváltoztatni a jogokat: %s"
 
-#: infobox.c:1058 tips:124
+#: infobox.c:1058 tips:127
 msgid "Owner"
 msgstr "Tulajdonos"
 
-#: infobox.c:1060 tips:126
+#: infobox.c:1060 tips:129
 msgid "Group"
 msgstr "Csoport"
 
@@ -2492,7 +2492,7 @@ msgstr ""
 "Bal kattintás: %s futtatása.\n"
 "Jobb kattintás: verziók listája."
 
-#: main.c:1497 menu.c:2341 menu.c:2461 menu.c:2467
+#: main.c:1497 menu.c:2360 menu.c:2480 menu.c:2486
 #, c-format
 msgid "Error creating '%s': %s"
 msgstr "Hiba \"%s\" létrehozásakor: %s"
@@ -2520,336 +2520,341 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: see also the "App dir" msgid => "App..."
-#: menu.c:983
+#: menu.c:998
 msgid "_App..."
 msgstr ""
 
-#: menu.c:994
+#: menu.c:1009
 #, fuzzy
 msgid "Cut"
 msgstr "Méret"
 
-#: menu.c:997
+#: menu.c:1012
 msgid "Duplicate..."
 msgstr ""
 
-#: menu.c:1000
+#: menu.c:1015
 msgid "Rename..."
 msgstr "Átnevezés..."
 
-#: menu.c:1003
+#: menu.c:1018
 msgid "Link..."
 msgstr "Linkelés..."
 
-#: menu.c:1024
+#: menu.c:1039
 #, fuzzy
 msgid "Extended attributes..."
 msgstr "Kiterjesztett attribútumok"
 
-#: menu.c:1030
+#: menu.c:1045
 msgid "Count"
 msgstr "Méret"
 
-#: menu.c:1033
+#: menu.c:1048
 msgid "Set Type..."
 msgstr "Típus beállítása..."
 
-#: menu.c:1051
+#: menu.c:1066
 #, fuzzy
 msgid "_Display"
 msgstr "Nézet"
 
-#: menu.c:1054
+#: menu.c:1069
 msgid "Icons View"
 msgstr "Ikonnézet"
 
-#: menu.c:1055
+#: menu.c:1070
 #, fuzzy
 msgid "Icons With Sizes"
 msgstr "Ikonok és..."
 
-#: menu.c:1056
+#: menu.c:1071
 #, fuzzy
 msgid "Icons With Times"
 msgstr "Ikontéma"
 
-#: menu.c:1057
+#: menu.c:1072
 #, fuzzy
 msgid "Icons With Permissions"
 msgstr "Jogosultságok"
 
-#: menu.c:1058
+#: menu.c:1073
 #, fuzzy
 msgid "Icons With Types"
 msgstr "Ikonok és..."
 
-#: menu.c:1060 tips:52 tips:102 tips:103
+#: menu.c:1075 tips:52 tips:105 tips:106
 msgid "List View"
 msgstr "Listanézet"
 
-#: menu.c:1064
+#: menu.c:1079
 msgid "Bigger Icons"
 msgstr "Nagyobb ikonok"
 
-#: menu.c:1066
+#: menu.c:1081
 msgid "Smaller Icons"
 msgstr "Kisebb ikonok"
 
-#: menu.c:1068 tips:75
+#: menu.c:1083 tips:78
 msgid "Automatic"
 msgstr "Automatikus"
 
-#: menu.c:1075
+#: menu.c:1090
 msgid "Sort by Name"
 msgstr "Rendezés név szerint"
 
-#: menu.c:1076
+#: menu.c:1091
+#, fuzzy
+msgid "Sort by Name (lexicographic)"
+msgstr "Rendezés dátum szerint"
+
+#: menu.c:1092
 msgid "Sort by Type"
 msgstr "Rendezés típus szerint"
 
-#: menu.c:1077
+#: menu.c:1093
 #, fuzzy
 msgid "Sort by Date (atime)"
 msgstr "Rendezés dátum szerint"
 
-#: menu.c:1078
+#: menu.c:1094
 #, fuzzy
 msgid "Sort by Date (ctime)"
 msgstr "Rendezés dátum szerint"
 
-#: menu.c:1079
+#: menu.c:1095
 #, fuzzy
 msgid "Sort by Date (mtime)"
 msgstr "Rendezés dátum szerint"
 
-#: menu.c:1080
+#: menu.c:1096
 msgid "Sort by Size"
 msgstr "Rendezés méret szerint"
 
-#: menu.c:1081 toolbar.c:576
+#: menu.c:1097
 #, fuzzy
 msgid "Sort by Permissions"
 msgstr "Jogosultságok"
 
-#: menu.c:1082
+#: menu.c:1098
 msgid "Sort by Owner"
 msgstr "Rendezés tulajdonos szerint"
 
-#: menu.c:1083
+#: menu.c:1099
 msgid "Sort by Group"
 msgstr "Rendezés csoport szerint"
 
-#: menu.c:1085
+#: menu.c:1101
 msgid "Reversed"
 msgstr "Fordítva"
 
-#: menu.c:1089
+#: menu.c:1105
 msgid "Show Hidden"
 msgstr "Rejtett fájlok mutatása"
 
 # XXX: Az alkalmazási könyvtárak Help könyvtárának megnyitására szolgáló menüparancs szövege.
-#: menu.c:1091
+#: menu.c:1107
 #, fuzzy
 msgid "Show Only Files"
 msgstr "Help könyvtár megnyitása"
 
-#: menu.c:1092
+#: menu.c:1108
 #, fuzzy
 msgid "Show Only Directories"
 msgstr "nincsenek könyvtárak)\n"
 
-#: menu.c:1093
+#: menu.c:1109
 msgid "Filter Files..."
 msgstr "Fájlok szűrése..."
 
-#: menu.c:1094
+#: menu.c:1110
 #, fuzzy
 msgid "Temp Filter..."
 msgstr "Fájlok szűrése..."
 
 # XXX: A "Könyvtárak szűrése a fájlokkal együtt" jobb lenne, de túl hosszú a menübe.
-#: menu.c:1095
+#: menu.c:1111
 msgid "Filter Directories With Files"
 msgstr "Szűrő a könyvtárakra is"
 
-#: menu.c:1097
+#: menu.c:1113
 msgid "Show Thumbnails"
 msgstr "Bélyegképek mutatása"
 
-#: menu.c:1099
+#: menu.c:1115
 msgid "Refresh"
 msgstr "Frissítés"
 
-#: menu.c:1101
+#: menu.c:1117
 #, fuzzy
 msgid "Refresh Thumbs"
 msgstr "Frissítés"
 
 # XXX: A "Nézet aktuális beállításainak mentése" túl hosszú (ez egy menüpont)! Remélhetőleg így is értelmes.
-#: menu.c:1104
+#: menu.c:1120
 #, fuzzy
 msgid "Save Display Settings..."
 msgstr "Aktuális nézet mentése..."
 
 # XXX: A "Nézet aktuális beállításainak mentése" túl hosszú (ez egy menüpont)! Remélhetőleg így is értelmes.
-#: menu.c:1106
+#: menu.c:1122
 #, fuzzy
 msgid "Save Display Settings to Parent..."
 msgstr "Aktuális nézet mentése a szülőkönyvtárba..."
 
-#: menu.c:1130
+#: menu.c:1146
 #, fuzzy
 msgid "_Select"
 msgstr "Kijelölés"
 
-#: menu.c:1132
+#: menu.c:1148
 msgid "Select All"
 msgstr "Az összes kijelölése"
 
-#: menu.c:1134
+#: menu.c:1150
 msgid "Clear Selection"
 msgstr "Kijelölés megszüntetése"
 
-#: menu.c:1135
+#: menu.c:1151
 msgid "Invert Selection"
 msgstr "Kijelölés megfordítása"
 
-#: menu.c:1136
+#: menu.c:1152
 msgid "Select by Name..."
 msgstr "Kijelölés név alapján..."
 
-#: menu.c:1138
+#: menu.c:1154
 #, fuzzy
 msgid "Reg Select..."
 msgstr "Feltételes kijelölés..."
 
-#: menu.c:1140
+#: menu.c:1156
 msgid "Select If..."
 msgstr "Feltételes kijelölés..."
 
-#: menu.c:1144
+#: menu.c:1160
 msgid "Paste"
 msgstr ""
 
-#: menu.c:1147
+#: menu.c:1163
 #, fuzzy
 msgid "_New"
 msgstr "Új"
 
-#: menu.c:1150
+#: menu.c:1166
 msgid "Blank File"
 msgstr "Üres fájl"
 
-#: menu.c:1151
+#: menu.c:1167
 msgid "Customise Menu..."
 msgstr "Menü testreszabása..."
 
-#: menu.c:1154
+#: menu.c:1170
 #, fuzzy
 msgid "_Window"
 msgstr "Ablak"
 
-#: menu.c:1156
+#: menu.c:1172
 msgid "Parent, New Window"
 msgstr "Szülő (új ablak)"
 
-#: menu.c:1157
+#: menu.c:1173
 msgid "Parent, Same Window"
 msgstr "Szülő (ez az ablak)"
 
-#: menu.c:1159 tips:46
+#: menu.c:1175 tips:46
 msgid "New Window"
 msgstr "Új ablak"
 
-#: menu.c:1163
+#: menu.c:1179
 msgid "Show Bookmarks"
 msgstr "Könyvjelzők mutatása"
 
-#: menu.c:1166
+#: menu.c:1182
 msgid "Show Log"
 msgstr "Napló megtekintése"
 
-#: menu.c:1169
+#: menu.c:1185
 msgid "Follow Symbolic Links"
 msgstr "Szimbolikus linkek követése"
 
-#: menu.c:1171
+#: menu.c:1187
 msgid "Resize Window"
 msgstr "Ablak átméretezése"
 
-#: menu.c:1173
+#: menu.c:1189
 msgid "Close Window"
 msgstr "Ablak bezárása"
 
-#: menu.c:1179
+#: menu.c:1195
 msgid "Enter Path..."
 msgstr "Útvonal megadása..."
 
-#: menu.c:1181
+#: menu.c:1197
 msgid "Shell Command..."
 msgstr "Shell parancs..."
 
-#: menu.c:1183
+#: menu.c:1199
 msgid "Terminal Here"
 msgstr "Terminál"
 
-#: menu.c:1185
+#: menu.c:1201
 msgid "Switch to Terminal"
 msgstr "Váltás terminálra"
 
-#: menu.c:1187
+#: menu.c:1203
 #, fuzzy
 msgid "_Pinboard"
 msgstr "Pinboard"
 
-#: menu.c:1189 pinboard.c:2469
+#: menu.c:1205 pinboard.c:2469
 msgid "Backdrop..."
 msgstr "Háttér..."
 
-#: menu.c:1192 pinboard.c:2473
+#: menu.c:1209 pinboard.c:2473
 #, fuzzy
 msgid "Add _Panel"
 msgstr "Panel"
 
-#: menu.c:1196
+#: menu.c:1213
 #, fuzzy
 msgid "_Help"
 msgstr "Segítség"
 
-#: menu.c:1206
+#: menu.c:1223
 #, fuzzy
 msgid "Customise Dir Menu..."
 msgstr "Menü testreszabása..."
 
 #. TRANSLATORS: underscore (_) marks the mnemonic
-#: menu.c:1508
+#: menu.c:1527
 #, fuzzy
 msgid "Next _Click"
 msgstr "Következő kattintás"
 
-#: menu.c:1531
+#: menu.c:1550
 #, c-format
 msgid "%d items"
 msgstr "%d elem"
 
-#: menu.c:1701
+#: menu.c:1720
 msgid "Open unmounted"
 msgstr "Megnyitás csatolás nélkül"
 
-#: menu.c:1704
+#: menu.c:1723
 msgid "Show Target"
 msgstr "Cél mutatása"
 
 # Menüpont alkalmazási könyvtárak megnyitásához (az alkalmazás futtatása helyett)
-#: menu.c:1706
+#: menu.c:1725
 msgid "Look Inside"
 msgstr "Könyvtár megnyitása"
 
-#: menu.c:1708
+#: menu.c:1727
 msgid "Open As Text"
 msgstr "Megnyitás szövegként"
 
-#: menu.c:1936
+#: menu.c:1955
 msgid ""
 "Extended attributes, used to store types, are not supported for this file or "
 "files.\n"
@@ -2863,15 +2868,15 @@ msgstr ""
 "hogy csak a megfelelő opcióval kell csatolni a fájlrendszert (Linuxon ez a "
 "\"user_xattr\")."
 
-#: menu.c:1942
+#: menu.c:1961
 msgid "Setting type not supported for some of these files"
 msgstr "Néhány fájlnak nem lehet beállítani a típusát"
 
-#: menu.c:1980
+#: menu.c:1999
 msgid "_Relative link"
 msgstr "_Relatív link"
 
-#: menu.c:1986
+#: menu.c:2005
 msgid ""
 "If on, the symlink will store the path from the symlink to the target file. "
 "Use this if the symlink and the target will be moved together.\n"
@@ -2884,55 +2889,55 @@ msgstr ""
 "Kikapcsolt állapotban a cél teljes útvonalát tárolja. Akkor hasznos, ha a "
 "szimlink bárhol lehet, de a cél a helyén marad."
 
-#: menu.c:1998
+#: menu.c:2017
 msgid "_Sym path"
 msgstr ""
 
-#: menu.c:2004
+#: menu.c:2023
 msgid "If on, the symlink will use target path as Sym path."
 msgstr ""
 
-#: menu.c:2082
+#: menu.c:2101
 msgid "New pathname is not absolute"
 msgstr "Az új elérési útvonal nem teljes"
 
 # XXX
-#: menu.c:2162
+#: menu.c:2181
 #, c-format
 msgid "Symlink from '%s' already exists. Replace it with a link to '%s'?"
 msgstr "A szimlink (%s) már létezik. Az új célra mutasson (%s)?"
 
-#: menu.c:2166 menu.c:4229
+#: menu.c:2185 menu.c:4248
 msgid "Symlink"
 msgstr "Szimlink"
 
-#: menu.c:2172
+#: menu.c:2191
 msgid "_Replace"
 msgstr "C_sere"
 
-#: menu.c:2317
+#: menu.c:2336
 #, fuzzy, c-format
 msgid "'%s' already exists"
 msgstr "?\"%s\" már létezik - %s?"
 
-#: menu.c:2442
+#: menu.c:2461
 msgid "NewDir"
 msgstr "ÚjKönyvtár"
 
-#: menu.c:2444 menu.c:2495 menu.c:2565
+#: menu.c:2463 menu.c:2514 menu.c:2584
 msgid "Create"
 msgstr "Létrehozás"
 
-#: menu.c:2493
+#: menu.c:2512
 msgid "NewFile"
 msgstr "ÚjFájl"
 
-#: menu.c:2517
+#: menu.c:2536
 #, c-format
 msgid "Error creating file: could not find the template for %s"
 msgstr "Hiba a fájl létrehozásakor: nincs meg hozzá a sablon (%s)"
 
-#: menu.c:2692
+#: menu.c:2711
 #, c-format
 msgid ""
 "Customising `Send To' menu for files of type %s/%s.\n"
@@ -2941,7 +2946,7 @@ msgid ""
 "\n"
 msgstr ""
 
-#: menu.c:2700
+#: menu.c:2719
 #, c-format
 msgid ""
 "Customising `Send To' menu for %s files.\n"
@@ -2950,7 +2955,7 @@ msgid ""
 "\n"
 msgstr ""
 
-#: menu.c:2708
+#: menu.c:2727
 #, fuzzy, c-format
 msgid ""
 "The `Send To' menu provides a quick way to send some files to an "
@@ -2981,7 +2986,7 @@ msgstr ""
 "megfelelő fájltípusnál jelennek meg. A \".group\" csak több kijelölt fájl "
 "esetén jelenik meg."
 
-#: menu.c:2720
+#: menu.c:2739
 msgid ""
 "I'll show you your SendTo directory now; you should symlink (Ctrl+Shift "
 "drag) any applications you want into it."
@@ -2989,15 +2994,15 @@ msgstr ""
 "Most megnyitom a saját \"Küldés\" (SendTo) könyvtárad, amelyben "
 "létrehozhatsz szimlinkeket a kívánt alkalmazásokra (Ctrl+Shift-tel húzással)."
 
-#: menu.c:2723 menu.c:2943
+#: menu.c:2742 menu.c:2962
 msgid "Your CHOICESPATH variable setting prevents customisations - sorry."
 msgstr "A CHOICESPATH változó sajnos tiltja a beállítások mentését."
 
-#: menu.c:2739 menu.c:2851 menu.c:2897 toolbar.c:124
+#: menu.c:2758 menu.c:2870 menu.c:2916 toolbar.c:124
 msgid "Close"
 msgstr "Bezárás"
 
-#: menu.c:2777
+#: menu.c:2796
 #, fuzzy
 msgid ""
 "Symlink any programs you want into this directory. \n"
@@ -3007,17 +3012,17 @@ msgstr ""
 "Készíts linkeket ebben a könyvtárban a kívánt programokra. Ezek fognak "
 "megjelenni a menüben az ilyen típusú fájloknál (%s/%s)."
 
-#: menu.c:2851 menu.c:2897
+#: menu.c:2870 menu.c:2916
 #, fuzzy
 msgid "Open"
 msgstr "AVFS megnyitása"
 
-#: menu.c:2890
+#: menu.c:2909
 #, fuzzy
 msgid "Customise `Send To' Menu"
 msgstr "Menü testreszabása..."
 
-#: menu.c:2936
+#: menu.c:2955
 #, c-format
 msgid ""
 "Any files placed in your Templates directories will appear on the `New' "
@@ -3036,24 +3041,24 @@ msgstr ""
 "%s\n"
 "%s\n"
 
-#: menu.c:2941
+#: menu.c:2960
 msgid ""
 "I'll show you your Templates directory now; you should place any template "
 "files you want inside it."
 msgstr ""
 "Most megnyitom a sablonjaid könyvtárát; ide helyezd el a sablonfájlokat."
 
-#: menu.c:3128
+#: menu.c:3147
 #, fuzzy
 msgid "Customise Dir menu..."
 msgstr "Menü testreszabása..."
 
 # XXX: canonical = a realpath() által visszaadott név
-#: menu.c:3182
+#: menu.c:3201
 msgid "This is already the canonical name for this directory."
 msgstr "Ez már a könyvtár egyszerűsített neve."
 
-#: menu.c:3213
+#: menu.c:3232
 msgid ""
 "You can't open a second view onto this directory because the `Unique "
 "Windows' option is turned on in the Options window."
@@ -3061,16 +3066,16 @@ msgstr ""
 "Nem lehet másik ablakban is megnyitni ezt a könyvtárat, mert az \"Egyedi "
 "ablakok\" beállítás engedélyezve van."
 
-#: menu.c:3493
+#: menu.c:3512
 msgid "Shift Open (dynamic action)"
 msgstr ""
 
-#: menu.c:3718
+#: menu.c:3737
 #, fuzzy
 msgid "Keyboard Shortcuts"
 msgstr "Gyorsbillentyűk"
 
-#: menu.c:3733
+#: menu.c:3752
 msgid ""
 "<b>Custom Shortcut Editor</b>\n"
 "\n"
@@ -3084,112 +3089,112 @@ msgid ""
 "<b>Reset to Defaults</b> erases all user customizations."
 msgstr ""
 
-#: menu.c:3772
+#: menu.c:3791
 #, fuzzy
 msgid "Menu Item"
 msgstr "elem"
 
-#: menu.c:3791
+#: menu.c:3810
 msgid "Shortcut"
 msgstr ""
 
-#: menu.c:3806 options.c:964
+#: menu.c:3825 options.c:964
 msgid "_Revert"
 msgstr "_Visszavonás"
 
-#: menu.c:3811
+#: menu.c:3830
 msgid "Reset to _Defaults"
 msgstr ""
 
-#: menu.c:3964
+#: menu.c:3983
 msgid "The clipboard is empty."
 msgstr ""
 
-#: menu.c:4000
+#: menu.c:4019
 #, fuzzy, c-format
 msgid "Copy of %s"
 msgstr "?Másolod? Forrás: %s Cél: %s"
 
-#: menu.c:4006
+#: menu.c:4025
 #, fuzzy, c-format
 msgid "Copy(%d) of %s"
 msgstr "?Másolod? Forrás: %s Cél: %s"
 
-#: menu.c:4072
+#: menu.c:4091
 msgid "Duplicate ... ?"
 msgstr ""
 
-#: menu.c:4075
+#: menu.c:4094
 msgid "Rename ... ?"
 msgstr "Mit nevezel át?"
 
-#: menu.c:4078
+#: menu.c:4097
 msgid "Symlink ... ?"
 msgstr "Mit linkelsz?"
 
-#: menu.c:4081
+#: menu.c:4100
 msgid "Shift Open ... ?"
 msgstr "Mit nyitsz meg másként?"
 
-#: menu.c:4084
+#: menu.c:4103
 msgid "Properties of ... ?"
 msgstr "Minek a tulajdonságaira vagy kiváncsi?"
 
-#: menu.c:4088
+#: menu.c:4107
 #, fuzzy
 msgid "Extended attributes of ... ?"
 msgstr "Kiterjesztett attribútumok"
 
-#: menu.c:4092
+#: menu.c:4111
 msgid "Set type of ... ?"
 msgstr "Minek a típusát állítod be?"
 
-#: menu.c:4095
+#: menu.c:4114
 msgid "Set run action for ... ?"
 msgstr "Mihez rendelsz programot?"
 
-#: menu.c:4098
+#: menu.c:4117
 msgid "Set icon for ... ?"
 msgstr "Mihez rendelsz ikont?"
 
-#: menu.c:4101
+#: menu.c:4120
 msgid "DELETE ... ?"
 msgstr "Mit TÖRÖLSZ?"
 
-#: menu.c:4104
+#: menu.c:4123
 msgid "Count the size of ... ?"
 msgstr "Minek a méretét akarod tudni?"
 
-#: menu.c:4107
+#: menu.c:4126
 msgid "Set permissions on ... ?"
 msgstr "Minek a jogosultságait módosítod?"
 
-#: menu.c:4110
+#: menu.c:4129
 msgid "Search inside ... ?"
 msgstr "Hol akarsz keresni?"
 
-#: menu.c:4113
+#: menu.c:4132
 #, fuzzy
 msgid "Copy ... to clipboard ?"
 msgstr "Mit másolsz?"
 
-#: menu.c:4116
+#: menu.c:4135
 msgid "Cut ... to clipboard ?"
 msgstr ""
 
-#: menu.c:4192
+#: menu.c:4211
 msgid "You cannot do this to more than one item at a time"
 msgstr "Ezt egyszerre csak egy elemmel lehet megtenni"
 
-#: menu.c:4219
+#: menu.c:4238
 msgid "Duplicate"
 msgstr ""
 
-#: menu.c:4224
+#: menu.c:4243
 msgid "Rename"
 msgstr "Átnevezés"
 
-#: menu.c:4260
+#: menu.c:4279
 msgid "Set keyboard shortcuts"
 msgstr "Gyorsbillentyűk beállítása"
 
@@ -3631,12 +3636,12 @@ msgstr "Ismeretlen stílus: \"%s\""
 msgid "Unknown details type '%s'"
 msgstr "Ismeretlen részletezési mód: \"%s\""
 
-#: remote.c:1050
+#: remote.c:1052
 #, c-format
 msgid "Unknown sorting type '%s'"
 msgstr "Ismeretlen rendezési mód: \"%s\""
 
-#: remote.c:1607
+#: remote.c:1609
 #, c-format
 msgid ""
 "ROX-Filer is about to exit.\n"
@@ -3649,16 +3654,16 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: remote.c:1615
+#: remote.c:1617
 #, fuzzy
 msgid "Force close"
 msgstr "Kényszerítés"
 
-#: remote.c:1616
+#: remote.c:1618
 msgid "Keep running"
 msgstr ""
 
-#: remote.c:1860
+#: remote.c:1862
 #, c-format
 msgid "Attempt to invoke unknown SOAP method '%s'"
 msgstr "Kísérlet ismeretlen SOAP-metódus hívására: \"%s\""
@@ -3970,7 +3975,7 @@ msgstr "ROX-Filer dokumentáció"
 msgid " (%u hidden)"
 msgstr " (%u rejtett)"
 
-#: toolbar.c:281 tips:83
+#: toolbar.c:281 tips:86
 msgid "items"
 msgstr "elem"
 
@@ -3988,44 +3993,49 @@ msgstr "0 elem%s"
 msgid "%u selected (%s)"
 msgstr "%u kijelölve (%s)"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by name"
 msgstr "Rendezés név szerint"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by type"
 msgstr "Rendezés típus szerint"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by date"
 msgstr "Rendezés dátum szerint"
 
-#: toolbar.c:575
+#: toolbar.c:596
 msgid "Sort by size"
 msgstr "Rendezés méret szerint"
 
-#: toolbar.c:576
+#: toolbar.c:597
+#, fuzzy
+msgid "Sort by permissions"
+msgstr "Jogosultságok"
+
+#: toolbar.c:597
 msgid "Sort by owner"
 msgstr "Rendezés tulajdonos szerint"
 
-#: toolbar.c:576
+#: toolbar.c:597
 msgid "Sort by group"
 msgstr "Rendezés csoport szerint"
 
-#: toolbar.c:616
+#: toolbar.c:629
 msgid "ascending"
 msgstr "növekvő"
 
-#: toolbar.c:616
+#: toolbar.c:629
 msgid "descending"
 msgstr "csökkenő"
 
-#: toolbar.c:1029
+#: toolbar.c:1157
 #, fuzzy
 msgid "_N_Items_"
 msgstr "elem"
 
-#: toolbar.c:1044
+#: toolbar.c:1172
 msgid ""
 "File count and selection\n"
 "  Left: Open directory under cursor\n"
@@ -4343,47 +4353,47 @@ msgstr ""
 msgid "- Double click here to close these windows"
 msgstr ""
 
-#: view_details.c:1212
+#: view_details.c:1219
 msgid "Mono font"
 msgstr "Rögzített szélességű betűtípus"
 
-#: view_details.c:1213
+#: view_details.c:1220
 msgid "Font for displaying mono-spaced text"
 msgstr "A rögzített szélességű szöveg betűkészlete"
 
-#: view_details.c:1485
+#: view_details.c:1492
 msgid "_Name"
 msgstr "_Név"
 
-#: view_details.c:1488
+#: view_details.c:1495
 msgid "_Type"
 msgstr "_Típus"
 
-#: view_details.c:1490
+#: view_details.c:1497
 msgid "_Size"
 msgstr "_Méret"
 
-#: view_details.c:1496
+#: view_details.c:1503
 msgid "_Permissions"
 msgstr "_Jogok"
 
-#: view_details.c:1502
+#: view_details.c:1509
 msgid "_Owner"
 msgstr "Tu_lajdonos"
 
-#: view_details.c:1504
+#: view_details.c:1511
 msgid "_Group"
 msgstr "_Csoport"
 
-#: view_details.c:1506
+#: view_details.c:1513
 msgid "Last _Modified"
 msgstr "_Utolsó módosítás"
 
-#: view_details.c:1512
+#: view_details.c:1519
 msgid "Last _Changed"
 msgstr ""
 
-#: view_details.c:1518
+#: view_details.c:1525
 msgid "Last _Accessed"
 msgstr ""
 
@@ -4455,7 +4465,7 @@ msgstr ""
 msgid "Largest window size:"
 msgstr "Legnagyobb ablakméret:"
 
-#: tips:10 tips:13 tips:193 tips:345 ../Templates.ui.h:17
+#: tips:10 tips:13 tips:196 tips:348 ../Templates.ui.h:17
 #, no-c-format
 msgid "%"
 msgstr "%"
@@ -4551,7 +4561,7 @@ msgstr ""
 msgid "Single-click navigation"
 msgstr "Megnyitás egy kattintásra"
 
-#: tips:27 tips:201
+#: tips:27 tips:204
 msgid ""
 "Clicking on an item opens it with this on. Hold down Control to select the "
 "item instead. If off, clicking once selects an item; double click to open "
@@ -4623,7 +4633,7 @@ msgstr "A könyvtárak elöl legyenek (név szerinti rendezéskor)"
 msgid "If on, the Sort by Dates are reversed."
 msgstr ""
 
-#: tips:39 tips:368
+#: tips:39 tips:371
 msgid "Tweaks"
 msgstr ""
 
@@ -4677,7 +4687,7 @@ msgstr ""
 msgid "View type:"
 msgstr "Nézet:"
 
-#: tips:51 tips:69 tips:70
+#: tips:51 tips:72 tips:73
 msgid "Icon View"
 msgstr "Ikonnézet"
 
@@ -4685,30 +4695,34 @@ msgstr "Ikonnézet"
 msgid "Sort by:"
 msgstr "Rendezés:"
 
-#: tips:55 tips:80 tips:118
+#: tips:55
+msgid "Name (lexicographic)"
+msgstr ""
+
+#: tips:56 tips:83 tips:121
 msgid "Type"
 msgstr "Típus"
 
-#: tips:56
+#: tips:57
 #, fuzzy
 msgid "Date (m)"
 msgstr "Dátum"
 
-#: tips:57
+#: tips:58
 #, fuzzy
 msgid "Date (c)"
 msgstr "Dátum"
 
-#: tips:58
+#: tips:59
 #, fuzzy
 msgid "Date (a)"
 msgstr "Dátum"
 
-#: tips:60
+#: tips:61
 msgid "Show hidden files"
 msgstr "Rejtett fájlok mutatása"
 
-#: tips:61
+#: tips:62
 msgid ""
 "If this is on then files whose names start with a dot are shown too, "
 "otherwise they are hidden."
@@ -4716,12 +4730,12 @@ msgstr ""
 "Engedélyezésekor azok a fájlok is látszanak, amelyeknek neve ponttal "
 "kezdődik, egyébként rejtve maradnak."
 
-#: tips:62
+#: tips:63
 #, fuzzy
 msgid "Enable .hidden file"
 msgstr "Rejtett fájlok mutatása"
 
-#: tips:63
+#: tips:64
 #, fuzzy
 msgid ""
 "If this is on then, in addition to files whose names start with a dot, also "
@@ -4730,69 +4744,83 @@ msgstr ""
 "Engedélyezésekor azok a fájlok is látszanak, amelyeknek neve ponttal "
 "kezdődik, egyébként rejtve maradnak."
 
-#: tips:64
+#: tips:65
+#, fuzzy
+msgid "Automatically focus an item"
+msgstr "Kis ikonokra váltás:"
+
+#: tips:66
+msgid ""
+"When this option is disabled, no item is automatically made current and "
+"focused when the window opens or the view changes. Pressing a motion key "
+"always establishes a current item and displays its keyboard focus highlight. "
+"The --show command-line flag also always makes the specified file the "
+"current and focused item, regardless of this option."
+msgstr ""
+
+#: tips:67
 #, fuzzy
 msgid "Show keyboard focus indicator"
 msgstr "Kiterjesztett attribútumok jelzése"
 
-#: tips:65
+#: tips:68
 msgid ""
 "Show a rectangle around the focused item when navigating with the keyboard. "
 "If the current theme already provides a focus indicator, this setting has no "
 "effect."
 msgstr ""
 
-#: tips:66
+#: tips:69
 #, fuzzy
 msgid "Huge Icons size:"
 msgstr "Óriás ikonok"
 
-#: tips:67 tips:86 tips:89 tips:94 tips:113 tips:378 tips:381
+#: tips:70 tips:89 tips:92 tips:97 tips:116 tips:381 tips:384
 msgid "pixels"
 msgstr "pixel"
 
-#: tips:68
+#: tips:71
 msgid "Resolution depends on 'Thumbnails->Cache File Size'."
 msgstr ""
 
-#: tips:71
+#: tips:74
 msgid "Default size:"
 msgstr "Alapértelmezett méret:"
 
-#: tips:72 tips:308
+#: tips:75 tips:311
 msgid "Huge Icons"
 msgstr "Óriás ikonok"
 
-#: tips:73 tips:307
+#: tips:76 tips:310
 msgid "Large Icons"
 msgstr "Nagy ikonok"
 
-#: tips:74 tips:306
+#: tips:77 tips:309
 msgid "Small Icons"
 msgstr "Kis ikonok"
 
-#: tips:76
+#: tips:79
 msgid "Default details:"
 msgstr "Alapértelmezett részletek:"
 
-#: tips:77
+#: tips:80
 msgid "No details"
 msgstr "Nincsenek részletek"
 
-#: tips:78
+#: tips:81
 msgid "Sizes"
 msgstr "Méretek"
 
-#: tips:81
+#: tips:84
 msgid "Times"
 msgstr "Dátumok"
 
-#: tips:82
+#: tips:85
 #, fuzzy
 msgid "Automatic small icons: Change at:"
 msgstr "Kis ikonokra váltás:"
 
-#: tips:84
+#: tips:87
 msgid ""
 "When automatic icon sizing is selected: If the directory contains this many "
 "items then it will be shown using Small Icons, otherwise Large Icons will be "
@@ -4801,86 +4829,86 @@ msgstr ""
 "Amikor engedélyezve van az ikonok automatikus méretezése: Ha ennél több elem "
 "van a könyvtárban, akkor kis ikonokat használ, máskülönben nagyokat."
 
-#: tips:85
+#: tips:88
 #, fuzzy
 msgid "Large Icons: (Max width):"
 msgstr "Nagy ikonok"
 
-#: tips:87
+#: tips:90
 #, fuzzy
 msgid "Text wider than this is broken onto two lines in Large Icons mode."
 msgstr ""
 "Az ennél hosszabb szöveg két sorban jelenik meg a nagy ikonok alatt. Óriás "
 "ikonok esetén az ennél 50%-kal szélesebb szöveg lesz két sorba törve."
 
-#: tips:88
+#: tips:91
 msgid "(Wrapped, Details):"
 msgstr ""
 
-#: tips:90
+#: tips:93
 msgid ""
 "Maximum length for Large Icons mode and Details. This can be changed "
 "temporarily by right dragging of the toolbar."
 msgstr ""
 
-#: tips:91
+#: tips:94
 msgid "Wrap by characters"
 msgstr ""
 
-#: tips:92
+#: tips:95
 #, fuzzy
 msgid ""
 "If this option is on, file names will wrap by characters instead of words."
 msgstr "Engedélyezésekor a nagy ikonokat oszlopokba rendezi, nem sorokba."
 
-#: tips:93
+#: tips:96
 #, fuzzy
 msgid "Small Icons (Max width):"
 msgstr "(Kis ikonok):"
 
-#: tips:95
+#: tips:98
 msgid "Maximum width for the text beside a Small Icon."
 msgstr "A kis ikonok utáni szöveg maximális szélessége."
 
-#: tips:96
+#: tips:99
 msgid "Order small icons vertically"
 msgstr "A kis ikonokat függőlegesen rendezze el"
 
-#: tips:97
+#: tips:100
 msgid ""
 "If this option is on, then small icons are arranged in columns, not rows."
 msgstr "Engedélyezésekor a kis ikonokat oszlopokba rendezi, nem sorokba."
 
-#: tips:98
+#: tips:101
 msgid "Order large icons vertically"
 msgstr "A nagy ikonokat függőlegesen rendezze el"
 
-#: tips:99
+#: tips:102
 msgid ""
 "If this option is on, then large icons are arranged in columns, not rows."
 msgstr "Engedélyezésekor a nagy ikonokat oszlopokba rendezi, nem sorokba."
 
-#: tips:100
+#: tips:103
 msgid "Scroll speed: 1/"
 msgstr ""
 
-#: tips:101
+#: tips:104
 msgid "view"
 msgstr ""
 
-#: tips:104
+#: tips:107
 msgid "Show column headings"
 msgstr "Oszlopfejlécek mutatása"
 
-#: tips:105
+#: tips:108
 msgid "If this is on then column headings will be shown in the list view."
 msgstr "Engedélyezésekor látszanak az oszlopfejlécek listanézetben."
 
-#: tips:106
+#: tips:109
 msgid "Show full type"
 msgstr "Teljes típus mutatása"
 
-#: tips:107
+#: tips:110
 msgid ""
 "If this is on then the full description of each object's type will be show "
 "rather than a short summary of its basic type."
@@ -4888,134 +4916,134 @@ msgstr ""
 "Engedélyezésekor listanézetben a fájltípusok teljes leírása látható, nem "
 "pedig az alaptípus rövid neve."
 
-#: tips:108
+#: tips:111
 msgid "Only icons and names are clickable"
 msgstr ""
 
-#: tips:109
+#: tips:112
 msgid "For lasso."
 msgstr ""
 
-#: tips:110
+#: tips:113
 msgid "Save column order"
 msgstr ""
 
-#: tips:111
+#: tips:114
 msgid "If this is on reordering columns is saved"
 msgstr ""
 
-#: tips:112
+#: tips:115
 #, fuzzy
 msgid "Width of Name column:"
 msgstr "A kis ikonok utáni szöveg maximális szélessége."
 
-#: tips:114
+#: tips:117
 #, fuzzy
 msgid "Maximum width of the Name column."
 msgstr "A kis ikonok utáni szöveg maximális szélessége."
 
-#: tips:115
+#: tips:118
 #, fuzzy
 msgid "Show Columns"
 msgstr "Oszlopfejlécek mutatása"
 
-#: tips:117
+#: tips:120
 #, fuzzy
 msgid "If this is on then Name column will be shown in the list view."
 msgstr "Engedélyezésekor látszanak az oszlopfejlécek listanézetben."
 
-#: tips:119
+#: tips:122
 #, fuzzy
 msgid "If this is on then Type column will be shown in the list view."
 msgstr "Engedélyezésekor látszanak az oszlopfejlécek listanézetben."
 
-#: tips:121
+#: tips:124
 #, fuzzy
 msgid "If this is on then Size column will be shown in the list view."
 msgstr "Engedélyezésekor látszanak az oszlopfejlécek listanézetben."
 
-#: tips:123
+#: tips:126
 #, fuzzy
 msgid "If this is on then Permissions column will be shown in the list view."
 msgstr "Engedélyezésekor látszanak az oszlopfejlécek listanézetben."
 
-#: tips:125
+#: tips:128
 #, fuzzy
 msgid "If this is on then Owner column will be shown in the list view."
 msgstr "Engedélyezésekor látszanak az oszlopfejlécek listanézetben."
 
-#: tips:127
+#: tips:130
 #, fuzzy
 msgid "If this is on then Group column will be shown in the list view."
 msgstr "Engedélyezésekor látszanak az oszlopfejlécek listanézetben."
 
-#: tips:128
+#: tips:131
 #, fuzzy
 msgid "Last Modified"
 msgstr "_Utolsó módosítás"
 
-#: tips:129
+#: tips:132
 #, fuzzy
 msgid "If this is on then Last Modified column will be shown in the list view."
 msgstr "Engedélyezésekor látszanak az oszlopfejlécek listanézetben."
 
-#: tips:130
+#: tips:133
 msgid "Last Changed"
 msgstr ""
 
-#: tips:131
+#: tips:134
 #, fuzzy
 msgid "If this is on then Last Changed column will be shown in the list view."
 msgstr "Engedélyezésekor látszanak az oszlopfejlécek listanézetben."
 
-#: tips:132
+#: tips:135
 #, fuzzy
 msgid "Last Accessed"
 msgstr "%s nem elérhető"
 
-#: tips:133
+#: tips:136
 #, fuzzy
 msgid "If this is on then Last Accessed column will be shown in the list view."
 msgstr "Engedélyezésekor látszanak az oszlopfejlécek listanézetben."
 
-#: tips:134
+#: tips:137
 msgid "Tools/Minibuffer"
 msgstr "Eszközök/Minipuffer"
 
-#: tips:135
+#: tips:138
 msgid "Toolbar"
 msgstr "Eszköztár"
 
-#: tips:136
+#: tips:139
 msgid "Toolbar type:"
 msgstr "Eszköztár fajtája:"
 
-#: tips:137
+#: tips:140
 msgid "No toolbar"
 msgstr "Nincs eszköztár"
 
-#: tips:138
+#: tips:141
 msgid "Icons only"
 msgstr "Csak ikonok"
 
-#: tips:139
+#: tips:142
 msgid "Text under icons"
 msgstr "Szöveg az ikonok alatt"
 
-#: tips:140
+#: tips:143
 msgid "Text beside icons"
 msgstr "Szöveg az ikonok mellett"
 
-#: tips:141
+#: tips:144
 #, fuzzy
 msgid "Text only"
 msgstr "Csak a panel"
 
-#: tips:142
+#: tips:145
 msgid "Show totals of items"
 msgstr "Elemek számának megjelenítése"
 
-#: tips:143
+#: tips:146
 msgid ""
 "Show the number of items displayed in a filer window, as well as the number "
 "of hidden items (if any). When there's a selection, show the number of "
@@ -5025,34 +5053,34 @@ msgstr ""
 "elemek számát. Kijelölés esetén a kijelölt elemek számát és összegzett "
 "méretét mutatja."
 
-#: tips:144
+#: tips:147
 msgid "Select the buttons you want on the bar:"
 msgstr "Válaszd ki az eszköztáron megjelenítendő gombokat:"
 
-#: tips:145
+#: tips:148
 msgid "Auto-resize shows at least"
 msgstr ""
 
-#: tips:146
+#: tips:149
 msgid "buttons"
 msgstr ""
 
-#: tips:147
+#: tips:150
 msgid ""
 "When an icon view auto-resizes, keep the window wide enough to show this "
 "many toolbar buttons; buttons that do not fit move into the overflow "
 "pulldown. Manual resizing is not affected. 0 lets the filer decide."
 msgstr ""
 
-#: tips:148
+#: tips:151
 msgid "Minibuffer"
 msgstr "Minipuffer"
 
-#: tips:149
+#: tips:152
 msgid "Beep if Tab-completion fails"
 msgstr "Hangjelzés a fájlnevek sikertelen kiegészítéskor"
 
-#: tips:150
+#: tips:153
 msgid ""
 "When using the `Enter Path...' minibuffer and Tab is pressed, beep if "
 "nothing happens (eg, because there are several possibilities and the next "
@@ -5062,11 +5090,11 @@ msgstr ""
 "leütésére semmi sem történik (például mert több lehetséges kiegészítés is "
 "van, és a következő betűjük eltérő)."
 
-#: tips:151
+#: tips:154
 msgid "Beep if there are several matches"
 msgstr "Hangjelzés több fájlnév esetén"
 
-#: tips:152
+#: tips:155
 msgid ""
 "When using the `Enter Path...' minibuffer and Tab is pressed, beep if there "
 "is more than one matching file, even though some more letters were added."
@@ -5075,37 +5103,37 @@ msgstr ""
 "leütésére még akkor is több fájlnév jöhet szóba kiegészítésként, ha megadtál "
 "pár betűt."
 
-#: tips:153
+#: tips:156
 msgid "Allow RPC shell submission"
 msgstr ""
 
-#: tips:154
+#: tips:157
 msgid ""
 "Allow the Minibuffer SOAP method, --mb-sh-submit and --mb-sh-run to submit "
 "shell commands. Disabled by default."
 msgstr ""
 
-#: tips:155
+#: tips:158
 #, fuzzy
 msgid "Stdout handler"
 msgstr "Letöltéskezelő"
 
-#: tips:156
+#: tips:159
 msgid ""
 "This will be run when Mini Shell puts out string to stdout. $1 is the string."
 msgstr ""
 
-#: tips:157
+#: tips:160
 #, fuzzy
 msgid "Errout handler"
 msgstr "Hiba a kezelőben (%s): %s"
 
-#: tips:158
+#: tips:161
 msgid ""
 "This will be run when Mini Shell puts out string to errout. $1 is the string."
 msgstr ""
 
-#: tips:161
+#: tips:164
 msgid ""
 "When thumbnails are turned on, each image file in a directory is loaded and "
 "a small thumbnail of it is shown."
@@ -5113,11 +5141,11 @@ msgstr ""
 "Amikor a bélyegképek engedélyezve vannak, akkor a könyvtárban levő "
 "képekfájlok ikonjai a képeket mutatják."
 
-#: tips:162
+#: tips:165
 msgid "Show image thumbnails"
 msgstr "Bélyegképek mutatása"
 
-#: tips:163
+#: tips:166
 msgid ""
 "This is the default setting for new windows. Use the Display menu to turn "
 "thumbnails on and off for individual windows."
@@ -5125,34 +5153,34 @@ msgstr ""
 "Alapesetben ezt a beállítást használják az új ablakok. Az egyes ablakoknál "
 "külön-külön kapcsolgathatók a bélyegképek a \"Nézet\" menüben."
 
-#: tips:164
+#: tips:167
 #, fuzzy
 msgid "Show image thumbnail for directory."
 msgstr "Bélyegképek mutatása"
 
-#: tips:165
+#: tips:168
 msgid ""
 "When no items in a sub-directory have a thumbnail, this process tries to "
 "create a thumbnail. If you don't like the choice, visit the sub-directory "
 "and middle-click the scan button in the toolbar to choose the first item."
 msgstr ""
 
-#: tips:166
+#: tips:169
 #, fuzzy
 msgid "Thumbnailers"
 msgstr "Bélyegképek"
 
-#: tips:167
+#: tips:170
 msgid ""
 "Thumbnailers for additional file types can be added to the ROX-Filer system "
 "and user 'MIME-thumb' configuration directories."
 msgstr ""
 
-#: tips:168
+#: tips:171
 msgid "Thumbnails cache"
 msgstr "Bélyegképek gyorstára"
 
-#: tips:169
+#: tips:172
 #, fuzzy
 msgid ""
 "To speed things up, the generated thumbnails are stored in the hidden ~/."
@@ -5163,68 +5191,68 @@ msgstr ""
 "thumbnails könyvtárban tárolódnak. Kattints ide a bélyegképek törléséhez. "
 "Szükség esetén újra létre lesznek hozva."
 
-#: tips:170
+#: tips:173
 msgid "being left over "
 msgstr ""
 
-#: tips:171
+#: tips:174
 msgid "days"
 msgstr ""
 
-#: tips:172
+#: tips:175
 msgid "0 is all."
 msgstr ""
 
-#: tips:173
+#: tips:176
 #, fuzzy
 msgid "Thumb file size:"
 msgstr "Bélyegképek"
 
-#: tips:174
+#: tips:177
 msgid "Small (64px)"
 msgstr ""
 
-#: tips:175
+#: tips:178
 msgid "Normal (128px)"
 msgstr ""
 
-#: tips:176
+#: tips:179
 msgid "Large (256px)"
 msgstr ""
 
-#: tips:177
+#: tips:180
 msgid "Huge (512px)"
 msgstr ""
 
-#: tips:178
+#: tips:181
 #, fuzzy
 msgid "Use JPEG for thumbnails"
 msgstr "Video bélyegképek"
 
-#: tips:179
+#: tips:182
 msgid ""
 "Small file size and about 4-6 times faster, but without alpha channel "
 "transparency."
 msgstr ""
 
-#: tips:180
+#: tips:183
 msgid "Purge Time for Memory Cache:"
 msgstr ""
 
-#: tips:181
+#: tips:184
 #, fuzzy
 msgid "sec"
 msgstr "Sec"
 
-#: tips:182
+#: tips:185
 msgid "Purge Time for Memory cache. If you have an SSD, 0 is recommended"
 msgstr ""
 
-#: tips:183 tips:243
+#: tips:186 tips:246
 msgid "Pinboard"
 msgstr "Pinboard"
 
-#: tips:184
+#: tips:187
 msgid ""
 "When using a pinboard, you can drag files and applications onto the desktop "
 "background to create shortcuts to them."
@@ -5232,56 +5260,56 @@ msgstr ""
 "A pinboard használatakor fájlokra és alkalmazásokra mutató ikonok "
 "helyezhetők az asztalra."
 
-#: tips:185 tips:303
+#: tips:188 tips:306
 msgid "Appearance"
 msgstr "Megjelenés"
 
-#: tips:186
+#: tips:189
 msgid "Foreground:"
 msgstr "Előtér:"
 
-#: tips:187
+#: tips:190
 msgid "Text shadow:"
 msgstr "Szöveg árnyéka:"
 
-#: tips:188
+#: tips:191
 msgid "No shadow"
 msgstr "Nincs árnyék"
 
-#: tips:189
+#: tips:192
 msgid "Thin"
 msgstr "Vékony"
 
-#: tips:190
+#: tips:193
 msgid "Thick"
 msgstr "Vastag"
 
-#: tips:191
+#: tips:194
 #, fuzzy
 msgid "Text background:"
 msgstr "Háttér:"
 
-#: tips:192
+#: tips:195
 msgid "Transparency:"
 msgstr ""
 
-#: tips:194
+#: tips:197
 msgid "Background:"
 msgstr "Háttér:"
 
-#: tips:195
+#: tips:198
 msgid "Use custom font:"
 msgstr "Egyéni betűtípus használata:"
 
-#: tips:196
+#: tips:199
 msgid "The font used for the text displayed under the icons"
 msgstr "Az ikonok alatti szöveg betűtípusa"
 
-#: tips:197
+#: tips:200
 msgid "Fast scaling of images"
 msgstr "Képek gyors átméretezése"
 
-#: tips:198
+#: tips:201
 msgid ""
 "Choose between the fast or slow method of scaling backdrop images.  The slow "
 "method can give better results."
@@ -5289,19 +5317,19 @@ msgstr ""
 "Választani lehet a háttérképek gyors vagy lassú átméretezése között. A lassú "
 "módszer szebb képet eredményezhet."
 
-#: tips:199
+#: tips:202
 msgid "Pinboard behaviour"
 msgstr "Pinboard viselkedése"
 
-#: tips:200
+#: tips:203
 msgid "Single-click to open"
 msgstr "Megnyitás egy kattintásra"
 
-#: tips:202
+#: tips:205
 msgid "Keep icons within screen limits"
 msgstr "Ikonok képernyőn tartása"
 
-#: tips:203
+#: tips:206
 msgid ""
 "If this is set, pinboard icons are always kept completely within screen "
 "limits, including the label."
@@ -5309,39 +5337,39 @@ msgstr ""
 "Engedélyezésekor a pinboard ikonjai (és azok címkéi) nem lógnak ki a "
 "képernyőről."
 
-#: tips:204
+#: tips:207
 msgid "Icon grid step:"
 msgstr "Ikonrács felosztása:"
 
-#: tips:205
+#: tips:208
 msgid "Fine"
 msgstr "Finom"
 
-#: tips:206
+#: tips:209
 msgid "Use a 2-pixel grid for positioning icons on the desktop."
 msgstr "Az ikonok 2 képpont méretű rácshoz igazodnak."
 
-#: tips:207
+#: tips:210
 msgid "Medium"
 msgstr "Közepes"
 
-#: tips:208
+#: tips:211
 msgid "Use a 16-pixel grid for positioning icons on the desktop."
 msgstr "Az ikonok 16 képpont méretű rácshoz igazodnak."
 
-#: tips:209
+#: tips:212
 msgid "Coarse"
 msgstr "Durva"
 
-#: tips:210
+#: tips:213
 msgid "Use a 32-pixel grid for positioning icons on the desktop."
 msgstr "Az ikonok 32 képpont méretű rácshoz igazodnak."
 
-#: tips:211 tips:213
+#: tips:214 tips:216
 msgid "Iconified windows"
 msgstr "Ikonizált ablakok"
 
-#: tips:212
+#: tips:215
 msgid ""
 "Most window managers provide a way to iconify (or 'minimise') windows, and "
 "various programs, including ROX-Filer, can be used to display the iconified "
@@ -5351,11 +5379,11 @@ msgstr ""
 "\"minimalizálására\"), és különféle programok (köztük a ROX-Filer) meg "
 "tudják jeleníteni ezeket az ablakokat."
 
-#: tips:214
+#: tips:217
 msgid "Show iconified windows"
 msgstr "Ikonizált ablakok mutatása"
 
-#: tips:215
+#: tips:218
 msgid ""
 "If this option is on, the filer will show each iconified window as a small "
 "button on the pinboard. Requires a compatible window manager, and the "
@@ -5365,11 +5393,11 @@ msgstr ""
 "ablakok. Ehhez megfelelő ablakkezelő szükséges, és be kell kapcsolni a "
 "pinboardot."
 
-#: tips:216
+#: tips:219
 msgid "Show per workspace"
 msgstr "Csak egy munkaterület ablakait mutassa"
 
-#: tips:217
+#: tips:220
 msgid ""
 "If this option is on, the filer will only show iconified windows associated "
 "with the current workspace."
@@ -5377,39 +5405,39 @@ msgstr ""
 "Engedélyezésekor csak az aktuális munkaterülethez tartozó ikonizált ablakok "
 "látszanak."
 
-#: tips:218
+#: tips:221
 msgid "Iconify to the"
 msgstr "Ikonizálás a"
 
-#: tips:219
+#: tips:222
 msgid "top-left"
 msgstr "bal felső"
 
-#: tips:220
+#: tips:223
 msgid "top-right"
 msgstr "jobb felső"
 
-#: tips:221
+#: tips:224
 msgid "bottom-left"
 msgstr "bal alsó"
 
-#: tips:222
+#: tips:225
 msgid "bottom-right"
 msgstr "jobb alsó"
 
-#: tips:223
+#: tips:226
 msgid ", going"
 msgstr " sarokba, elhelyezés:"
 
-#: tips:224
+#: tips:227
 msgid "horizontally"
 msgstr "vízszintesen"
 
-#: tips:225
+#: tips:228
 msgid "vertically"
 msgstr "függőlegesen"
 
-#: tips:226
+#: tips:229
 msgid ""
 "Sometimes the filer doesn't know about your desktop furniture and puts "
 "iconified windows under (for example) the Gnome panel. You can define a top "
@@ -5421,43 +5449,43 @@ msgstr ""
 "és alsó margó, ahová nem kerülnek ikonok. A fájlkezelő a saját paneljeinek "
 "helyét már ismeri."
 
-#: tips:227
+#: tips:230
 msgid "Top margin"
 msgstr "Felső margó"
 
-#: tips:228
+#: tips:231
 msgid "Height of no-go area at top of screen."
 msgstr "A szabadon hagyandó terület a képernyő tetején."
 
-#: tips:229
+#: tips:232
 msgid "Bottom margin"
 msgstr "Alsó margó"
 
-#: tips:230
+#: tips:233
 msgid "Height of no-go area at bottom of screen."
 msgstr "A szabadon hagyandó terület a képernyő alján."
 
-#: tips:231
+#: tips:234
 msgid "Left margin"
 msgstr "Bal margó"
 
-#: tips:232
+#: tips:235
 msgid "Width of no-go area at left of screen."
 msgstr "A szabadon hagyandó terület a képernyő bal oldalán."
 
-#: tips:233
+#: tips:236
 msgid "Right margin"
 msgstr "Jobb margó"
 
-#: tips:234
+#: tips:237
 msgid "Width of no-go area at right of screen."
 msgstr "A szabadon hagyandó terület a képernyő jobb oldalán."
 
-#: tips:235
+#: tips:238
 msgid "Desktop"
 msgstr "Asztal"
 
-#: tips:236
+#: tips:239
 msgid ""
 "When run by a session manager program (such as ROX-Session) the filer can "
 "open up a panel and/or the pinboard.  Here you configure which."
@@ -5466,39 +5494,39 @@ msgstr ""
 "fájlkezelőt, akkor egy panel és/vagy a pinboard is megjeleníthető. Itt "
 "választhatod ki, hogy melyiket mutassa."
 
-#: tips:237
+#: tips:240
 msgid "Panel only"
 msgstr "Csak a panel"
 
-#: tips:238
+#: tips:241
 msgid "Only a panel is shown."
 msgstr "Csak a panelt mutatja."
 
-#: tips:239
+#: tips:242
 msgid "Pinboard only"
 msgstr "Csak a pinboard"
 
-#: tips:240
+#: tips:243
 msgid "Only the pinboard is shown."
 msgstr "Csak a pinboardot mutatja."
 
-#: tips:241
+#: tips:244
 msgid "Panel and pinboard"
 msgstr "Panel és pinboard"
 
-#: tips:242
+#: tips:245
 msgid "Both a panel and a pinboard are shown."
 msgstr "A panelt és a pinboardot is mutatja."
 
-#: tips:244
+#: tips:247
 msgid "Enter the name of the pinboard to show here."
 msgstr "Add meg a megjelenítendő pinboard nevét."
 
-#: tips:245
+#: tips:248
 msgid "Changes here take effect the next time the filer is run."
 msgstr "Ezek a változtatások a fájlkezelő következő indításakor lépnek életbe."
 
-#: tips:246
+#: tips:249
 #, fuzzy
 msgid ""
 "The session manager activates these options by\n"
@@ -5507,11 +5535,11 @@ msgstr ""
 "A munkamenet-kezelő az \"-S\" vagy \"--rox-session\" opciókat használva "
 "engedélyezi ezeket a beállításokat."
 
-#: tips:247
+#: tips:250
 msgid "Action windows"
 msgstr "Műveleti ablakok"
 
-#: tips:248
+#: tips:251
 msgid ""
 "Action windows appear when you start a background\n"
 "operation, such as copying or deleting some files."
@@ -5519,74 +5547,74 @@ msgstr ""
 "A műveleti ablakok a háttérben futó műveletek indításakor\n"
 "jelennek meg (például fájlok másolásakor vagy törlésekor)."
 
-#: tips:249
+#: tips:252
 msgid "Auto-start (Quiet) these actions"
 msgstr "Automatikusan (Csendben) kezdi a következő műveleteket"
 
-#: tips:251
+#: tips:254
 msgid "Copy files without confirming first."
 msgstr "Megerősítő kérdés nélkül kezdi a fájlok másolását."
 
-#: tips:253
+#: tips:256
 msgid "Move files without confirming first."
 msgstr "Megerősítő kérdés nélkül kezdi a fájlok áthelyezését."
 
-#: tips:255
+#: tips:258
 msgid "Create links to files without confirming first."
 msgstr "Megerősítő kérdés nélkül kezdi a linkek készítését."
 
-#: tips:257
+#: tips:260
 msgid "Delete files without confirming first."
 msgstr "Megerősítő kérdés nélkül kezdi a fájlok törlését."
 
-#: tips:258
+#: tips:261
 msgid "Mount"
 msgstr "Csatolás"
 
-#: tips:259
+#: tips:262
 msgid "Mount and unmount filesystems without confirming first."
 msgstr "Megerősítő kérdés nélkül kezdi a fájlrendszerek (le)csatolását."
 
-#: tips:260
+#: tips:263
 msgid "Default settings"
 msgstr "Alapértelmezett beállítások"
 
-#: tips:261
+#: tips:264
 #, fuzzy
 msgid "Force Del"
 msgstr "Kényszerítés"
 
-#: tips:262
+#: tips:265
 msgid "Don't confirm deletion of non-writeable items."
 msgstr "Nem kér megerősítést a nem írható elemek törléséhez."
 
-#: tips:264
+#: tips:267
 msgid "Don't display so much information in the message area."
 msgstr "Kevesebb üzenetet ad műveletvégzés közben."
 
-#: tips:266
+#: tips:269
 msgid "Also change contents of subdirectories."
 msgstr "Az alkönyvtárak tartalmát is feldolgozza."
 
-#: tips:273
+#: tips:276
 msgid "Mount commands"
 msgstr "Csatolási parancsok"
 
-#: tips:274
+#: tips:277
 msgid "Mount command"
 msgstr "Csatolási parancs"
 
-#: tips:275
+#: tips:278
 msgid "The command used to mount a filesystem. If unsure, use \"mount\"."
 msgstr ""
 "A fájlrendszerek csatolását végző parancs. Kétség esetén használd a "
 "\"mount\" parancsot."
 
-#: tips:276
+#: tips:279
 msgid "Unmount command"
 msgstr "Lecsatolási parancs"
 
-#: tips:277
+#: tips:280
 msgid ""
 "The command used to unmount a filesystem. If unsure, use \"umount\" (yes, "
 "without the first \"n\")."
@@ -5594,42 +5622,42 @@ msgstr ""
 "A fájlrendszerek lecsatolását végző parancs. Kétség esetén használd az "
 "\"umount\" parancsot (igen, hiányzik az első \"n\")."
 
-#: tips:278
+#: tips:281
 msgid "Eject command"
 msgstr "Lemezkiadási parancs"
 
-#: tips:279
+#: tips:282
 msgid "The command used to eject removable media. If unsure, use \"eject\"."
 msgstr ""
 "A cserélhető adathordozók kiadását végző parancs. Kétség esetén használd az "
 "\"eject\" parancsot."
 
-#: tips:280
+#: tips:283
 msgid "Wink"
 msgstr ""
 
-#: tips:281
+#: tips:284
 msgid "Wink last move/copy/linked item"
 msgstr ""
 
-#: tips:282
+#: tips:285
 msgid "Briefly flash the target item."
 msgstr ""
 
 # XXX: "Fogd és vidd", "Húzd és ejtsd", "Húzd és dobd" ... Argh!
-#: tips:283
+#: tips:286
 msgid "Drag and Drop"
 msgstr "Fogd és vidd"
 
-#: tips:284
+#: tips:287
 msgid "Dragging to icons"
 msgstr "Ikonok fölé húzás"
 
-#: tips:285
+#: tips:288
 msgid "Allow dragging to icons in filer windows"
 msgstr "Engedélyezi a könyvtárablakok ikonjaira húzást"
 
-#: tips:286
+#: tips:289
 msgid ""
 "When this is on you can drag a file over a sub-directory or program in a "
 "filer window. The item will highlight when you do this and dropping the file "
@@ -5639,11 +5667,11 @@ msgstr ""
 "alkönyvtárakra vagy programokra. Ha a fájlt elengeded, akkor az alatta levő "
 "könyvtárba kerül. Ha program felett engeded el, akkor betöltődik a programba."
 
-#: tips:287
+#: tips:290
 msgid "Directories spring open"
 msgstr "Könyvtárak megnyitása"
 
-#: tips:288
+#: tips:291
 msgid ""
 "This option, which requires the above option to be turned on too, causes the "
 "highlighted directory to 'spring open' after the file is held over it for a "
@@ -5652,15 +5680,15 @@ msgstr ""
 "Ha a fenti beállítás is engedélyezve van, akkor a könyvtárak bizonyos idő "
 "után automatikusan megnyílnak, ha fájlt húzol föléjük."
 
-#: tips:289
+#: tips:292
 msgid "Spring delay:"
 msgstr "Megnyitás késleltetése:"
 
-#: tips:290
+#: tips:293
 msgid "ms"
 msgstr "ms"
 
-#: tips:291
+#: tips:294
 msgid ""
 "This option sets how long, in ms, you must hold a file over a directory "
 "before it will spring open. The above option must be turned on for this to "
@@ -5670,19 +5698,19 @@ msgstr ""
 "kell egy fájlt a könyvtár felett tartani a könyvtár automatikus "
 "megnyitásához. A fenti beállítást is engedélyezni kell a használatához."
 
-#: tips:292
+#: tips:295
 msgid "When dragging files with the left mouse button"
 msgstr "Fájlok bal egérgombbal húzása"
 
-#: tips:293 tips:297
+#: tips:296 tips:300
 msgid "Show a menu of possible actions"
 msgstr "Megjeleníti a lehetséges műveletek menüjét"
 
-#: tips:294
+#: tips:297
 msgid "Copy the files"
 msgstr "Másolja a fájlokat"
 
-#: tips:295
+#: tips:298
 msgid ""
 "Note that you can still get the menu to appear, by dragging with Alt held "
 "down."
@@ -5690,15 +5718,15 @@ msgstr ""
 "A menüt még így is meg lehet jeleníteni, ha a fájlok húzása közben nyomva "
 "tartod az Alt billentyűt."
 
-#: tips:296
+#: tips:299
 msgid "When dragging files with the middle mouse button"
 msgstr "Fájlok középső egérgombbal húzása"
 
-#: tips:298
+#: tips:301
 msgid "Move the files"
 msgstr "Áthelyezi a fájlokat"
 
-#: tips:299
+#: tips:302
 msgid ""
 "Note that you can still get the menu to appear, by dragging with the left "
 "button and holding down the Alt key."
@@ -5706,11 +5734,11 @@ msgstr ""
 "A menüt még így is meg lehet jeleníteni, ha nyomva tartod az Alt billentyűt "
 "miközben a bal gombbal húzod a fájlokat."
 
-#: tips:300
+#: tips:303
 msgid "Download handler"
 msgstr "Letöltéskezelő"
 
-#: tips:301
+#: tips:304
 msgid ""
 "When you drag a file from a web browser or other remote source, this program "
 "will be run to download it. $1 is the URI dragged to the filer, and the "
@@ -5722,27 +5750,27 @@ msgstr ""
 "húzott URI, a célkönyvtár pedig az aktuális könyvtár. Például:\n"
 "xterm -e wget $1"
 
-#: tips:302
+#: tips:305
 msgid "Menus"
 msgstr "Menük"
 
-#: tips:304
+#: tips:307
 msgid "Size of icons in menus:"
 msgstr "Ikonok mérete a menükben:"
 
-#: tips:305
+#: tips:308
 msgid "No Icons"
 msgstr "Nincsenek ikonok"
 
-#: tips:309
+#: tips:312
 msgid "Behaviour"
 msgstr "Viselkedés"
 
-#: tips:310
+#: tips:313
 msgid "File menu on right-click"
 msgstr "Fájl menü a jobb gombbal kattintásra"
 
-#: tips:311
+#: tips:314
 msgid ""
 "Show the File menu instead of the main menu when right-clicking with files "
 "selected (the main menu can be accessed by holding down Control)."
@@ -5750,27 +5778,27 @@ msgstr ""
 "Kijelölt fájlok meglétekor a jobb gombbal kattintás a Fájl menüt nyitja meg, "
 "és nem a főmenüt (utóbbi ilyenkor a Control nyomva tartásával érhető el)."
 
-#: tips:312
+#: tips:315
 msgid "Terminal emulator program"
 msgstr "Terminálemulátor program"
 
-#: tips:313
+#: tips:316
 msgid "The program to launch when you choose `Terminal Here' from the menu."
 msgstr "A menü \"Terminál\" parancsára futtatandó program."
 
-#: tips:314
+#: tips:317
 msgid "Keyboard shortcuts"
 msgstr "Gyorsbillentyűk"
 
-#: tips:315
+#: tips:318
 msgid "Types"
 msgstr "Típusok"
 
-#: tips:316
+#: tips:319
 msgid "MIME types"
 msgstr "MIME-típusok"
 
-#: tips:317
+#: tips:320
 msgid ""
 "The filer uses a set of rules to work out the correct MIME type for each "
 "regular file, and then chooses a suitable icon for that type."
@@ -5778,27 +5806,27 @@ msgstr ""
 "A fájlkezelő különféle szabályok alapján határozza meg egy fájl MIME-"
 "típusát, aztán a típus alapján választja ki a megfelelő ikont."
 
-#: tips:318
+#: tips:321
 msgid "Edit MIME rules"
 msgstr "MIME-szabályok szerkesztése"
 
-#: tips:319
+#: tips:322
 msgid "Themes"
 msgstr "Témák"
 
-#: tips:320
+#: tips:323
 msgid "Icon theme"
 msgstr "Ikontéma"
 
-#: tips:321
+#: tips:324
 msgid "Only themes that provide icons for MIME types are listed."
 msgstr ""
 
-#: tips:322
+#: tips:325
 msgid "Themes should be placed inside the ~/.icons directory."
 msgstr "A témákat az ~/.icons könyvtárban kell elhelyezni."
 
-#: tips:323
+#: tips:326
 msgid ""
 "Use the 'Set Icon...' dialog box to set the icon for each MIME type. Note "
 "that icons set this way override those from the selected theme."
@@ -5807,40 +5835,40 @@ msgstr ""
 "típusokhoz tartozó ikonok beállítására. Az így beállított ikonok fognak "
 "megjelenni az ikontéma megfelelő ikonjai helyett."
 
-#: tips:324
+#: tips:327
 msgid "Colours"
 msgstr "Színek"
 
-#: tips:325
+#: tips:328
 msgid "File type colours"
 msgstr "Fájltípusok színei"
 
-#: tips:326
+#: tips:329
 msgid "Colour files based on their types"
 msgstr "Fájlok színezése a típusuk alapján"
 
-#: tips:327
+#: tips:330
 msgid "Filenames (and details) are coloured according to the file's type."
 msgstr ""
 "A fájlnevek (és a részletek) a fájltípusnak megfelelő színnel jelennek meg."
 
-#: tips:328
+#: tips:331
 msgid "Directory:"
 msgstr "Könyvtár:"
 
-#: tips:329
+#: tips:332
 msgid "Regular file:"
 msgstr "Közönséges fájl:"
 
-#: tips:330
+#: tips:333
 msgid "Pipe:"
 msgstr "Pipe:"
 
-#: tips:331
+#: tips:334
 msgid "Socket:"
 msgstr "Socket:"
 
-#: tips:333
+#: tips:336
 msgid ""
 "Error, such as a symlink which points to a non-existant file, or a file "
 "which the filer does not have permission to examine."
@@ -5848,19 +5876,19 @@ msgstr ""
 "Hiba: például nem létező fájlra mutató szimlink, vagy olyan fájl, amelynek "
 "nem lehet lekérdezni a tulajdonságait elegendő jogosultság hiányában."
 
-#: tips:334
+#: tips:337
 msgid "Character device:"
 msgstr "Karakteres eszköz:"
 
-#: tips:335
+#: tips:338
 msgid "Block device:"
 msgstr "Blokkos eszköz:"
 
-#: tips:336
+#: tips:339
 msgid "Door:"
 msgstr "Door:"
 
-#: tips:337
+#: tips:340
 msgid ""
 "Door files are a bit like sockets or pipes, and have only been seen on "
 "Solaris."
@@ -5868,73 +5896,73 @@ msgstr ""
 "A door fájlok hasonlóak a socketekhez vagy pipe-okhoz, és csak Solarison "
 "fordulnak elő."
 
-#: tips:338
+#: tips:341
 msgid "Executable file:"
 msgstr "Végrehajtható fájl:"
 
-#: tips:339
+#: tips:342
 msgid "Application directory:"
 msgstr "Alkalmazási könyvtár:"
 
-#: tips:340
+#: tips:343
 msgid "Unknown type:"
 msgstr "Ismeretlen típus:"
 
-#: tips:341
+#: tips:344
 #, fuzzy
 msgid "Background colour"
 msgstr "Háttér:"
 
-#: tips:342
+#: tips:345
 #, fuzzy
 msgid "Use custom background colour:"
 msgstr "Egyéni betűtípus használata:"
 
-#: tips:343 ../Templates.ui.h:14
+#: tips:346 ../Templates.ui.h:14
 #, fuzzy
 msgid "Transparency"
 msgstr "Fordítás"
 
-#: tips:344
+#: tips:347
 #, fuzzy
 msgid "Icon View:"
 msgstr "Ikonnézet"
 
-#: tips:346
+#: tips:349
 msgid ""
 "This depends on your environment. Basically if your windows have shadows, "
 "then they can also be transparent."
 msgstr ""
 
-#: tips:347
+#: tips:350
 msgid "Stylesheet"
 msgstr ""
 
-#: tips:348
+#: tips:351
 msgid "Reload stylesheet"
 msgstr ""
 
-#: tips:349
+#: tips:352
 msgid "Compatibility"
 msgstr "Kompatibilitás"
 
-#: tips:350
+#: tips:353
 msgid "Command line program"
 msgstr ""
 
-#: tips:351
+#: tips:354
 msgid "Make script"
 msgstr ""
 
-#: tips:352
+#: tips:355
 msgid "Window manager problems"
 msgstr "Ablakkezelőkkel kapcsolatos problémák"
 
-#: tips:353
+#: tips:356
 msgid "Override window manager control of the pinboard and panels"
 msgstr "A pinboardot és a paneleket ne kezelje az ablakkezelő"
 
-#: tips:354
+#: tips:357
 msgid ""
 "Some window managers don't support the new Extended Window Manager Hints "
 "system, and so treat the pinboard and panels like normal windows. Turn this "
@@ -5948,11 +5976,11 @@ msgstr ""
 "ha címsor vagy egyéb dekoráció veszi körül az ablakokat, vagy ha szerepelnek "
 "az ablaklistákban."
 
-#: tips:355
+#: tips:358
 msgid "Pass all backdrop mouse clicks to window manager"
 msgstr "Háttérre kattintások átadása az ablakkezelőnek"
 
-#: tips:356
+#: tips:359
 msgid ""
 "Normally, right clicking on the desktop background will open the pinboard "
 "menu and left clicking will clear the selection. Turn this on to forward the "
@@ -5964,12 +5992,12 @@ msgstr ""
 "alól."
 
 # XXX
-#: tips:357
+#: tips:360
 msgid "Blackbox root menus hack"
 msgstr "A Blackbox menüjének \"javítása\""
 
 # XXX
-#: tips:358
+#: tips:361
 msgid ""
 "Blackbox, Fluxbox and similar window managers do not yet work well with the "
 "ROX-Filer pinboard. This option enables some workarounds. These window "
@@ -5981,11 +6009,11 @@ msgstr ""
 "várhatóan máshogyan fognak működni, így ez a beállítás szükségtelenné válik."
 
 # XXX: dock = ???
-#: tips:359
+#: tips:362
 msgid "Panel is a 'dock'"
 msgstr "A panel egy \"dokk\""
 
-#: tips:360
+#: tips:363
 #, fuzzy
 msgid ""
 "Makes sure panels stay against screen edges. Disable this option if the "
@@ -5995,36 +6023,36 @@ msgstr ""
 "Tiltsd le ezt a beállítást, ha nem akarod, hogy a panel a többi ablak fölött "
 "legyen. Újra kell indítani hozzá a programot."
 
-#: tips:361
+#: tips:364
 msgid "Panel stays on top"
 msgstr ""
 
-#: tips:362
+#: tips:365
 msgid ""
 "Keeps the panel above other windows. Enable this option to make sure the "
 "dock option works correctly in some versions of compiz. May require a "
 "restart to take effect."
 msgstr ""
 
-#: tips:363
+#: tips:366
 msgid "Panel confined to work area"
 msgstr ""
 
-#: tips:364
+#: tips:367
 msgid ""
 "Keeps the panel confined to the work area specified by the Extended Window "
 "Manager Specification. Applies to new panels."
 msgstr ""
 
-#: tips:365
+#: tips:368
 msgid "Drag and drop"
 msgstr "Fogd és vidd"
 
-#: tips:366
+#: tips:369
 msgid "Don't use hostnames"
 msgstr "Ne használjon hosztneveket"
 
-#: tips:367
+#: tips:370
 msgid ""
 "Some older applications don't support XDND fully and may need to have this "
 "option turned on. Use this if dragging files to an application shows a + "
@@ -6034,11 +6062,11 @@ msgstr ""
 "lehet szükséges ez a beállítás. Kapcsold be, ha egy fájlt egy programra "
 "húzva megjelenik a \"+\" jel az egérmutatóban, de a rádobás mégsem működik."
 
-#: tips:369
+#: tips:372
 msgid "Don't use extended attributes"
 msgstr "Ne használjon kiterjesztett attribútumokat"
 
-#: tips:370
+#: tips:373
 msgid ""
 "This disables the use of extended attributes available in newer operating "
 "systems and file systems.  With this option set the 'Set Type' menu entry is "
@@ -6051,53 +6079,53 @@ msgstr ""
 "meg, a tulajdonságok ablakban pedig nem láthatók a kiterjesztett "
 "attribútumok."
 
-#: tips:371
+#: tips:374
 #, fuzzy
 msgid "Fast string width"
 msgstr "Legnagyobb ablakméret:"
 
-#: tips:372
+#: tips:375
 msgid "Enable this to compute label sizes faster in small-icon mode."
 msgstr ""
 
-#: tips:373
+#: tips:376
 msgid "Purge Dir Cache"
 msgstr ""
 
-#: tips:374
+#: tips:377
 msgid "Don't check this if you haven't problems with RAM."
 msgstr ""
 
-#: tips:375
+#: tips:378
 msgid "Take control of window move on auto-resize"
 msgstr ""
 
-#: tips:376
+#: tips:379
 msgid ""
 "When this is on, rox rather than the window manager, handles window move. "
 "When this is off, pointer warp on auto-move is disabled."
 msgstr ""
 
-#: tips:377
+#: tips:380
 #, fuzzy
 msgid "Bottom gap:"
 msgstr "Alul"
 
-#: tips:379 tips:382
+#: tips:382 tips:385
 msgid ""
 "For the overridden auto-move in the auto-resize and the display settings."
 msgstr ""
 
-#: tips:380
+#: tips:383
 #, fuzzy
 msgid "Right gap:"
 msgstr "Jobb oldalon"
 
-#: tips:383
+#: tips:386
 msgid "Disable pointer warp"
 msgstr ""
 
-#: tips:384
+#: tips:387
 msgid ""
 "Check this if you don't want your mouse pointer to be moved on window shrink/"
 "auto-move."
