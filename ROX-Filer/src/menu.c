@@ -450,6 +450,20 @@ GtkWidget *menu_add_stock(GtkWidget *menu,
 	return item;
 }
 
+static GtkWidget *menu_add_stock_mnemonic(GtkWidget *menu,
+		gchar *label, MenuCB cb, guint action, const gchar *icon_name)
+{
+	GtkWidget	*item = menu_item_new_named_image_mnemonic(_(label),
+			icon_name);
+	GString		*plain = g_string_new(NULL);
+
+	strip_mnemonic(label, plain);
+	item_common(menu, item, plain->str, cb, action);
+	g_string_free(plain, TRUE);
+
+	return item;
+}
+
 static GtkWidget *adt(GtkWidget *menu, gchar *label, MenuCB cb, guint action, GtkWidget **w)
 {
 	GtkWidget *item = gtk_check_menu_item_new_with_label(_(label));
@@ -1190,7 +1204,8 @@ gboolean ensure_filer_menu(void)
 	filer_pinboard_backdrop_item = ads(filer_pinboard_menu, N_("Backdrop..."),
 			pinboard_show_backdrop_box, 0, "preferences-system");
 
-	filer_pinboard_panel_item = ads(filer_pinboard_menu, N_("Add _Panel"),
+	filer_pinboard_panel_item = menu_add_stock_mnemonic(
+			filer_pinboard_menu, N_("Add _Panel"),
 			NULL, 0, "window-new");
 
 

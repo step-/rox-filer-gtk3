@@ -120,6 +120,9 @@ Commit:
   button no longer resets Sort by Date (atime) and Sort by Date (mtime)
   to Sort by Name. Instead it advances the sort cycle from the Date slot.
 
+* The `Add Panel` entry in the filer background menu's `Pinboard` submenu
+  now shows its underlined mnemonic instead of a literal underscore.
+
 ## Release candidate 3 2026-12-09
 
 *Contents*
