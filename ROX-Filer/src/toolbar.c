@@ -985,13 +985,128 @@ static void clear_provisional_cursor(GtkWidget *widget, gpointer data)
 	filer_window->provisional_cursor = NULL;
 }
 
+/* [20261216222508] GtkToolbar measures the overflow arrow while it is hidden,
+ * when it still has zero width. The first overflow allocation therefore gives
+ * the arrow a zero- or one-pixel width and shows it only afterwards. The arrow
+ * allocation can also stay stale when the toolbar grows, causing the arrow to
+ * overlap a mapped tool item. Queue one more allocation when the arrow has a
+ * stale or zero-width allocation.
+ */
+static gboolean toolbar_arrow_needs_resize(GtkWidget *bar, GtkWidget *arrow)
+{
+	GtkAllocation arrow_alloc;
+	GList *kids, *l;
+	int min_width, nat_width;
+	gboolean overlaps = FALSE;
+	gboolean all_mapped = TRUE;
+	gboolean has_child = FALSE;
+
+	if (!arrow || !gtk_widget_get_mapped(arrow))
+		return FALSE;
+
+	gtk_widget_get_preferred_width(arrow, &min_width, &nat_width);
+	if (gtk_widget_get_allocated_width(arrow) < nat_width)
+		return TRUE;
+
+	gtk_widget_get_allocation(arrow, &arrow_alloc);
+
+	kids = gtk_container_get_children(GTK_CONTAINER(bar));
+	for (l = kids; l; l = l->next)
+	{
+		GtkWidget *kid = l->data;
+		GtkAllocation kid_alloc;
+
+		if (!gtk_widget_get_visible(kid))
+			continue;
+
+		has_child = TRUE;
+		if (!gtk_widget_get_mapped(kid))
+		{
+			all_mapped = FALSE;
+			continue;
+		}
+
+		gtk_widget_get_allocation(kid, &kid_alloc);
+		if (arrow_alloc.x < kid_alloc.x + kid_alloc.width &&
+		    kid_alloc.x < arrow_alloc.x + arrow_alloc.width)
+			overlaps = TRUE;
+	}
+	g_list_free(kids);
+
+	if (overlaps)
+		return TRUE;
+
+	return has_child && all_mapped;
+}
+
+static gboolean remap_overflow_arrow(gpointer data)
+{
+	GtkWidget *bar = data;
+	GtkWidget *arrow;
+
+	g_object_set_data(G_OBJECT(bar), "rox-overflow-resize-pending", NULL);
+
+	arrow = g_object_get_data(G_OBJECT(bar), "rox-overflow-arrow");
+	if (toolbar_arrow_needs_resize(bar, arrow))
+		gtk_widget_queue_resize(bar);
+	else
+		g_object_set_data(G_OBJECT(bar),
+				  "rox-overflow-resize-attempts", NULL);
+
+	g_object_unref(bar);
+	return G_SOURCE_REMOVE;
+}
+
+static void overflow_arrow_allocated(GtkWidget *bar,
+				    GtkAllocation *allocation,
+				    gpointer data)
+{
+	GtkWidget *arrow = data;
+	int attempts;
+
+	(void) allocation;
+
+	if (!toolbar_arrow_needs_resize(bar, arrow))
+	{
+		g_object_set_data(G_OBJECT(bar),
+				  "rox-overflow-resize-attempts", NULL);
+		return;
+	}
+
+	if (g_object_get_data(G_OBJECT(bar), "rox-overflow-resize-pending"))
+		return;
+
+	attempts = GPOINTER_TO_INT(
+		g_object_get_data(G_OBJECT(bar),
+				  "rox-overflow-resize-attempts"));
+	if (attempts >= 2)
+		return;
+
+	g_object_set_data(G_OBJECT(bar), "rox-overflow-resize-attempts",
+			  GINT_TO_POINTER(attempts + 1));
+	g_object_set_data(G_OBJECT(bar), "rox-overflow-resize-pending",
+			  GINT_TO_POINTER(1));
+	g_object_ref(bar);
+	g_idle_add(remap_overflow_arrow, bar);
+}
+
 static void hook_toolbar_arrow(GtkWidget *widget, gpointer data)
 {
+	GtkWidget *bar;
+
 	if (!GTK_IS_TOGGLE_BUTTON(widget))
 		return;
 
 	g_signal_connect(widget, "toggled",
 		G_CALLBACK(clear_provisional_cursor), data);
+
+	bar = gtk_widget_get_parent(widget);
+	if (bar)
+	{
+		g_object_set_data(G_OBJECT(bar), "rox-overflow-arrow", widget);
+		g_signal_connect(bar, "size-allocate",
+			G_CALLBACK(overflow_arrow_allocated), widget);
+	}
 }
 
 /* If filer_window is NULL, the toolbar is for the options window */

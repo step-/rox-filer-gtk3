@@ -103,6 +103,8 @@ Commit:
 
 ### Fixed since release candidate 3
 
+* The toolbar overflow arrow stays visible and no longer overlaps a button.
+
 ## Release candidate 3 2026-12-09
 
 *Contents*
