@@ -2,7 +2,7 @@
 <!-- let g:wiki_toc_depth=1|WikiTocGenerateLocal|let g:wiki_toc_depth=6 -->
 
 *Contents*
-* [Unreleased]
+* [Release 26.0.0 2026-12-28]
 * [Release candidate 3 2026-12-09]
 * [Release candidate 2 2026-11-24]
 * [Release candidate 1 2026-11-10]
@@ -14,76 +14,15 @@
 
 ---
 
-**All together:**
-[New since release candidate 3] ·
-[Changed since release candidate 3] ·
-[Fixed since release candidate 3] ·
-[New since release candidate 2] ·
-[Changed since release candidate 2] ·
-[Fixed since release candidate 2] ·
-[New since release candidate 1] ·
-[Changed since release candidate 1] ·
-[Fixed since release candidate 1] ·
-[New since beta 2] ·
-[Changed since beta 2] ·
-[Fixed since beta 2] ·
-[New since alpha 3] ·
-[Changed since alpha 3] ·
-[Fixed since alpha 3] ·
-[New since alpha 2] ·
-[Merged SendTo menus] ·
-[Support selecting file names starting with a number] ·
-[Show numbered groups in the bookmarks menu] ·
-[Improved support for empty panels] ·
-[Command-line --options] ·
-[Command-line --exit] ·
-[Fixed since alpha 2] ·
-[Toolbar opaque under compositor] ·
-[AppDir menu stock icons] ·
-[Keyboard focus after minibuffer] ·
-[Export ROX_FILER_CONFIG] ·
-[Item menu icons and accelerators] ·
-[Thumbnailers help] ·
-[Manage thumbnails removed] ·
-[Video thumbnails removed] ·
-[Jun7 feature set] ·
-[Same configuration files] ·
-[Document scope] ·
-[Isolated configuration] ·
-[Sane defaults] ·
-[Disable RPC handler] ·
-[Select view type option] ·
-[Show panel edge toggle] ·
-[Per-window navigation history] ·
-[Auto-resize floor for toolbar] ·
-[Transparent pinboard label background] ·
-[Thumbnail blending for JPEG save] ·
-[Opaque theme background by default] ·
-[Default file type colors] ·
-[Custom shortcut editor] ·
-[Custom SVG icon theme] ·
-[Right-click menu App and SendTo submenus] ·
-[Right-click menu pre-selection removed] ·
-[Tooltip border removed] ·
-[HiDPI-aware rendering] ·
-[Widget names for CSS customization] ·
-[Instance stylesheet] ·
-[Stylesheet reload via SOAP] ·
-[Keyboard focus indicator] ·
-[Icon view selection] ·
-[Rubberband selection] ·
-[Wink outline] ·
-[Minibuffer colors] ·
+## Release 26.0.0 2026-12-28
 
----
-
-## Unreleased
+This is the first official release.
 
 * [New since release candidate 3]
 * [Changed since release candidate 3]
 * [Fixed since release candidate 3]
 
-Commit:
+Commit: fb7be6a5
 
 ### New since release candidate 3
 
@@ -192,7 +131,7 @@ Commit: 7c4ea670
 
 Commit: af37275
 
-### New since release candidate 1
+### New since release candidate 1 2026-11-10
 
 * Pinboard and Panel icons are sharp on HiDPI displays.
 
@@ -941,33 +880,28 @@ How to try: change the minibuffer colors via the [Instance stylesheet].
 [ROX-Filer2]: https://forum.puppylinux.com/viewtopic.php?t=17225
 
 [Unreleased]: #unreleased
+[Release 26.0.0 2026-12-28]: #release-26.0.0-2026-12-28
 [New since release candidate 3]: #new-since-release-candidate-3
 [Changed since release candidate 3]: #changed-since-release-candidate-3
 [Fixed since release candidate 3]: #fixed-since-release-candidate-3
 [Release candidate 3 2026-12-09]: #release-candidate-3-2026-12-09
-[Release candidate 3]: #release-candidate-3
 [New since release candidate 2]: #new-since-release-candidate-2
 [Changed since release candidate 2]: #changed-since-release-candidate-2
 [Fixed since release candidate 2]: #fixed-since-release-candidate-2
 [Release candidate 2 2026-11-24]: #release-candidate-2-2026-11-24
-[Release candidate 2]: #release-candidate-2
 [New since release candidate 1]: #new-since-release-candidate-1
 [Changed since release candidate 1]: #changed-since-release-candidate-1
 [Fixed since release candidate 1]: #fixed-since-release-candidate-1
 [Release candidate 1 2026-11-10]: #release-candidate-1-2026-11-10
-[Release candidate 1]: #release-candidate-1
 [New since beta 2]: #new-since-beta-2
 [Changed since beta 2]: #changed-since-beta-2
 [Fixed since beta 2]: #fixed-since-beta-2
 [Beta 2 test 2026-10-21]: #beta-2-test-2026-10-21
-[Beta 2 test]: #beta-2-test
 [Beta 1 test 2026-10-14]: #beta-1-test-2026-10-14
-[Beta 1 test]: #beta-1-test
 [New since alpha 3]: #new-since-alpha-3
 [Changed since alpha 3]: #changed-since-alpha-3
 [Fixed since alpha 3]: #fixed-since-alpha-3
 [Alpha 3 test 2026-09-15]: #alpha-3-test-2026-09-15
-[Alpha 3 test]: #alpha-3-test
 [New since alpha 2]: #new-since-alpha-2
 [Merged SendTo menus]: #merged-sendto-menus
 [Support selecting file names starting with a number]: #support-selecting-file-names-starting-with-a-number
@@ -977,7 +911,6 @@ How to try: change the minibuffer colors via the [Instance stylesheet].
 [Command-line --exit]: #command-line---exit
 [Fixed since alpha 2]: #fixed-since-alpha-2
 [Alpha 2 test 2026-09-09]: #alpha-2-test-2026-09-09
-[Alpha 2 test]: #alpha-2-test
 [Toolbar opaque under compositor]: #toolbar-opaque-under-compositor
 [AppDir menu stock icons]: #appdir-menu-stock-icons
 [Keyboard focus after minibuffer]: #keyboard-focus-after-minibuffer
@@ -987,7 +920,6 @@ How to try: change the minibuffer colors via the [Instance stylesheet].
 [Manage thumbnails removed]: #manage-thumbnails-removed
 [Video thumbnails removed]: #video-thumbnails-removed
 [Alpha 1 test 2026-09-04]: #alpha-1-test-2026-09-04
-[Alpha 1 test]: #alpha-1-test
 [Jun7 feature set]: #jun7-feature-set
 [Same configuration files]: #same-configuration-files
 [Document scope]: #document-scope
