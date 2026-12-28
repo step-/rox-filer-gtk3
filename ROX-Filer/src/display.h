@@ -72,6 +72,8 @@ void display_set_filter(FilerWindow *filer_window, FilterType type,
 			const gchar *filter_string);
 void display_set_thumbs(FilerWindow *filer_window, gboolean thumbs);
 int sort_by_name(const void *item1, const void *item2);
+int sort_by_name_lex(const void *item1, const void *item2);
+gboolean is_name_sort(SortType sort_type);
 int sort_by_type(const void *item1, const void *item2);
 int sort_by_datea(const void *item1, const void *item2);
 int sort_by_datec(const void *item1, const void *item2);

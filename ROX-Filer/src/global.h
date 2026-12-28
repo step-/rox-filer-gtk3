@@ -143,6 +143,7 @@ typedef enum {		/* Values used in options */
 	SORT_DATEC = 6,
 	SORT_DATEA = 7,
 	SORT_PERM = 8,
+	SORT_NAME_LEXICOGRAPHIC = 9,
 	SORT_UNKNOWN = -1,
 } SortType;
 

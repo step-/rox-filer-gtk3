@@ -87,6 +87,11 @@ Commit:
 
 ### New since release candidate 3
 
+* Added a lexicographic name sort mode that uses case-insensitive locale
+  order. Select `Sort by Name (lexicographic)` in the Display menu or set
+  `Name (lexicographic)` as the new-window default. Natural name sort stays
+  the default. The mode uses per-window and saved per-folder display settings.
+
 ### Changed since release candidate 3
 
 * The "Automatically focus an item" option (disabled by default) must be

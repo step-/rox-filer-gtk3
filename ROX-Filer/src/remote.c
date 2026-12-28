@@ -1037,6 +1037,8 @@ static xmlNodePtr rpc_OpenDir(GList *args)
 		SortType type;
 
 		type = !g_ascii_strcasecmp(sort, "Name") ? SORT_NAME :
+		       !g_ascii_strcasecmp(sort, "NameLex") ?
+				SORT_NAME_LEXICOGRAPHIC :
 		       !g_ascii_strcasecmp(sort, "Type") ? SORT_TYPE :
 		       !g_ascii_strcasecmp(sort, "Date") ? SORT_DATEC :
 		       !g_ascii_strcasecmp(sort, "Size") ? SORT_SIZE :

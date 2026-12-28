@@ -714,7 +714,7 @@ static void update_display(Directory *dir,
 		case DIR_UPDATE_EXA:
 			init = TRUE;
 		case DIR_UPDATE:
-			if ((filer_window->sort_type != SORT_NAME ||
+			if ((!is_name_sort(filer_window->sort_type) ||
 						o_display_dirs_first.int_value) &&
 					filer_window->view_type == VIEW_TYPE_COLLECTION)
 			{
@@ -781,7 +781,8 @@ static void attach(FilerWindow *filer_window)
 	filer_window->provisional_cursor = NULL;
 	filer_window->scanning = TRUE;
 
-	if (filer_window->sort_type != SORT_NAME || o_display_dirs_first.int_value)
+	if (!is_name_sort(filer_window->sort_type) ||
+			o_display_dirs_first.int_value)
 		filer_window->directory->notify_time = DIR_NOTIFY_TIME_FOR_SORT_DATA;
 	else
 		filer_window->directory->notify_time = 0;

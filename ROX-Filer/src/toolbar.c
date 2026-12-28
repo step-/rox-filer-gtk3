@@ -559,7 +559,9 @@ static int toolbar_sort_slot(SortType sort_type)
 {
 	switch (sort_type)
 	{
-		case SORT_NAME: return 0;
+		case SORT_NAME:
+		case SORT_NAME_LEXICOGRAPHIC:
+			return 0;
 		case SORT_TYPE: return 1;
 		case SORT_DATEM:
 		case SORT_DATEC:

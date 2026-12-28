@@ -286,6 +286,7 @@ DirItem *diritem_new(const gchar *leafname)
 
 	gchar *tmp = g_utf8_strdown(leafname, -1);
 	item->collatekey = g_utf8_collate_key_for_filename(tmp, -1);
+	item->lexcollatekey = g_utf8_collate_key(tmp, -1);
 	g_free(tmp);
 
 	if (to_free)
@@ -304,6 +305,7 @@ void diritem_free(DirItem *item)
 		g_free(item->label);
 
 	g_free(item->collatekey);
+	g_free(item->lexcollatekey);
 	g_free(item->leafname);
 	g_free(item);
 }

@@ -256,6 +256,7 @@ static GtkWidget	*filer_list_view_menu;
 
 /* The Sort items */
 static GtkWidget	*filer_sort_name_menu;
+static GtkWidget	*filer_sort_name_lex_menu;
 static GtkWidget	*filer_sort_type_menu;
 static GtkWidget	*filer_sort_date_a_menu;
 static GtkWidget	*filer_sort_date_c_menu;
@@ -1072,6 +1073,7 @@ gboolean ensure_filer_menu(void)
 
 	GSList *sg = NULL;
 	sg = adr(display_menu, N_("Sort by Name"        ), set_sort, SORT_NAME , sg, &filer_sort_name_menu  );
+	sg = adr(display_menu, N_("Sort by Name (lexicographic)"), set_sort, SORT_NAME_LEXICOGRAPHIC, sg, &filer_sort_name_lex_menu);
 	sg = adr(display_menu, N_("Sort by Type"        ), set_sort, SORT_TYPE , sg, &filer_sort_type_menu  );
 	sg = adr(display_menu, N_("Sort by Date (atime)"), set_sort, SORT_DATEA, sg, &filer_sort_date_a_menu);
 	sg = adr(display_menu, N_("Sort by Date (ctime)"), set_sort, SORT_DATEC, sg, &filer_sort_date_c_menu);
@@ -1469,6 +1471,8 @@ void show_filer_menu(FilerWindow *filer_window, GdkEvent *event, ViewIter *iter)
 
 		gtk_check_menu_item_set_active(GTK_CHECK_MENU_ITEM(filer_sort_name_menu  ),
 				filer_window->sort_type == SORT_NAME );
+		gtk_check_menu_item_set_active(GTK_CHECK_MENU_ITEM(filer_sort_name_lex_menu),
+				filer_window->sort_type == SORT_NAME_LEXICOGRAPHIC);
 		gtk_check_menu_item_set_active(GTK_CHECK_MENU_ITEM(filer_sort_type_menu  ),
 				filer_window->sort_type == SORT_TYPE );
 		gtk_check_menu_item_set_active(GTK_CHECK_MENU_ITEM(filer_sort_date_a_menu),

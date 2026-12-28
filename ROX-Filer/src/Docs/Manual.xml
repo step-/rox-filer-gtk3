@@ -330,6 +330,19 @@
       </para>
      </listitem>
     </varlistentry>
+
+    <varlistentry>
+     <term>Per-folder persistent display settings</term>
+
+     <listitem>
+      <para>
+       Save the current folder display settings to automatically apply them on your next visit.
+       Saved settings include sort type and order (with a new lexicographic name sort),
+       <?sembr ?>window size and position, icon size, column details, name filter,
+       <?sembr ?>and whether to display thumbnails and hidden files.
+      </para>
+     </listitem>
+    </varlistentry>
    </variablelist>
   </sect1>
  </chapter>
@@ -4697,7 +4710,7 @@ EOF]]></screen>
      <parameter>Style</parameter> is one of <userinput>Large</userinput>, <userinput>Small</userinput>, <userinput>Huge</userinput> or <userinput>Automatic</userinput>.
      <parameter>Details</parameter> is one of <userinput>None</userinput>, <userinput>ListView</userinput>,
      <userinput>Size</userinput>, <userinput>Type</userinput>, <userinput>Times</userinput> or <userinput>Permissions</userinput>.
-     <parameter>Sort</parameter> is one of <userinput>Name</userinput>, <userinput>Type</userinput>, <userinput>Date</userinput>, <userinput>Size</userinput>, <userinput>Owner</userinput> or <userinput>Group</userinput>.
+     <parameter>Sort</parameter> is one of <userinput>Name</userinput>, <userinput>NameLex</userinput>, <userinput>Type</userinput>, <userinput>Date</userinput>, <userinput>Size</userinput>, <userinput>Owner</userinput> or <userinput>Group</userinput>.
      If any of these three option parameters are missing, the default is used.
      <parameter>Class</parameter> can be used to set the WM_CLASS property on the new window.
      You can use this to get your window manager to treat the window specially.

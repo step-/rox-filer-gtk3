@@ -39,6 +39,7 @@ struct _DirItem
 {
 	char		*leafname;
 	char		*collatekey; /* Preprocessed for sorting */
+	char		*lexcollatekey; /* Preprocessed for lexicographic sorting */
 	int		base_type;
 	int		flags;
 	int		lstat_errno;	/* 0 if details are valid */

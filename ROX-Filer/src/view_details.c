@@ -642,7 +642,10 @@ static gboolean details_get_sort_column_id(GtkTreeSortable *sortable,
 
 	switch (filer_window->sort_type)
 	{
-		case SORT_NAME: col = COL_LEAF; break;
+		case SORT_NAME:
+		case SORT_NAME_LEXICOGRAPHIC:
+			col = COL_LEAF;
+			break;
 		case SORT_TYPE: col = COL_TYPE; break;
 		case SORT_DATEM: col = COL_MTIME; break;
 		case SORT_DATEC: col = COL_CTIME; break;
@@ -675,7 +678,11 @@ static void details_set_sort_column_id(GtkTreeSortable     *sortable,
 	switch (sort_column_id)
 	{
 		case COL_LEAF:
-			display_set_sort_type(filer_window, SORT_NAME, order);
+			display_set_sort_type(filer_window,
+				filer_window->sort_type ==
+						SORT_NAME_LEXICOGRAPHIC ?
+					SORT_NAME_LEXICOGRAPHIC : SORT_NAME,
+				order);
 			break;
 		case COL_SIZE:
 			display_set_sort_type(filer_window, SORT_SIZE, order);
@@ -1642,6 +1649,9 @@ static void resort(ViewDetails *view_details)
 	switch (view_details->filer_window->sort_type)
 	{
 		case SORT_NAME: view_details->sort_fn = sort_by_name; break;
+		case SORT_NAME_LEXICOGRAPHIC:
+			view_details->sort_fn = sort_by_name_lex;
+			break;
 		case SORT_TYPE: view_details->sort_fn = sort_by_type; break;
 		case SORT_DATEA: view_details->sort_fn = sort_by_datea; break;
 		case SORT_DATEC: view_details->sort_fn = sort_by_datec; break;

@@ -632,7 +632,8 @@ static void draw_item(GtkWidget *widget,
 	g_return_if_fail(view != NULL);
 
 	if (view->iconstatus == 0) {
-		if (fw->display_style == HUGE_ICONS && fw->sort_type == SORT_NAME &&
+		if (fw->display_style == HUGE_ICONS &&
+				is_name_sort(fw->sort_type) &&
 				gtk_adjustment_get_value(vc->collection->vadj) == 0) return;
 		goto end_image;
 	}
@@ -1629,6 +1630,7 @@ static SortFn sort_fn(FilerWindow *fw)
 	switch (fw->sort_type)
 	{
 		case SORT_NAME: return sort_by_name;
+		case SORT_NAME_LEXICOGRAPHIC: return sort_by_name_lex;
 		case SORT_TYPE: return sort_by_type;
 		case SORT_DATEA: return sort_by_datea;
 		case SORT_DATEC: return sort_by_datec;
@@ -1770,9 +1772,13 @@ static void view_collection_update_items(ViewIface *view, GPtrArray *items)
 
 		if (j < 0)
 		{
+			SortFn name_fn = filer_window->sort_type ==
+					SORT_NAME_LEXICOGRAPHIC ?
+					sort_by_name_lex : sort_by_name;
+
 			mayfirsttime = TRUE;
 			j = collection_find_item(collection, item,
-						sort_by_name, filer_window->sort_order);
+						name_fn, filer_window->sort_order);
 		}
 
 		if (j < 0)
@@ -1793,7 +1799,7 @@ static void view_collection_update_items(ViewIface *view, GPtrArray *items)
 			update_item(view_collection, j);
 	}
 
-	if (filer_window->sort_type != SORT_NAME)
+	if (!is_name_sort(filer_window->sort_type))
 		gtk_widget_queue_draw(GTK_WIDGET(view_collection));
 }
 

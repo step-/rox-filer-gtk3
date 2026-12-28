@@ -466,34 +466,62 @@ void draw_huge_icon(
 #define IS_A_DIR(item) (item->base_type == TYPE_DIRECTORY && \
 			!(item->flags & ITEM_FLAG_APPDIR))
 
-#define SORT_DIRS	\
-	if (o_display_dirs_first.int_value) {	\
-		gboolean id1 = IS_A_DIR(i1);	\
-		gboolean id2 = IS_A_DIR(i2);	\
-		if (id1 && !id2) return -1;				\
-		if (id2 && !id1) return 1;				\
-	}
-
-int sort_by_name(const void *item1, const void *item2)
+static int sort_by_name_prefix(const DirItem *i1, const DirItem *i2)
 {
-	const DirItem *i1 = (DirItem *) item1;
-	const DirItem *i2 = (DirItem *) item2;
-	int retval;
+	if (o_display_dirs_first.int_value)
+	{
+		gboolean id1 = IS_A_DIR(i1);
+		gboolean id2 = IS_A_DIR(i2);
 
-	SORT_DIRS;
+		if (id1 && !id2)
+			return -1;
+		if (id2 && !id1)
+			return 1;
+	}
 
 	if (o_display_caps_first.int_value)
 	{
 		if ((i1->flags & ITEM_FLAG_CAPS) && !(i2->flags & ITEM_FLAG_CAPS))
 			return -1;
-		else
 		if ((i2->flags & ITEM_FLAG_CAPS) && !(i1->flags & ITEM_FLAG_CAPS))
 			return 1;
 	}
 
+	return 0;
+}
+
+int sort_by_name(const void *item1, const void *item2)
+{
+	const DirItem *i1 = (DirItem *) item1;
+	const DirItem *i2 = (DirItem *) item2;
+	int retval = sort_by_name_prefix(i1, i2);
+
+	if (retval)
+		return retval;
+
 	retval = strcmp(i1->collatekey, i2->collatekey);
 
 	return retval ? retval : strcmp(i1->leafname, i2->leafname);
+}
+
+int sort_by_name_lex(const void *item1, const void *item2)
+{
+	const DirItem *i1 = (DirItem *) item1;
+	const DirItem *i2 = (DirItem *) item2;
+	int retval = sort_by_name_prefix(i1, i2);
+
+	if (retval)
+		return retval;
+
+	retval = strcmp(i1->lexcollatekey, i2->lexcollatekey);
+
+	return retval ? retval : strcmp(i1->leafname, i2->leafname);
+}
+
+gboolean is_name_sort(SortType sort_type)
+{
+	return sort_type == SORT_NAME ||
+		sort_type == SORT_NAME_LEXICOGRAPHIC;
 }
 
 int sort_by_type(const void *item1, const void *item2)
