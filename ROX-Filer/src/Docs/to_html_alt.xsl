@@ -86,4 +86,7 @@
     </xsl:call-template>
   </xsl:template>
 
+  <xsl:template match="processing-instruction('sembr')">
+    <xsl:text> </xsl:text>
+  </xsl:template>
 </xsl:stylesheet>

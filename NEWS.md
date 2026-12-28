@@ -101,6 +101,8 @@ Commit:
   the specified file the current, focused item. This ensures that automation
   scripts can rely on `--show` to establish a predictable target item.
 
+* Fully updated the English manual and `rox.1` man page.
+
 ### Fixed since release candidate 3
 
 * The toolbar overflow arrow stays visible and no longer overlaps a button.

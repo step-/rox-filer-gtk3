@@ -60,12 +60,12 @@
   </xsl:template>
 
   <xsl:template match="citation">
-    <xsl:text>[</xsl:text>
     <xsl:variable name="cited"><xsl:value-of select="."/></xsl:variable>
     <a href="#{generate-id(/book/bibliography/bibliomixed[string(abbrev/.) = $cited])}">
+      <xsl:text>[</xsl:text>
       <xsl:call-template name="inline.charseq"/>
-    </a>
     <xsl:text>]</xsl:text>
+    </a>
   </xsl:template>
 
   <xsl:template match="bibliomixed">
@@ -88,4 +88,7 @@
     </xsl:call-template>
   </xsl:template>
 
+  <xsl:template match="processing-instruction('sembr')">
+    <xsl:text> </xsl:text>
+  </xsl:template>
 </xsl:stylesheet>

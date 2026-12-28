@@ -16,16 +16,11 @@
 	    <xsl:text> </xsl:text>
 	    <xsl:value-of select="manvolnum"/>
 	    <xsl:text> "</xsl:text>
-	    <xsl:value-of select="/book/bookinfo/copyright[1]/year[1]"/>
-	    <xsl:text>; </xsl:text>
-	    <xsl:value-of select="/book/bookinfo/copyright[2]/year[1]"/>
-	    <xsl:value-of select="/book/bookinfo/copyright/year[2]"/>
-	    <xsl:text>" "</xsl:text>
-	    <xsl:value-of select="/book/bookinfo/authorgroup/author[1]/firstname"/>
+	    <xsl:value-of select="/book/bookinfo/productname"/>
 	    <xsl:text> </xsl:text>
-	    <xsl:value-of select="/book/bookinfo/authorgroup/author[1]/surname"/>
-	    <xsl:text>; </xsl:text>
-	    <xsl:value-of select="/book/bookinfo/authorgroup/author[2]/firstname"/>
+	    <xsl:value-of select="/book/bookinfo/releaseinfo"/>
+	    <xsl:text>" "</xsl:text>
+	    <xsl:value-of select="/book/bookinfo/revhistory/revision[1]/date"/>
 	    <xsl:text>" ""
 </xsl:text>
     </xsl:template>
@@ -85,7 +80,15 @@
     </xsl:template>
 
     <xsl:template match='option'>
-	    <xsl:text>\fB</xsl:text><xsl:value-of select='.'/><xsl:text>\fP</xsl:text>
+	    <xsl:text>\fB</xsl:text><xsl:apply-templates/><xsl:text>\fP</xsl:text>
+    </xsl:template>
+
+    <xsl:template match='replaceable'>
+	    <xsl:text>\fI</xsl:text><xsl:apply-templates/><xsl:text>\fP</xsl:text>
+    </xsl:template>
+
+    <xsl:template match='replaceable' mode='nopara'>
+	    <xsl:text>\fI</xsl:text><xsl:apply-templates mode='nopara'/><xsl:text>\fP</xsl:text>
     </xsl:template>
 
     <xsl:template match='title'><xsl:apply-templates/></xsl:template>
