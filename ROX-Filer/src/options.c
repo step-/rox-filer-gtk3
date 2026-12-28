@@ -844,7 +844,7 @@ static void build_options_window(void)
 		gtk_tree_view_expand_all(tree);
 
 		{
-			gint options_width = MIN(screen_width - 40, 800);
+			gint options_width = MIN(screen_width - 40, 860);
 
 			options_width = MAX(options_width, 600);
 			gtk_window_set_default_size(GTK_WINDOW(window),
