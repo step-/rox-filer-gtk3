@@ -111,6 +111,10 @@ Commit:
   23 languages, which repeated the text of "Save Display Settings...".
   Also corrected the Norwegian and Swedish translation of the latter.
 
+* While cycling the view through the sort settings, the toolbar sort
+  button no longer resets Sort by Date (atime) and Sort by Date (mtime)
+  to Sort by Name. Instead it advances the sort cycle from the Date slot.
+
 ## Release candidate 3 2026-12-09
 
 *Contents*

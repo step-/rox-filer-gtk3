@@ -555,11 +555,30 @@ static void toolbar_size_clicked(GtkWidget *widget, FilerWindow *filer_window)
 		display_change_size(filer_window, eb == 1);
 }
 
+static int toolbar_sort_slot(SortType sort_type)
+{
+	switch (sort_type)
+	{
+		case SORT_NAME: return 0;
+		case SORT_TYPE: return 1;
+		case SORT_DATEM:
+		case SORT_DATEC:
+		case SORT_DATEA:
+			return 2;
+		case SORT_SIZE: return 3;
+		case SORT_PERM: return 4;
+		case SORT_OWNER: return 5;
+		case SORT_GROUP: return 6;
+		default:
+			return -1;
+	}
+}
+
 static void toolbar_sort_clicked(GtkWidget *widget,
 				    FilerWindow *filer_window)
 {
 	gint eb = get_release();
-	int i, current, next;
+	int current, next;
 	gboolean adjust;
 	GtkSortType dir;
 	gchar *tip;
@@ -578,16 +597,8 @@ static void toolbar_sort_clicked(GtkWidget *widget,
 
 	adjust = (eb != 1) && eb != 0;
 
-	current = -1;
+	current = toolbar_sort_slot(filer_window->sort_type);
 	dir = filer_window->sort_order;
-	for (i=0; i < nsorts; i++)
-	{
-		if (filer_window->sort_type == sorts[i])
-		{
-			current = i;
-			break;
-		}
-	}
 
 	if (current == -1 || eb == 2) {
 		next = 0;
