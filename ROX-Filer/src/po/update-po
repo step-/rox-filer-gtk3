@@ -13,7 +13,7 @@ echo
 	--keyword=_ --keyword=N_ \
 	--add-comments=TRANSLATORS: \
 	--package-name="rox-filer-gtk3" \
-	--package-version="26.0.0rc3" \
+	--package-version="26.0.0" \
 	--msgid-bugs-address="<https://github.com/step-/rox-filer-gtk3/issues>" \
 	--copyright-holder="step" \
 	--output=messages.pot *.c tips ../Templates.ui.h &&
