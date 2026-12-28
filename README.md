@@ -1,9 +1,9 @@
-Rox-filer-gtk3 | 2026 – Present
-===============================
+The rox-filer-gtk3 application | 2026 – Present
+===============================================
 
 Homepage: <https://github.com/step-/rox-filer-gtk3>
 
-A fast, lightweight, file and desktop manager based on GTK3,
+A fast, lightweight, file and desktop manager based on GTK 3,
 featuring the traditional pinboard-based X11 desktop.
 Forked from the feature-enhanced [jun7 fork] of the original ROX-Filer.
 Further enhanced for [Fatdog64 Linux].
@@ -12,11 +12,11 @@ Project focus: Correctness and compatibility. A controlled set of new features.
 
 The [NEWS] file lists changes, additions and fixes in rox-filer-gtk3.
 
-Report bugs to: <https://github.com/step-/rox-filer-gtk3/issues>.
+Please report bugs to: <https://github.com/step-/rox-filer-gtk3/issues>.
 
 [jun7 fork]: https://github.com/jun7/rox-filer
 [Fatdog64 Linux]: https://distro.ibiblio.org/fatdog/web
-[NEWS]: NEWS.md
+[NEWS]: ROX-Filer/Help/NEWS.md
 
 Project Lineage
 ---------------
@@ -65,7 +65,7 @@ but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
 GNU General Public License for more details.
 
-You should have received a copy of the GNU General Public License
-along with this program. If not, write to the Free Software
-Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+You should have received a copy of the GNU General Public License along
+with this program. If not, write to the Free Software Foundation, Inc.,
+51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
 
