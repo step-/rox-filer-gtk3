@@ -106,6 +106,10 @@ Commit:
   the specified file the current, focused item. This ensures that automation
   scripts can rely on `--show` to establish a predictable target item.
 
+* The Save display settings (circle icon) of the toobar menu is enabled by
+  default. It allows saving per-folder display settings, such as sort type,
+  window position, etc. so they are automatically applied on the next visit.
+
 * Fully updated the English manual and `rox.1` man page.
 
 ### Fixed since release candidate 3

@@ -224,8 +224,7 @@ void toolbar_init(void)
 	option_add_int(&o_toolbar_info, "toolbar_show_info", 1);
 	option_add_string(&o_toolbar_disable, "toolbar_disable",
 					"rox-close" ","
-					"rox-zoom-auto-fit" ","
-					"rox-save-display");
+					"rox-zoom-auto-fit");
 	option_add_int(&o_toolbar_min_buttons, "toolbar_min_buttons", 8);
 	option_add_notify(option_notify);
 
