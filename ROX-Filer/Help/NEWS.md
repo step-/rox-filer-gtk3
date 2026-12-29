@@ -29,6 +29,10 @@ Commit:
 
 ### Fixed since release 26.0.0
 
+* Resizing a filer window on HiDPI monitors with automatic move control disabled
+  no longer moves the window partly off screen. The fix corrects pointer-warp
+  coordinates and prevents pointer-warp motion from starting a window drag.
+
 ## Release 26.0.0 2026-12-28
 
 This is the first official release.

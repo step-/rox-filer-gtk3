@@ -144,6 +144,9 @@ struct _FilerWindow
 	gboolean	may_resize;
 	gboolean	presented;
 
+	/* Ignore the next motion event after a programmatic pointer warp. */
+	gboolean	warp_ignore_motion;
+
 	gint		resize_drag_width; //window width
 	gfloat		name_scale_start;
 	gint		name_scale_itemw;

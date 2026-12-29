@@ -1283,6 +1283,8 @@ static gint coll_button_release(GtkWidget *widget,
 			        GdkEventButton *event,
 				ViewCollection *view_collection)
 {
+	view_collection->filer_window->warp_ignore_motion = FALSE;
+
 	if (dnd_motion_release(event))
 	{
 		if (motion_buttons_pressed == 0 &&

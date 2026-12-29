@@ -280,6 +280,22 @@ static gboolean if_deleted(gpointer item, gpointer removed)
 			((DirItem *)item)->leafname);
 }
 
+/* Warp the pointer to window-relative logical coordinates. Record the warp
+ * so the motion event that it generates does not start an empty-view drag.
+ */
+static void filer_warp_pointer(FilerWindow *filer_window,
+		GdkWindow *gdk_window, int x, int y)
+{
+	gint	scale = gdk_window_get_scale_factor(gdk_window);
+
+	XWarpPointer(gdk_x11_display_get_xdisplay(gdk_window_get_display(gdk_window)),
+			None,
+			gdk_x11_window_get_xid(gdk_window),
+			0, 0, 0, 0,
+			x * scale, y * scale);
+	filer_window->warp_ignore_motion = TRUE;
+}
+
 /* Resize the filer window to w x h pixels, plus border (not clamped).
  * If triggered by a key event, warp the pointer (for SloppyFocus users).
  */
@@ -401,10 +417,7 @@ void filer_window_set_size(FilerWindow *filer_window, int w, int h, gboolean not
 			if (gtk_window_is_active(GTK_WINDOW(window)) && !o_disable_pointer_warp.int_value)
 			{
 				gui_get_pointer(gdk_window, &px, &py, NULL);
-				XWarpPointer(gdk_x11_display_get_xdisplay(gdk_window_get_display(gdk_window)),
-						None,
-						gdk_x11_window_get_xid(gdk_window),
-						0, 0, 0, 0,
+				filer_warp_pointer(filer_window, gdk_window,
 						px + dx, py + dy);
 			}
 
@@ -455,11 +468,7 @@ void filer_window_set_size(FilerWindow *filer_window, int w, int h, gboolean not
 
 			if (nx != px || ny != py)
 			{
-				XWarpPointer(
-						gdk_x11_display_get_xdisplay(gdk_window_get_display(gdk_window)),
-						None,
-						gdk_x11_window_get_xid(gdk_window),
-						0, 0, 0, 0,
+				filer_warp_pointer(filer_window, gdk_window,
 						nx + dx, ny + dy);
 			}
 
@@ -3907,7 +3916,12 @@ gint filer_motion_notify(FilerWindow *filer_window, GdkEventMotion *event)
 	FilerWindow *fw = filer_window;
 	static gdouble edragx = -1;
 	static gdouble edragy = -1;
-	if (view_count_items(view) == 0
+	gboolean skip_drag = fw->warp_ignore_motion;
+
+	fw->warp_ignore_motion = FALSE;
+
+	if (!skip_drag
+	&&  view_count_items(view) == 0
 	&&  event->state & GDK_BUTTON1_MASK
 	&&  motion_state == MOTION_DISABLED
 	&&  (fw->configured || !(o_auto_move.int_value || filer_window->reqx >= 0))
