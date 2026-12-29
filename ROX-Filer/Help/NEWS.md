@@ -2,7 +2,7 @@
 <!-- let g:wiki_toc_depth=1|WikiTocGenerateLocal|let g:wiki_toc_depth=6 -->
 
 *Contents*
-* [Unreleased]
+* [Release 26.0.1 2026-12-29]
 * [Release 26.0.0 2026-12-28]
 * [Release candidate 3 2026-12-09]
 * [Release candidate 2 2026-11-24]
@@ -15,17 +15,11 @@
 
 ---
 
-## Unreleased
+## Release 26.0.1 2026-12-29
 
-* [New since release 26.0.0]
-* [Changed since release 26.0.0]
 * [Fixed since release 26.0.0]
 
-Commit:
-
-### New since release 26.0.0
-
-### Changed since release 26.0.0
+Commit: 910870a9
 
 ### Fixed since release 26.0.0
 
@@ -899,8 +893,7 @@ How to try: change the minibuffer colors via the [Instance stylesheet].
 [ROX-Filer2]: https://forum.puppylinux.com/viewtopic.php?t=17225
 
 [Unreleased]: #unreleased
-[New since release 26.0.0]: #new-since-release-26.0.0
-[Changed since release 26.0.0]: #changed-since-release-26.0.0
+[Release 26.0.1 2026-12-29]: #release-26.0.1-2026-12-29
 [Fixed since release 26.0.0]: #fixed-since-release-26.0.0
 [Release 26.0.0 2026-12-28]: #release-26.0.0-2026-12-28
 [New since release candidate 3]: #new-since-release-candidate-3
